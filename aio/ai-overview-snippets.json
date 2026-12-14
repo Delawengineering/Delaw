@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "brand": "DE LAW Electrical & Rewinding Engineering Services",
+  "snippets": [
+    {
+      "id": "overview-main",
+      "pages": ["index.html", "about.html"],
+      "heading": "DE LAW Electrical & Rewinding Engineering Overview",
+      "summary": "DE LAW Electrical & Rewinding Engineering Services (Sango Ota, Ogun State) provides Class-F copper electric motor rewinding, building conduit and surface wiring, architectural POP LED lighting, industrial MCC control panels, hybrid solar PV & inverter systems, water pump repairs, generator servicing, and appliance diagnostics across Ogun, Lagos, and Ekiti States.",
+      "bulletTakeaways": [
+        "Workshop at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A",
+        "Direct WhatsApp & Dispatch Desk: 08167404788 (+2348167404788)",
+        "Live market-indexed WhatsApp quotation & Pending Quote acceptance workflow"
+      ]
+    },
+    {
+      "id": "overview-motor-rewinding",
+      "pages": ["categories/motor-rewinding/index.html", "home-3.html"],
+      "heading": "Single-Phase vs Three-Phase Motor Rewinding Guide",
+      "summary": "Single-phase motors (0.5HP–3HP) rely on start/run capacitors and thermal protectors for residential pumps and workshop tools, whereas three-phase industrial motors (1HP–20HP+) require balanced delta/star stator coils, Class-F copper wire, Nomex insulation, oven-cured varnish, and Megger resistance testing.",
+      "comparisonMatrix": [
+        { "metric": "Supply", "singlePhase": "220V–240V AC", "threePhase": "380V–415V AC" },
+        { "metric": "Winding Spec", "singlePhase": "Main + Aux Start Winding", "threePhase": "Balanced U/V/W 3-Phase Coils" },
+        { "metric": "Quality Test", "singlePhase": "Capacitor & Amp Draw Check", "threePhase": "Megger Insulation & Phase Balance Test" }
+      ]
+    },
+    {
+      "id": "overview-solar-inverter",
+      "pages": ["categories/solar-inverter-systems/index.html", "home-5.html"],
+      "heading": "Hybrid Solar & Inverter Sizing Summary",
+      "summary": "Proper solar sizing matches daily kWh consumption and surge amperage (freezers, borehole pumps, air conditioners) to monocrystalline PV arrays, MPPT hybrid inverters, LiFePO4 or tubular Gel batteries, and DC/AC surge protection with fire suppression safety.",
+      "bulletTakeaways": [
+        "2kVA–3.5kVA setups cover home lighting, fans, TVs, laptops & routers",
+        "5kVA–10kVA hybrid arrays support inverter ACs, freezers & borehole pumping",
+        "Worldwide remote solar sizing & Nigerian turnkey installation via 08167404788"
+      ]
+    }
+  ]
+}

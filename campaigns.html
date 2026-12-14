@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <meta name="theme-color" content="#4d231c">
+    <link rel="canonical" href="https://delawengineering.netlify.app/campaigns.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE LAW Engineering Campaigns Studio &mdash; Diverse Templates &amp; Live Timers</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Create, customize, and deploy multi-template DE LAW Engineering promotional campaigns with independent timers across specific chosen pages and sections.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .kcmp-panel {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+        }
+        .kcmp-input {
+            width: 100%;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.65rem;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+        .kcmp-input:focus {
+            outline: none;
+            border-color: #10b981;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
+        }
+        .kcmp-toast {
+            position: fixed;
+            bottom: 1.75rem;
+            right: 1.75rem;
+            z-index: 9999;
+            transform: translateY(140%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .kcmp-toast.show { transform: translateY(0); }
+        input[type="checkbox"] {
+            width: 15px;
+            height: 15px;
+            accent-color: #10b981;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-slate-50 antialiased text-slate-900">
+
+    <!-- ======= HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800 hover:bg-emerald-50 hover:text-emerald-600 transition" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center gap-2.5 no-underline"><span class="delaw-logo-frame h-10 px-1.5"><img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><span class="hidden sm:block text-xs font-extrabold tracking-tight text-[#10243A] leading-tight">DE LAW ELECTRICAL<br><span class="text-[#F28C28] text-[10px]">ENGINEERING SERVICES</span></span></a>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-5 text-[11px] font-black uppercase tracking-widest text-slate-500">
+                    <a href="index.html" class="hover:text-emerald-600 transition">Home</a>
+                    <a href="shop.html" class="hover:text-emerald-600 transition">Catalog</a>
+                    <a href="flashsale.html" class="text-rose-600 hover:text-rose-700 transition inline-flex items-center gap-1"><i class="fas fa-bolt"></i>Flash Sale</a>
+                    <a href="price-effects.html" class="text-emerald-600 hover:text-emerald-700 transition inline-flex items-center gap-1"><i class="fas fa-coins"></i>Price Effects</a>
+                    <a href="campaigns.html" class="text-amber-600 border-b-2 border-amber-500 pb-1 inline-flex items-center gap-1"><i class="fas fa-bullhorn"></i>Campaigns</a>
+                    <a href="banners.html" class="text-teal-700 hover:text-teal-800 transition inline-flex items-center gap-1"><i class="fas fa-images"></i>Banners</a>
+                    <a href="advertisements.html" class="text-blue-600 hover:text-blue-700 transition inline-flex items-center gap-1"><i class="fas fa-cube"></i>3D Ads</a>
+                    <a href="sales-funnel.html" class="text-emerald-700 hover:text-emerald-800 transition inline-flex items-center gap-1"><i class="fas fa-filter"></i>Funnels</a>
+                    <a href="order-tracking.html" class="hover:text-emerald-600 transition">Track Order</a>
+                    <a href="admin-orders.html" class="hover:text-amber-600 transition">Admin Orders</a>
+                    <a href="Ai-Ask.html" class="text-teal-700 hover:text-teal-800 transition">Fault Desk</a>
+                    <a href="cart.html" class="hover:text-emerald-600 transition">Cart</a>
+                </nav>
+
+                <div class="flex items-center gap-3 md:gap-5">
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-100 p-1 rounded-full border border-slate-200">
+                        <button type="button" data-currency-set="NGN" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#8358;</button>
+                        <button type="button" data-currency-set="USD" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">$</button>
+                        <button type="button" data-currency-set="PI" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#960;</button>
+                    </div>
+                    <a href="auth.html" data-auth-link class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950 text-white text-[10px] font-black uppercase tracking-widest hover:bg-emerald-600 transition whitespace-nowrap">
+                        <i class="fas fa-user-circle"></i><span>Sign in</span>
+                    </a>
+                    <a href="cart.html" class="relative flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 transition" aria-label="View Cart">
+                        <i class="far fa-shopping-bag text-lg text-slate-900"></i>
+                        <span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-emerald-600 text-white text-[9px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 text-xs font-black uppercase tracking-widest text-slate-600">
+            <a href="index.html" class="block py-1.5 hover:text-emerald-600">Home</a>
+            <a href="shop.html" class="block py-1.5 hover:text-emerald-600">Catalog</a>
+            <a href="flashsale.html" class="block py-1.5 text-rose-600">Flash Sale</a>
+            <a href="price-effects.html" class="block py-1.5 text-emerald-600">Price Effects</a>
+            <a href="campaigns.html" class="block py-1.5 text-amber-600">Campaigns</a>
+            <a href="banners.html" class="block py-1.5 text-teal-700">Banner Studio</a>
+            <a href="advertisements.html" class="block py-1.5 text-blue-600">3D Ads</a>
+            <a href="sales-funnel.html" class="block py-1.5 text-emerald-700">Sales Funnels</a>
+            <a href="order-tracking.html" class="block py-1.5 hover:text-emerald-600">Track Order</a>
+            <a href="admin-orders.html" class="block py-1.5 hover:text-amber-600">Admin Orders</a>
+            <a href="partner-with-horlars-fashion-home.html" class="block py-1.5 text-emerald-700 font-black">Contractors &amp; B2B</a>
+            <a href="Ai-Ask.html" class="block py-1.5 text-teal-700 font-black">Fault Desk</a>
+            <a href="cart.html" class="block py-1.5 hover:text-emerald-600">Cart</a>
+            <a href="checkout.html" class="block py-1.5 hover:text-emerald-600">Checkout</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO ======= -->
+    <section class="bg-gradient-to-br from-[#4d231c] via-slate-950 to-emerald-950 text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-amber-500/20 border border-amber-400/40 text-amber-200 px-3.5 py-1.5 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+                    <span class="w-2 h-2 rounded-full bg-amber-400 animate-ping"></span>
+                    <span>8 Diverse Templates &bull; Page &amp; Section Targeted</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight leading-tight mb-4">
+                    DE LAW <span class="text-amber-400">Campaign</span> Page System
+                </h1>
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                    Launch diverse promotional campaign templates—each with its own countdown timer, color theme, product tie-in, chosen webpages, and exact section slots—taking instant effect across your storefront.
+                </p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 min-w-[300px] space-y-4">
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-total-campaigns" class="text-xl font-black text-amber-300">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Active</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-templates-used" class="text-xl font-black text-emerald-400">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Templates</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-pages-covered" class="text-xl font-black text-rose-300">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Pages</div>
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <button type="button" onclick="spawnCampaign('hero-spotlight')" class="flex-1 bg-amber-400 text-slate-950 py-2.5 px-4 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-amber-300 transition">
+                        <i class="fas fa-plus mr-1"></i> New Campaign
+                    </button>
+                    <button type="button" onclick="resetCampaignDefaults()" class="bg-white/15 text-white py-2.5 px-3.5 rounded-xl text-xs font-bold hover:bg-white/25 transition" title="Restore defaults">
+                        <i class="fas fa-undo"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-10">
+
+        <!-- ======= UPCOMING FUTURE PRODUCTS PIPELINE ======= -->
+        <div id="kedi-upcoming-bar"></div>
+
+        <!-- ======= DIVERSE TEMPLATES QUICK SPAWNER ======= -->
+        <section class="kcmp-panel p-6 md:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-600">Diverse Template Library</span>
+                    <h2 class="text-2xl font-black text-slate-950">Click Any Template to Create a Live Campaign</h2>
+                    <p class="text-xs text-slate-500 mt-1">Each template includes independent countdown timers, target webpages, and specific section placement settings.</p>
+                </div>
+            </div>
+            <div id="template-gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+        <!-- ======= FILTER BAR ======= -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2.5">
+                <select id="filter-template" onchange="renderCampaignList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Templates</option>
+                </select>
+                <select id="filter-page" onchange="renderCampaignList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Target Webpages</option>
+                </select>
+                <select id="filter-section" onchange="renderCampaignList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Target Sections</option>
+                </select>
+                <select id="filter-status" onchange="renderCampaignList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Status</option>
+                    <option value="active">Active Only</option>
+                    <option value="paused">Paused Only</option>
+                </select>
+            </div>
+            <div class="flex items-center gap-2">
+                <button type="button" onclick="toggleAllCampaigns(true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider hover:bg-emerald-700 transition">Activate All</button>
+                <button type="button" onclick="toggleAllCampaigns(false)" class="px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-[10px] font-black uppercase tracking-wider hover:bg-slate-300 transition">Pause All</button>
+            </div>
+        </div>
+
+        <!-- ======= CAMPAIGNS BUILDER + LIVE PREVIEWS ======= -->
+        <section id="campaigns-list" class="space-y-8"></section>
+
+    </main>
+
+    <!-- ======= LIVE LOCATION, CONSULTANT & MAP BEFORE FOOTER ======= -->
+    <section id="kedi-location-map-section"></section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="bg-slate-950 text-white py-14 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5 mb-1"><span class="delaw-logo-frame-dark h-10 px-2"><img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><h4 class="text-base font-extrabold tracking-tight text-white">DE LAW ENGINEERING</h4></div>
+                <p class="text-[10px] text-slate-400 uppercase tracking-[0.25em]">Campaign Templates &bull; Live Timers &bull; Section Targeting</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="index.html" class="hover:text-emerald-400 transition">Home</a>
+                <a href="shop.html" class="hover:text-emerald-400 transition">Catalog</a>
+                <a href="flashsale.html" class="hover:text-rose-400 transition">Flash Sale</a>
+                <a href="price-effects.html" class="hover:text-emerald-400 transition">Price Effects</a>
+                <a href="campaigns.html" class="text-amber-400">Campaigns</a>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="privacy-policy.html" class="hover:text-emerald-400 transition">Privacy Policy</a>
+                <a href="cookie-policy.html" class="hover:text-emerald-400 transition">Cookie Policy</a>
+                <a href="shipping-policy.html" class="hover:text-emerald-400 transition">Shipping Policy</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Refund Policy</a>
+                <a href="terms-and-licensing.html" class="hover:text-emerald-400 transition">Terms &amp; Licenses</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Return & Refund Policy</a>
+            </div>
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest">&copy; 2026 DE LAW Electrical & Rewinding Engineering Services. All Rights Reserved.</p>
+        </div>
+    
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-stone-400">Website developed by <a href="jude-intellisoft.html" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- Toast -->
+    <div id="kcmp-toast" class="kcmp-toast bg-slate-950 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-amber-400/30 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-amber-400 text-slate-950 flex items-center justify-center text-sm"><i class="fas fa-bullhorn"></i></div>
+        <div>
+            <div class="text-xs font-black text-amber-300 uppercase tracking-wider">Campaign Applied Instantly</div>
+            <div id="kcmp-toast-msg" class="text-xs text-slate-200 font-semibold">Live across chosen webpages &amp; sections.</div>
+        </div>
+    </div>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/product-manager-engine.js"></script>
+    <script defer src="assets/js/upcoming-product-bar.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/flashsale-engine.js"></script>
+    <script defer src="assets/js/price-effect-engine.js"></script>
+    <script defer src="assets/js/campaign-engine.js"></script>
+    <script defer src="assets/js/ad-campaign-engine.js"></script>
+    <script defer src="assets/js/banner-engine.js"></script>
+    <script defer src="assets/js/faq-engine.js"></script>
+    <script defer src="assets/js/cookie-consent.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/mobile-wa.js"></script>
+
+    <script>
+        let _toastTimer = null;
+
+        function esc(v) {
+            return String(v ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function toLocalDt(ms) {
+            const d = new Date(Number(ms) || (Date.now() + 86400000));
+            const pad = n => String(n).padStart(2, '0');
+            return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById('kcmp-toast');
+            const m = document.getElementById('kcmp-toast-msg');
+            if (!t || !m) return;
+            m.textContent = msg;
+            t.classList.add('show');
+            clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+        }
+
+        function populateFilters() {
+            const kc = window.KediCampaigns;
+            if (!kc) return;
+            const tplSel = document.getElementById('filter-template');
+            const pgSel = document.getElementById('filter-page');
+            const secSel = document.getElementById('filter-section');
+
+            if (tplSel && tplSel.options.length <= 1) {
+                kc.CAMPAIGN_TEMPLATES.forEach(t => {
+                    tplSel.add(new Option(t.name, t.id));
+                });
+            }
+            if (pgSel && pgSel.options.length <= 1) {
+                kc.TARGET_PAGES.forEach(p => {
+                    pgSel.add(new Option(p.label, p.id));
+                });
+            }
+            if (secSel && secSel.options.length <= 1) {
+                kc.TARGET_SECTIONS.forEach(s => {
+                    secSel.add(new Option(s.label, s.id));
+                });
+            }
+        }
+
+        function renderTemplateGallery() {
+            const kc = window.KediCampaigns;
+            const grid = document.getElementById('template-gallery-grid');
+            if (!kc || !grid) return;
+
+            grid.innerHTML = kc.CAMPAIGN_TEMPLATES.map(t => `
+                <button type="button" onclick="spawnCampaign('${esc(t.id)}')" class="text-left bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-400 rounded-2xl p-4 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <span class="text-[9px] font-black uppercase tracking-widest text-amber-700 bg-amber-100 px-2 py-0.5 rounded-full">${esc(t.id)}</span>
+                            <i class="fas fa-plus-circle text-slate-300 group-hover:text-emerald-600 transition"></i>
+                        </div>
+                        <div class="text-sm font-black text-slate-950">${esc(t.name)}</div>
+                        <p class="text-[11px] text-slate-500 mt-1 leading-snug">${esc(t.desc)}</p>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function spawnCampaign(templateId) {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            const tplMeta = kc.CAMPAIGN_TEMPLATES.find(t => t.id === templateId) || kc.CAMPAIGN_TEMPLATES[0];
+            const now = Date.now();
+            const isDock = templateId === 'floating-corner-card';
+
+            cfg.campaigns.unshift({
+                id: 'cmp-' + Date.now().toString(36),
+                name: 'New ' + tplMeta.name,
+                enabled: true,
+                template: tplMeta.id,
+                theme: templateId === 'vip-device-showcase' ? 'gold' : (templateId === 'social-urgency-strip' ? 'crimson' : 'emerald'),
+                badgeText: 'NEW CAMPAIGN',
+                headline: 'DE LAW Engineering ' + tplMeta.name + ' Special Offer',
+                subtext: 'Limited engineering promotion taking instant effect on your chosen pages and sections.',
+                ctaText: 'Shop Campaign Now',
+                ctaUrl: 'shop.html',
+                secondaryBtnText: '',
+                secondaryBtnUrl: '',
+                image: 'public/assets/aistudio/inverter__4__1f0b6220.jpg',
+                featuredProductId: 'p1',
+                progressPct: 75,
+                timerEnabled: true,
+                timerFormat: templateId === 'sticky-ticker' || templateId === 'inline-ribbon-alert' ? 'compact' : 'boxes',
+                durationMs: 24 * 3600 * 1000,
+                endAt: now + 24 * 3600 * 1000,
+                autoLoop: true,
+                expiredBehavior: 'loop',
+                pages: ['campaigns.html', 'index.html', 'shop.html'],
+                sections: [isDock ? 'floating-dock' : 'top-of-page']
+            });
+
+            kc.saveConfig(cfg);
+            renderAll();
+            showToast(`Created live "${tplMeta.name}" campaign!`);
+        }
+
+        function duplicateCampaign(id) {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            const src = cfg.campaigns.find(c => c.id === id);
+            if (!src) return;
+            const copy = JSON.parse(JSON.stringify(src));
+            copy.id = 'cmp-' + Date.now().toString(36);
+            copy.name = src.name + ' (Copy)';
+            cfg.campaigns.unshift(copy);
+            kc.saveConfig(cfg);
+            renderAll();
+            showToast(`Duplicated "${src.name}".`);
+        }
+
+        function deleteCampaign(id) {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            cfg.campaigns = cfg.campaigns.filter(c => c.id !== id);
+            kc.saveConfig(cfg);
+            renderAll();
+            showToast('Campaign removed immediately.');
+        }
+
+        function toggleAllCampaigns(flag) {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            cfg.campaigns.forEach(c => { c.enabled = flag; });
+            kc.saveConfig(cfg);
+            renderAll();
+            showToast(flag ? 'Activated all campaigns.' : 'Paused all campaigns.');
+        }
+
+        function resetCampaignDefaults() {
+            window.KediCampaigns.resetConfig();
+            renderAll();
+            showToast('Restored default DE LAW campaigns and templates.');
+        }
+
+        function saveCampaignFields(id, resetTimerFromHours = false) {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            const c = cfg.campaigns.find(item => item.id === id);
+            if (!c) return;
+
+            c.enabled = document.getElementById(`cmp-en-${id}`).checked;
+            c.name = document.getElementById(`cmp-name-${id}`).value.trim() || c.name;
+            c.template = document.getElementById(`cmp-tpl-${id}`).value;
+            c.theme = document.getElementById(`cmp-thm-${id}`).value;
+            c.badgeText = document.getElementById(`cmp-bdg-${id}`).value.trim() || 'CAMPAIGN';
+            c.headline = document.getElementById(`cmp-hd-${id}`).value.trim() || c.headline;
+            c.subtext = document.getElementById(`cmp-sub-${id}`).value.trim();
+            c.ctaText = document.getElementById(`cmp-cta-${id}`).value.trim() || 'Shop Now';
+            c.ctaUrl = document.getElementById(`cmp-url-${id}`).value.trim() || 'shop.html';
+            c.image = document.getElementById(`cmp-img-${id}`).value;
+            c.featuredProductId = document.getElementById(`cmp-prd-${id}`).value;
+            c.progressPct = Math.max(0, Math.min(100, Number(document.getElementById(`cmp-prg-${id}`).value) || 0));
+
+            c.timerEnabled = document.getElementById(`cmp-ten-${id}`).checked;
+            c.timerFormat = document.getElementById(`cmp-tfmt-${id}`).value;
+            c.autoLoop = document.getElementById(`cmp-loop-${id}`).checked;
+            c.expiredBehavior = c.autoLoop ? 'loop' : 'hide';
+
+            const hrs = Math.max(1, Number(document.getElementById(`cmp-hrs-${id}`).value) || 24);
+            if (resetTimerFromHours) {
+                c.durationMs = hrs * 3600000;
+                c.endAt = Date.now() + c.durationMs;
+            } else {
+                const dtVal = document.getElementById(`cmp-dt-${id}`).value;
+                if (dtVal) {
+                    const parsed = new Date(dtVal).getTime();
+                    if (!isNaN(parsed)) c.endAt = parsed;
+                }
+            }
+
+            c.pages = Array.from(document.querySelectorAll(`input[data-cmp-page="${id}"]:checked`)).map(cb => cb.value);
+            c.sections = Array.from(document.querySelectorAll(`input[data-cmp-sec="${id}"]:checked`)).map(cb => cb.value);
+
+            kc.saveConfig(cfg);
+            renderAll();
+            showToast(`Updated "${c.name}" across ${c.pages.length} page(s) & ${c.sections.length} section(s).`);
+        }
+
+        function setCampaignAllPages(id, flag) {
+            document.querySelectorAll(`input[data-cmp-page="${id}"]`).forEach(cb => { cb.checked = flag; });
+            saveCampaignFields(id, false);
+        }
+
+        function renderCampaignList() {
+            const kc = window.KediCampaigns;
+            const cfg = kc.getConfig();
+            const listEl = document.getElementById('campaigns-list');
+            if (!listEl) return;
+
+            const tplF = document.getElementById('filter-template')?.value || 'all';
+            const pgF = document.getElementById('filter-page')?.value || 'all';
+            const secF = document.getElementById('filter-section')?.value || 'all';
+            const stF = document.getElementById('filter-status')?.value || 'all';
+
+            const filtered = cfg.campaigns.filter(c => {
+                if (tplF !== 'all' && c.template !== tplF) return false;
+                if (pgF !== 'all' && !(c.pages || []).includes(pgF)) return false;
+                if (secF !== 'all' && !(c.sections || []).includes(secF)) return false;
+                if (stF === 'active' && !c.enabled) return false;
+                if (stF === 'paused' && c.enabled) return false;
+                return true;
+            });
+
+            if (!filtered.length) {
+                listEl.innerHTML = `<div class="kcmp-panel p-10 text-center text-sm font-bold text-slate-400">No campaigns match the selected filters.</div>`;
+                return;
+            }
+
+            const prods = typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []);
+
+            listEl.innerHTML = filtered.map(c => {
+                const previewHtml = kc.buildCampaignHtml(c);
+                const hrsVal = Math.max(1, Math.round((Number(c.durationMs) || 86400000) / 3600000));
+
+                return `
+                    <div class="kcmp-panel p-6 md:p-8 shadow-sm space-y-6" data-campaign-editor="${esc(c.id)}">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+                            <div>
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider ${c.enabled ? 'bg-emerald-100 text-emerald-800' : 'bg-slate-200 text-slate-600'}">${c.enabled ? 'Live Active' : 'Paused'}</span>
+                                    <span class="text-[10px] font-bold text-slate-400">Pages: ${(c.pages || []).length} &bull; Sections: ${(c.sections || []).length}</span>
+                                </div>
+                                <h3 class="text-xl font-black text-slate-950 mt-1">${esc(c.name)}</h3>
+                            </div>
+
+                            <div class="flex flex-wrap items-center gap-2">
+                                <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-100 cursor-pointer">
+                                    <input id="cmp-en-${esc(c.id)}" type="checkbox" ${c.enabled ? 'checked' : ''} onchange="saveCampaignFields('${esc(c.id)}')">
+                                    <span class="text-xs font-black uppercase">${c.enabled ? 'ON' : 'OFF'}</span>
+                                </label>
+                                <button type="button" onclick="duplicateCampaign('${esc(c.id)}')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 transition" title="Duplicate"><i class="far fa-copy mr-1"></i> Duplicate</button>
+                                <button type="button" onclick="deleteCampaign('${esc(c.id)}')" class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-xs font-bold text-rose-600 transition" title="Delete"><i class="far fa-trash-alt"></i></button>
+                            </div>
+                        </div>
+
+                        <!-- Live Rendered Template Preview -->
+                        <div>
+                            <div class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Live Template Preview (With Active Timer)</div>
+                            <div class="bg-slate-100 p-4 rounded-2xl border border-slate-200">
+                                ${previewHtml || '<div class="text-xs text-slate-400">Timer expired &amp; hidden.</div>'}
+                            </div>
+                        </div>
+
+                        <!-- Template, Content & Timer Settings -->
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Campaign Name</label>
+                                    <input id="cmp-name-${esc(c.id)}" type="text" value="${esc(c.name)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Campaign Template</label>
+                                    <select id="cmp-tpl-${esc(c.id)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                        ${kc.CAMPAIGN_TEMPLATES.map(t => `<option value="${t.id}" ${t.id === c.template ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Theme Palette</label>
+                                    <select id="cmp-thm-${esc(c.id)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                        ${kc.THEME_PALETTES.map(p => `<option value="${p.id}" ${p.id === c.theme ? 'selected' : ''}>${p.name}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Badge Text</label>
+                                    <input id="cmp-bdg-${esc(c.id)}" type="text" value="${esc(c.badgeText)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Headline</label>
+                                    <input id="cmp-hd-${esc(c.id)}" type="text" value="${esc(c.headline)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div class="sm:col-span-3">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Description / Subtext</label>
+                                    <input id="cmp-sub-${esc(c.id)}" type="text" value="${esc(c.subtext)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">CTA Button Text</label>
+                                    <input id="cmp-cta-${esc(c.id)}" type="text" value="${esc(c.ctaText)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">CTA Target URL</label>
+                                    <input id="cmp-url-${esc(c.id)}" type="text" value="${esc(c.ctaUrl)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Promo Visual</label>
+                                    <select id="cmp-img-${esc(c.id)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                        ${kc.PROMO_IMAGES.map(im => `<option value="${im}" ${im === c.image ? 'selected' : ''}>${im.split('/').pop()}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Featured Product</label>
+                                    <select id="cmp-prd-${esc(c.id)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                        <option value="">None</option>
+                                        ${prods.map(p => `<option value="${esc(p.id)}" ${p.id === c.featuredProductId ? 'selected' : ''}>${p.upcoming ? '[UPCOMING] ' : ''}${esc(p.name)}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Claim Meter (%)</label>
+                                    <input id="cmp-prg-${esc(c.id)}" type="number" min="0" max="100" value="${c.progressPct}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Timer Format</label>
+                                    <select id="cmp-tfmt-${esc(c.id)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}')">
+                                        <option value="boxes" ${c.timerFormat === 'boxes' ? 'selected' : ''}>4-Box D/H/M/S</option>
+                                        <option value="compact" ${c.timerFormat === 'compact' ? 'selected' : ''}>Compact Clock</option>
+                                        <option value="pill" ${c.timerFormat === 'pill' ? 'selected' : ''}>Countdown Pill</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Duration (Hours)</label>
+                                    <input id="cmp-hrs-${esc(c.id)}" type="number" min="1" max="720" value="${hrsVal}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}', true)">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Exact End Date/Time</label>
+                                    <input id="cmp-dt-${esc(c.id)}" type="datetime-local" value="${toLocalDt(c.endAt)}" class="kcmp-input" onchange="saveCampaignFields('${esc(c.id)}', false)">
+                                </div>
+                                <div class="sm:col-span-3 flex flex-wrap gap-5 pt-1">
+                                    <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                                        <input id="cmp-ten-${esc(c.id)}" type="checkbox" ${c.timerEnabled ? 'checked' : ''} onchange="saveCampaignFields('${esc(c.id)}')">
+                                        <span>Show Live Countdown Timer</span>
+                                    </label>
+                                    <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                                        <input id="cmp-loop-${esc(c.id)}" type="checkbox" ${c.autoLoop ? 'checked' : ''} onchange="saveCampaignFields('${esc(c.id)}')">
+                                        <span>Auto-Restart on Expiry</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Specific Chosen Webpages & Specific Chosen Sections -->
+                            <div class="lg:col-span-5 space-y-4">
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-700">Specific Chosen Webpages</span>
+                                        <div class="flex gap-2">
+                                            <button type="button" onclick="setCampaignAllPages('${esc(c.id)}', true)" class="text-[10px] font-black text-emerald-700 hover:underline">All</button>
+                                            <button type="button" onclick="setCampaignAllPages('${esc(c.id)}', false)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                                        </div>
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-1.5 text-[11px] font-semibold text-slate-600">
+                                        ${kc.TARGET_PAGES.map(pg => `
+                                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                                <input type="checkbox" data-cmp-page="${esc(c.id)}" value="${esc(pg.id)}" ${(c.pages || []).includes(pg.id) ? 'checked' : ''} onchange="saveCampaignFields('${esc(c.id)}')">
+                                                <span class="truncate">${esc(pg.label)}</span>
+                                            </label>
+                                        `).join('')}
+                                    </div>
+                                </div>
+
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                    <div class="text-[10px] font-black uppercase tracking-wider text-amber-700 mb-2">Specific Chosen Sections</div>
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] font-semibold text-slate-600">
+                                        ${kc.TARGET_SECTIONS.map(sec => `
+                                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                                <input type="checkbox" data-cmp-sec="${esc(c.id)}" value="${esc(sec.id)}" ${(c.sections || []).includes(sec.id) ? 'checked' : ''} onchange="saveCampaignFields('${esc(c.id)}')">
+                                                <span class="truncate">${esc(sec.label)}</span>
+                                            </label>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (window.CurrencyManager) window.CurrencyManager.applyToPage();
+            kc.applyToCurrentPage();
+        }
+
+        function updateHeroStats() {
+            const kc = window.KediCampaigns;
+            if (!kc) return;
+            const cfg = kc.getConfig();
+            const active = cfg.campaigns.filter(c => c.enabled);
+            const tpls = new Set(active.map(c => c.template));
+            const pgs = new Set();
+            active.forEach(c => (c.pages || []).forEach(p => pgs.add(p)));
+
+            document.getElementById('stat-total-campaigns').textContent = active.length;
+            document.getElementById('stat-templates-used').textContent = tpls.size;
+            document.getElementById('stat-pages-covered').textContent = pgs.size;
+        }
+
+        function renderAll() {
+            populateFilters();
+            renderTemplateGallery();
+            renderCampaignList();
+            updateHeroStats();
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-nav-drawer');
+            if (btn && drawer) {
+                btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+            }
+            renderAll();
+            window.addEventListener('kediCampaignsUpdated', updateHeroStats);
+            window.addEventListener('kediCatalogUpdated', renderAll);
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            let gate = { ok: false, reason: 'verification-failed' };
+            try {
+                gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            } catch (_) {
+                gate = { ok: false, reason: 'verification-failed' };
+            }
+            if (!gate.ok) {
+                const msg = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase authentication must be configured for admin access on this site.'
+                        : (gate.reason === 'verification-failed'
+                            ? 'Administrator verification failed. Access blocked.'
+                            : 'Your account does not have administrator privileges.'));
+                document.body.innerHTML = '<main class="min-h-screen flex items-center justify-center bg-[#faf8f5] p-6"><div class="max-w-xl w-full bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' + msg + '</p><a href="auth.html?redirect=' + encodeURIComponent('campaigns.html') + '" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div></main>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "primaryHub": {
+    "city": "Sango Ota",
+    "address": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State",
+    "state": "Ogun State",
+    "country": "NG",
+    "coordinates": {
+      "lat": 6.7072,
+      "lng": 3.2496
+    }
+  },
+  "dispatchCorridors": [
+    "Sango Ota & Ogun State",
+    "Lagos State (Ikeja, Mainland, Island & Lekki)",
+    "Ekiti State (Ado-Ekiti & Environs)",
+    "Worldwide Remote Solar & Energy Consultation"
+  ],
+  "phones": [
+    "08167404788"
+  ],
+  "email": "delawjoseph0@gmail.com"
+}

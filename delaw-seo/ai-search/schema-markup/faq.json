@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I book an engineer or service with DE LAW Electrical & Rewinding Engineering Services?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book online via our service catalog & checkout or call/WhatsApp 08167404788 (delawjoseph0@gmail.com)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which locations does DE LAW Engineering cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Our workshop is at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State. We mobilize across Ekiti State, Lagos State, and Ogun State, and offer remote solar & electrical engineering consultation worldwide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What engineering and rewinding services do you provide?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We specialize in 1-phase and 3-phase electric motor rewinding, surface & conduit electrical wiring, industrial control panels, solar & hybrid inverter installations, water pumps & air compressors, gas/petrol generator repairs, washing machine maintenance, and domestic/commercial heating & kitchen appliances."
+      }
+    }
+  ]
+}

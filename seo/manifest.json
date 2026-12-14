@@ -1,0 +1,65 @@
+{
+  "version": "1.0.0",
+  "site": {
+    "name": "DE LAW Electrical & Rewinding Engineering Services",
+    "alternateName": "DELAW Solar Engineering & Energy Service",
+    "baseUrl": "https://delawengineering.netlify.app",
+    "locale": "en_NG",
+    "currency": "NGN",
+    "country": "NG",
+    "city": "Sango Ota",
+    "address": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State",
+    "phoneNumbers": [
+      "+2348167404788"
+    ],
+    "email": "delawjoseph0@gmail.com"
+  },
+  "defaults": {
+    "title": "DE LAW Electrical & Rewinding Engineering Services | Motor Rewinding, Solar & Electrical Works",
+    "description": "Trusted electric motor rewinding, industrial control panels, electrical wiring, solar & hybrid inverters, water pumps, generators, and appliance repair across Ekiti, Lagos & Ogun State.",
+    "robots": "index, follow",
+    "ogType": "website",
+    "ogImage": "https://delawengineering.netlify.app/public/assets/aistudio/logo_4fbc1c26.jpg",
+    "twitterCard": "summary_large_image"
+  },
+  "supportedMetadataFields": [
+    "title",
+    "description",
+    "keywords",
+    "robots",
+    "canonical",
+    "og:title",
+    "og:description",
+    "og:type",
+    "og:url",
+    "og:image",
+    "og:site_name",
+    "og:locale",
+    "twitter:card",
+    "twitter:title",
+    "twitter:description",
+    "twitter:image",
+    "twitter:url"
+  ],
+  "urlConfig": {
+    "home": "index.html",
+    "shop": "shop.html",
+    "categoryPattern": "shop.html?cat={slug}",
+    "productPattern": "shop-single.html?id={id}"
+  },
+  "files": {
+    "categories": "seo/categories.json",
+    "keywords": "seo/seo-keywords.json"
+  },
+  "categories": [
+    { "id": "motor-rewinding", "name": "Motor Rewinding & Coil Repairs", "slug": "motor-rewinding", "url": "shop.html?cat=motor-rewinding" },
+    { "id": "electrical-installations", "name": "Electrical Installations & Wiring", "slug": "electrical-installations", "url": "shop.html?cat=electrical-installations" },
+    { "id": "architectural-pop-lighting", "name": "Architectural & POP LED Lighting", "slug": "architectural-pop-lighting", "url": "shop.html?cat=architectural-pop-lighting" },
+    { "id": "industrial-engineering", "name": "Industrial Electrical Engineering", "slug": "industrial-engineering", "url": "shop.html?cat=industrial-engineering" },
+    { "id": "solar-inverter-systems", "name": "Solar & Inverter Systems", "slug": "solar-inverter-systems", "url": "shop.html?cat=solar-inverter-systems" },
+    { "id": "water-pumps-motors", "name": "Water Pumps & Pressure Systems", "slug": "water-pumps-motors", "url": "shop.html?cat=water-pumps-motors" },
+    { "id": "generator-servicing", "name": "Generator Repair & Servicing", "slug": "generator-servicing", "url": "shop.html?cat=generator-servicing" },
+    { "id": "appliance-heating-repairs", "name": "Appliance & Heating Repairs", "slug": "appliance-heating-repairs", "url": "shop.html?cat=appliance-heating-repairs" },
+    { "id": "washing-machine-service", "name": "Washing Machine Maintenance", "slug": "washing-machine-service", "url": "shop.html?cat=washing-machine-service" }
+  ]
+}

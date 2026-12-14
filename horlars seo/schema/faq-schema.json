@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I order from Horllarx Fashion Home?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Order online via cart & checkout or call/WhatsApp 09137925237 or 08112967569."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you sell both ready-to-wear outfits and uncut Senator/Jonkoso fabrics?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, we carry ready-to-wear Agbada, Ankara, Dansiki, Native sets, T-Shirts, Joggers, Baggy Jeans, Vintage shirts, plus 4-yard to 10-yard Senator & Jonkoso fabrics."
+      }
+    }
+  ]
+}

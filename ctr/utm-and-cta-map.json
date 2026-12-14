@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "primaryCtas": [
+    {
+      "intent": "immediate_quote",
+      "label": "Request Live WhatsApp Quote",
+      "channel": "https://wa.me/2348167404788",
+      "inAppAction": "window.DelawQuoteEngine.openQuoteModal"
+    },
+    {
+      "intent": "fault_diagnosis",
+      "label": "Diagnose Fault with AI Mentor",
+      "url": "/Ai-Ask.html"
+    },
+    {
+      "intent": "catalog_explore",
+      "label": "Browse 9 Service Divisions",
+      "url": "/shop.html"
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Management System | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .code-editor {
+            font-family: 'JetBrains Mono', ui-monospace, monospace;
+            background: #10243A; color: #e2e8f0; border: 1px solid #1e3a5f;
+            border-radius: 0.85rem; padding: 0.9rem 1rem; font-size: 0.78rem; line-height: 1.55;
+        }
+        .code-editor:focus { outline: none; border-color: #F28C28; box-shadow: 0 0 0 3px rgba(242,140,40,0.2); }
+        .nav-pill.active { background: #10243A; color: #ffffff; box-shadow: 0 6px 16px rgba(16,36,58,0.16); }
+        .nav-pill.active i { color: #F28C28; }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Top Admin Header & Centralized Module Switcher -->
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">EMAIL STUDIO</span></span>
+                </a>
+                <span id="email-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+
+            <!-- Centralized Suite Navigation -->
+            <nav aria-label="Centralized Website Management" class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-th-large mr-1"></i>Admin Hub</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-photo-video mr-1"></i>Media</a>
+                <a href="advertising.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-ad mr-1"></i>Advertising</a>
+                <a href="email-management.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black shadow-sm"><i class="fas fa-envelope mr-1"></i>Email</a>
+                <a href="popup-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-window-restore mr-1"></i>Popups</a>
+                <a href="newsletter-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-newspaper mr-1"></i>Newsletter</a>
+                <a href="../index.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-white transition ml-1">Website</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Access Gate (shown when unauthenticated/forbidden in production) -->
+    <div id="admin-access-gate" class="hidden max-w-lg mx-auto my-16 bg-white rounded-3xl border border-stone-200 p-8 text-center shadow-xl space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-shield-alt"></i></div>
+        <h1 class="font-editorial text-2xl font-black text-stone-950">Administrator Access Required</h1>
+        <p id="admin-gate-reason" class="text-xs text-stone-600 leading-relaxed">Sign in with an authorized administrator account to manage email templates, provider settings, and delivery logs.</p>
+        <div class="flex justify-center gap-3 pt-2">
+            <a href="../auth.html?redirect=admin/email-management.html" class="px-5 py-2.5 rounded-xl bg-[#0b0d12] text-white text-xs font-black">Sign In</a>
+            <a href="../index.html" class="px-5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold text-stone-700">Return to Storefront</a>
+        </div>
+    </div>
+
+    <!-- Main Admin Shell -->
+    <div id="email-admin-shell" class="flex-1 max-w-[1440px] w-full mx-auto flex relative">
+
+        <!-- Sidebar -->
+        <aside class="w-64 shrink-0 bg-white border-r border-stone-200 p-4 flex flex-col gap-1.5 hidden lg:flex">
+            <div class="px-3 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Email Management</div>
+            <button type="button" data-tab="editor" class="nav-pill active w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-paint-brush w-4"></i><span>Templates &amp; Editor</span></button>
+            <button type="button" data-tab="auth-sync" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-user-shield w-4"></i><span>Supabase Auth Sync</span></button>
+            <button type="button" data-tab="settings" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-server w-4"></i><span>Sender &amp; Providers</span></button>
+            <button type="button" data-tab="logs" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-clipboard-list w-4"></i><span>Delivery Logs</span></button>
+
+            <div class="mt-4 pt-4 border-t border-stone-200 space-y-2">
+                <div class="px-3 text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Email Templates</div>
+                <div id="sidebar-template-list" class="space-y-1 max-h-[380px] overflow-y-auto pr-1"></div>
+                <button id="btn-new-template" type="button" class="w-full px-3 py-2 rounded-xl border border-dashed border-amber-500/60 bg-amber-50/70 hover:bg-amber-100 text-[11px] font-black text-amber-900 transition">
+                    <i class="fas fa-plus mr-1"></i>New Custom Template
+                </button>
+            </div>
+        </aside>
+
+        <!-- Workspace -->
+        <main class="flex-1 p-4 md:p-6 space-y-6 min-w-0">
+
+            <!-- Mobile Tab Bar -->
+            <div class="lg:hidden flex flex-wrap gap-2">
+                <button type="button" data-tab="editor" class="nav-pill active px-3 py-2 rounded-xl text-xs font-bold bg-white border border-stone-200">Templates &amp; Editor</button>
+                <button type="button" data-tab="auth-sync" class="nav-pill px-3 py-2 rounded-xl text-xs font-bold bg-white border border-stone-200">Supabase Auth</button>
+                <button type="button" data-tab="settings" class="nav-pill px-3 py-2 rounded-xl text-xs font-bold bg-white border border-stone-200">Providers</button>
+                <button type="button" data-tab="logs" class="nav-pill px-3 py-2 rounded-xl text-xs font-bold bg-white border border-stone-200">Delivery Logs</button>
+            </div>
+
+            <!-- TAB 1: TEMPLATES & VISUAL/RAW HTML EDITOR -->
+            <section id="tab-editor" class="tab-panel active space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3 bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700" id="tpl-category-label">TRANSACTIONAL TEMPLATE</p>
+                        <h1 class="font-editorial text-2xl font-black text-stone-950" id="tpl-heading-title">Welcome Email</h1>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <select id="mobile-template-select" class="lg:hidden px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold bg-white"></select>
+                        <button id="btn-send-test-modal" type="button" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-black transition"><i class="fas fa-paper-plane mr-1.5"></i>Send Test Email</button>
+                        <button id="btn-save-template" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black transition"><i class="fas fa-save mr-1.5"></i>Save Template</button>
+                    </div>
+                </div>
+
+                <!-- Subject & Preheader -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Email Subject Line</label>
+                        <input id="inp-tpl-subject" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-bold" placeholder="Welcome to {{website_name}}, {{user_name}}">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Preheader (Inbox Snippet)</label>
+                        <input id="inp-tpl-preheader" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-medium" placeholder="Short preview text shown in inbox...">
+                    </div>
+                </div>
+
+                <!-- Split Editor + Desktop/Mobile Preview -->
+                <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+                    <!-- Left: Visual / Raw HTML Editor -->
+                    <div class="xl:col-span-6 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-4">
+                        <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+                            <div class="flex items-center gap-2">
+                                <button id="mode-visual-btn" type="button" class="px-3 py-1.5 rounded-lg bg-[#0b0d12] text-white text-xs font-black">Visual Editor</button>
+                                <button id="mode-raw-btn" type="button" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Raw HTML</button>
+                            </div>
+                            <span class="text-[11px] text-stone-500 font-semibold">Key: <code id="tpl-key-badge" class="bg-stone-100 px-1.5 py-0.5 rounded">welcome</code></span>
+                        </div>
+
+                        <!-- Dynamic Variable Chips -->
+                        <div>
+                            <div class="text-[10px] font-black uppercase tracking-wider text-stone-400 mb-1.5">Click to Copy Dynamic Variable</div>
+                            <div id="variable-chips" class="flex flex-wrap gap-1.5">
+                                <button type="button" data-var="{{user_name}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{user_name}}</button>
+                                <button type="button" data-var="{{user_email}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{user_email}}</button>
+                                <button type="button" data-var="{{verification_link}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{verification_link}}</button>
+                                <button type="button" data-var="{{reset_password_link}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{reset_password_link}}</button>
+                                <button type="button" data-var="{{order_number}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{order_number}}</button>
+                                <button type="button" data-var="{{website_name}}" class="var-chip px-2 py-1 rounded-md bg-amber-50 border border-amber-200 text-amber-900 text-[11px] font-mono hover:bg-amber-100">{{website_name}}</button>
+                            </div>
+                        </div>
+
+                        <!-- Visual Editor Form -->
+                        <div id="visual-editor-pane" class="space-y-3">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Logo URL</label>
+                                    <input id="vis-logo" type="url" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Eyebrow Label</label>
+                                    <input id="vis-eyebrow" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-3 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Header Color</label>
+                                    <input id="vis-primary" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Accent / Button</label>
+                                    <input id="vis-accent" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Canvas Bg</label>
+                                    <input id="vis-bg" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Heading Typography</label>
+                                    <select id="vis-font" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                                        <option value='"Plus Jakarta Sans", "Public Sans", sans-serif'>Engineering Heading Sans (Plus Jakarta)</option>
+                                        <option value='"Public Sans", Inter, -apple-system, sans-serif'>Modern Body Sans (Public Sans)</option>
+                                        <option value='Georgia, serif'>Technical Serif (Georgia)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">Main Heading</label>
+                                    <input id="vis-heading" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-stone-600 mb-1">Email Body Content (HTML Paragraphs Supported)</label>
+                                <textarea id="vis-body" rows="5" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-mono"></textarea>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">CTA Button Text</label>
+                                    <input id="vis-btn-text" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                                </div>
+                                <div>
+                                    <label class="block text-[11px] font-bold text-stone-600 mb-1">CTA Button URL / Variable</label>
+                                    <input id="vis-btn-url" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-mono">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-[11px] font-bold text-stone-600 mb-1">Footer Text</label>
+                                <input id="vis-footer" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs">
+                            </div>
+                        </div>
+
+                        <!-- Raw HTML Editor -->
+                        <div id="raw-editor-pane" class="hidden space-y-2">
+                            <div class="flex items-center justify-between text-[11px] text-stone-500">
+                                <span>Editing full responsive HTML source</span>
+                                <button id="btn-rebuild-from-visual" type="button" class="text-amber-700 font-bold hover:underline">Regenerate from Visual Settings</button>
+                            </div>
+                            <textarea id="raw-html-textarea" rows="18" class="code-editor w-full"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Right: Desktop & Mobile Live Preview -->
+                    <div class="xl:col-span-6 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col gap-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3">
+                            <div class="text-xs font-black text-stone-900">Live Preview <span class="text-stone-400 font-normal">(with sample variables)</span></div>
+                            <div class="flex items-center gap-1.5">
+                                <button id="prev-desktop-btn" type="button" class="px-3 py-1.5 rounded-lg bg-[#0b0d12] text-white text-[11px] font-bold"><i class="fas fa-desktop mr-1"></i>Desktop</button>
+                                <button id="prev-mobile-btn" type="button" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-[11px] font-bold"><i class="fas fa-mobile-alt mr-1"></i>Mobile</button>
+                            </div>
+                        </div>
+                        <div class="text-[11px] bg-stone-50 border border-stone-200 rounded-xl px-3 py-2">
+                            <span class="font-bold text-stone-500">Subject:</span> <span id="preview-subject-line" class="font-bold text-stone-900"></span>
+                        </div>
+                        <div class="flex-1 bg-stone-200/70 rounded-2xl p-3 flex justify-center overflow-auto min-h-[540px]">
+                            <iframe id="email-preview-frame" title="Email Preview" sandbox="allow-same-origin" class="bg-white rounded-xl shadow-lg transition-all duration-200 border border-stone-300" style="width:100%;max-width:620px;height:540px;"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: SUPABASE AUTHENTICATION EMAIL TEMPLATES -->
+            <section id="tab-auth-sync" class="tab-panel space-y-6">
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Native Supabase Auth Integration</p>
+                    <h1 class="font-editorial text-2xl font-black text-stone-950">Supabase Authentication Email Templates</h1>
+                    <p class="text-xs text-stone-600 leading-relaxed">
+                        Authentication emails (Email Verification, Password Recovery, Magic Link, Email Change) are dispatched securely by Supabase Auth using your configured Custom SMTP provider (Resend, Brevo, or Amazon SES). Copy any compiled Go-template HTML below directly into <strong>Supabase Dashboard &rarr; Authentication &rarr; Email Templates</strong>.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-5" id="supabase-auth-cards"></div>
+            </section>
+
+            <!-- TAB 3: SENDER & TRANSACTIONAL PROVIDER SETTINGS -->
+            <section id="tab-settings" class="tab-panel space-y-6">
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">SMTP &amp; API Integration</p>
+                            <h1 class="font-editorial text-2xl font-black text-stone-950">Sender Identity &amp; Email Provider</h1>
+                        </div>
+                        <button id="btn-save-settings" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black"><i class="fas fa-save mr-1.5"></i>Save Settings</button>
+                    </div>
+
+                    <!-- Security Notice -->
+                    <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs text-amber-950 flex items-start gap-3">
+                        <i class="fas fa-lock text-amber-700 mt-0.5"></i>
+                        <div>
+                            <strong>Credential Security Guarantee:</strong> API keys (<code>RESEND_API_KEY</code>, <code>BREVO_API_KEY</code>, <code>AWS_ACCESS_KEY_ID</code>, <code>AWS_SECRET_ACCESS_KEY</code>) and SMTP passwords are <strong>never</strong> stored in the database or frontend JavaScript. Set them exclusively in <strong>Supabase Edge Function Secrets</strong> or <strong>Netlify Environment Variables</strong>.
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Active Transactional Provider</label>
+                            <select id="set-provider" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold">
+                                <option value="resend">Resend (Recommended API + Webhooks)</option>
+                                <option value="brevo">Brevo (Sendinblue API + Webhooks)</option>
+                                <option value="ses">Amazon SES v2 (AWS SigV4 + SNS)</option>
+                                <option value="supabase_smtp">Supabase Native Custom SMTP (Auth Only)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Verified Sending Domain</label>
+                            <input id="set-domain" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold" placeholder="delawengineering.netlify.app">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Sender Name</label>
+                            <input id="set-sender-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold" placeholder="DE LAW Electrical & Rewinding Engineering Services">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Sender Email Address</label>
+                            <input id="set-sender-email" type="email" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold" placeholder="delawjoseph0@gmail.com">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Reply-To Address</label>
+                            <input id="set-reply-to" type="email" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold" placeholder="delawjoseph0@gmail.com">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Failure Notification Alert Email</label>
+                            <input id="set-failure-email" type="email" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold" placeholder="delawjoseph0@gmail.com">
+                        </div>
+                    </div>
+
+                    <div class="pt-3 border-t border-stone-100 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Custom SMTP Host (Supabase Auth)</label>
+                            <input id="set-smtp-host" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-mono" placeholder="smtp.resend.com">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">SMTP Port</label>
+                            <input id="set-smtp-port" type="number" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-mono" placeholder="587">
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">SMTP Username</label>
+                            <input id="set-smtp-user" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-mono" placeholder="resend">
+                        </div>
+                    </div>
+
+                    <label class="flex items-center gap-2 text-xs font-bold cursor-pointer">
+                        <input id="set-notify-failure" type="checkbox" class="w-4 h-4 accent-emerald-600">
+                        <span>Log &amp; surface failure notifications when a provider rejects or bounces an email</span>
+                    </label>
+                </div>
+            </section>
+
+            <!-- TAB 4: EMAIL DELIVERY LOGS & FAILURE NOTIFICATIONS -->
+            <section id="tab-logs" class="tab-panel space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Observability &amp; Webhooks</p>
+                        <h1 class="font-editorial text-2xl font-black text-stone-950">Email Delivery Logs</h1>
+                        <p class="text-xs text-stone-500 mt-0.5"><strong>Accepted</strong> means the provider accepted the API request; <strong>Delivered</strong> is recorded only after webhook confirmation.</p>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <select id="logs-status-filter" class="px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold bg-white">
+                            <option value="all">All Statuses</option>
+                            <option value="delivered">Delivered</option>
+                            <option value="accepted">Accepted (Pending Webhook)</option>
+                            <option value="sent">Sent</option>
+                            <option value="bounced">Bounced</option>
+                            <option value="failed">Failed</option>
+                        </select>
+                        <button id="btn-refresh-logs" type="button" class="px-3.5 py-2 rounded-xl bg-[#0b0d12] text-white text-xs font-bold"><i class="fas fa-sync-alt mr-1"></i>Refresh</button>
+                    </div>
+                </div>
+
+                <div id="logs-failure-banner" class="hidden p-4 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-semibold"></div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-x-auto">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-stone-50 border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <tr>
+                                <th class="px-4 py-3">Recipient</th>
+                                <th class="px-4 py-3">Template</th>
+                                <th class="px-4 py-3">Subject</th>
+                                <th class="px-4 py-3">Provider</th>
+                                <th class="px-4 py-3">Status</th>
+                                <th class="px-4 py-3">Detail / Error</th>
+                                <th class="px-4 py-3">Timestamp</th>
+                            </tr>
+                        </thead>
+                        <tbody id="email-logs-tbody" class="divide-y divide-stone-100"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Send Test Email Modal -->
+    <div id="test-email-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-md w-full p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h2 class="font-editorial text-xl font-black text-stone-950">Send Test Email</h2>
+                <button id="close-test-modal" type="button" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 font-black">&times;</button>
+            </div>
+            <div class="space-y-3 text-xs">
+                <div>
+                    <label class="block font-bold text-stone-600 mb-1">Recipient Email</label>
+                    <input id="test-to-email" type="email" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 font-semibold" placeholder="you@example.com">
+                </div>
+                <div>
+                    <label class="block font-bold text-stone-600 mb-1">Sample Client Name (&#123;&#123;user_name&#125;&#125;)</label>
+                    <input id="test-user-name" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200" value="Chukwuemeka Okafor">
+                </div>
+                <div>
+                    <label class="block font-bold text-stone-600 mb-1">Sample Job Number (&#123;&#123;order_number&#125;&#125;)</label>
+                    <input id="test-order-number" type="text" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 font-mono" value="DELAW-849201">
+                </div>
+                <p class="text-[11px] text-stone-500">Dispatches via your configured Supabase Edge Function (<code>send-email</code>) or Netlify Function (<code>email-send</code>).</p>
+                <button id="btn-confirm-send-test" type="button" class="w-full py-2.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-black">Dispatch Test Email</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="email-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/email-templates-defaults.js"></script>
+    <script defer src="../assets/js/email-management-dashboard.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

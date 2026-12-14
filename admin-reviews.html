@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Review Management Studio | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="description" content="Manage DE LAW customer project reviews: moderate feedback, publish official engineering replies, and monitor client sentiment.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://delawengineering.netlify.app/admin-reviews.html">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', sans-serif; background: #F4F6F8; color: #10243A; }
+        h1, h2, h3, .font-heading { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="min-h-screen flex flex-col">
+    <!-- Top Studio Header -->
+    <header class="bg-[#10243A] text-white border-b border-white/10 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-3 no-underline text-white">
+                    <img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Engineering" class="h-10 w-auto max-w-[130px] object-contain rounded-lg bg-[#10243A]">
+                    <span class="font-heading text-lg font-extrabold tracking-tight">DE LAW <span class="text-[#F28C28]">REVIEWS STUDIO</span></span>
+                </a>
+                <span class="px-2.5 py-0.5 rounded-md bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-extrabold uppercase tracking-wider">Admin</span>
+            </div>
+            <nav class="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Home</a>
+                <a href="admin/index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Admin Hub</a>
+                <a href="admin-quotes.html" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white transition">Quote Desk</a>
+                <a href="admin/media-management.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Media Studio</a>
+                <a href="admin-orders.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Job Orders</a>
+                <a href="admin-products.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Service Catalog</a>
+                <a href="order-tracking.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 transition">Job Tracking</a>
+                <a href="shop.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-extrabold hover:bg-[#d97719] transition">Services</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto w-full px-4 md:px-8 py-8 flex-1 space-y-6">
+        <!-- Title + Quick Actions -->
+        <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+                <p class="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#F28C28]">Client Feedback &amp; Moderation</p>
+                <h1 class="font-heading text-3xl md:text-4xl font-extrabold text-[#10243A]">Review Management Studio</h1>
+                <p class="text-sm text-slate-600 mt-1">Moderate verified customer engineering feedback, reply as DE LAW Engineering Desk, and manage project ratings.</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <button id="btn-new-review" type="button" class="px-4 py-2.5 rounded-xl bg-[#10243A] text-white text-xs font-extrabold hover:bg-[#F28C28] hover:text-[#10243A] transition">+ Add Review</button>
+                <button id="btn-reset-reviews" type="button" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-slate-700 text-xs font-bold hover:bg-slate-100 transition">Reset Seed Overrides</button>
+            </div>
+        </div>
+
+        <!-- KPI Stats -->
+        <section id="stats-grid" class="grid grid-cols-2 md:grid-cols-6 gap-3"></section>
+
+        <!-- Filters Bar -->
+        <section class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-sm">
+            <input id="filter-search" type="search" placeholder="Search client, review text, or state..." class="flex-1 min-w-[200px] px-3.5 py-2 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#F28C28]">
+            <select id="filter-category" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-[#F4F6F8]">
+                <option value="All">All Categories</option>
+            </select>
+            <select id="filter-emotion" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-[#F4F6F8]">
+                <option value="All">All Emotions</option>
+                <option value="delighted">Delighted</option>
+                <option value="love">In Love</option>
+                <option value="impressed">Impressed</option>
+                <option value="neutral">Neutral</option>
+                <option value="concerned">Concerned</option>
+            </select>
+            <select id="filter-status" class="px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-[#F4F6F8]">
+                <option value="All">All Statuses</option>
+                <option value="published">Published</option>
+                <option value="hidden">Hidden</option>
+            </select>
+        </section>
+
+        <!-- Reviews List -->
+        <section id="reviews-list" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></section>
+
+        <!-- Two-Way Admin <-> Customer Inquiries Inbox -->
+        <section class="bg-white rounded-3xl border border-slate-200 p-6 space-y-4 shadow-sm">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                    <p class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#F28C28]">Live Engineering Support Channel</p>
+                    <h2 class="font-heading text-2xl font-extrabold text-[#10243A]">Admin &harr; Customer Chat Inbox</h2>
+                </div>
+                <span class="text-xs text-slate-500">Reply to technical quote requests or field support threads.</span>
+            </div>
+            <div id="admin-chat-threads" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <!-- Edit / Add Modal -->
+    <div id="edit-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-slate-200 max-w-lg w-full p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h2 id="modal-title" class="font-heading text-xl font-extrabold text-[#10243A]">Edit Review</h2>
+                <button id="modal-close" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-black">&times;</button>
+            </div>
+            <form id="edit-form" class="space-y-3">
+                <input type="hidden" id="edit-id">
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Client Name</label>
+                        <input id="edit-name" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Location</label>
+                        <input id="edit-location" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm">
+                    </div>
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Service Category</label>
+                        <select id="edit-category" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 text-xs font-bold"></select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Rating</label>
+                        <select id="edit-rating" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 text-xs font-bold">
+                            <option value="5">5 Stars</option>
+                            <option value="4">4 Stars</option>
+                            <option value="3">3 Stars</option>
+                            <option value="2">2 Stars</option>
+                            <option value="1">1 Star</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-600 mb-1">Sentiment</label>
+                        <select id="edit-emotion" class="w-full px-2.5 py-2 rounded-xl border border-slate-200 text-xs font-bold">
+                            <option value="delighted">Delighted</option>
+                            <option value="love">In Love</option>
+                            <option value="impressed">Impressed</option>
+                            <option value="neutral">Neutral</option>
+                            <option value="concerned">Concerned</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-slate-600 mb-1">Status</label>
+                    <select id="edit-status" class="w-full px-3 py-2 rounded-xl border border-slate-200 text-xs font-bold">
+                        <option value="published">Published (Visible on Storefront)</option>
+                        <option value="hidden">Hidden (Moderated)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-[11px] font-bold text-slate-600 mb-1">Review Text</label>
+                    <textarea id="edit-text" rows="3" required class="w-full px-3 py-2 rounded-xl border border-slate-200 text-sm"></textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button id="modal-cancel" type="button" class="px-4 py-2 rounded-xl border border-slate-200 text-xs font-bold">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-[#10243A] text-white text-xs font-extrabold hover:bg-[#F28C28] hover:text-[#10243A] transition">Save Changes</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/reviews-engine.js"></script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const EMOTION_META = {
+                delighted: { label: 'Delighted', cls: 'bg-emerald-50 text-emerald-800 border-emerald-200' },
+                love:      { label: 'In Love',   cls: 'bg-rose-50 text-rose-800 border-rose-200' },
+                impressed: { label: 'Impressed', cls: 'bg-amber-50 text-amber-800 border-amber-200' },
+                neutral:   { label: 'Neutral',   cls: 'bg-slate-100 text-slate-700 border-slate-200' },
+                concerned: { label: 'Concerned', cls: 'bg-red-50 text-red-800 border-red-200' }
+            };
+
+            const cats = (window.DELAW_CATEGORIES || window.HORLLARX_CATEGORIES || []).map(c => c.name);
+            const catList = cats.length ? cats : [
+                'Motor Rewinding & Coil Repairs',
+                'Electrical Installations & Wiring',
+                'Industrial Electrical Engineering',
+                'Solar & Inverter Systems',
+                'Water Pumps & Pressure Systems',
+                'Generator Repair & Servicing',
+                'Appliance & Heating Repairs',
+                'Washing Machine Maintenance'
+            ];
+            const filterCat = document.getElementById('filter-category');
+            const editCat = document.getElementById('edit-category');
+            catList.forEach(c => {
+                filterCat.insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`);
+                editCat.insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`);
+            });
+
+            let pendingDeleteId = null;
+            let confirmReset = false;
+
+            function esc(v) {
+                return String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+            }
+
+            function renderAll() {
+                const all = window.HorllarxReviews ? window.HorllarxReviews.getAllIncludingHidden() : [];
+                const q = document.getElementById('filter-search').value.trim().toLowerCase();
+                const fc = filterCat.value;
+                const fe = document.getElementById('filter-emotion').value;
+                const fs = document.getElementById('filter-status').value;
+
+                const filtered = all.filter(r => {
+                    if (fc !== 'All' && r.category !== fc) return false;
+                    if (fe !== 'All' && r.emotion !== fe) return false;
+                    if (fs !== 'All' && r.status !== fs) return false;
+                    if (q && !(r.name + ' ' + r.location + ' ' + r.review + ' ' + r.category).toLowerCase().includes(q)) return false;
+                    return true;
+                });
+
+                const pubCount = all.filter(r => r.status !== 'hidden').length;
+                const hiddenCount = all.length - pubCount;
+                const avg = all.length ? (all.reduce((s, r) => s + r.rating, 0) / all.length).toFixed(1) : '5.0';
+                const totalReplies = all.reduce((s, r) => s + (r.replies ? r.replies.length : 0), 0);
+                const totalReactions = all.reduce((s, r) => s + Object.values(r.reactions || {}).reduce((a, b) => a + (Number(b) || 0), 0), 0);
+
+                document.getElementById('stats-grid').innerHTML = [
+                    ['Total Reviews', all.length, 'text-[#10243A]'],
+                    ['Published', pubCount, 'text-emerald-700'],
+                    ['Hidden', hiddenCount, 'text-rose-700'],
+                    ['Avg Rating', avg + ' / 5', 'text-[#F28C28]'],
+                    ['Engineering Replies', totalReplies, 'text-blue-700'],
+                    ['Total Reactions', totalReactions, 'text-purple-700']
+                ].map(([label, val, cls]) => `
+                    <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm">
+                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-500">${label}</div>
+                        <div class="text-2xl font-extrabold mt-1 ${cls}">${val}</div>
+                    </div>
+                `).join('');
+
+                const listEl = document.getElementById('reviews-list');
+                if (!filtered.length) {
+                    listEl.innerHTML = `<div class="col-span-full bg-white rounded-3xl border border-slate-200 p-10 text-center text-sm text-slate-500">No reviews match your current filters.</div>`;
+                    return;
+                }
+
+                listEl.innerHTML = filtered.map(r => {
+                    const emo = EMOTION_META[r.emotion] || EMOTION_META.delighted;
+                    const rx = r.reactions || { helpful: 0, love: 0, fire: 0, clap: 0 };
+                    const isDelPending = pendingDeleteId === r.id;
+                    return `
+                    <article class="bg-white rounded-3xl border ${r.status === 'hidden' ? 'border-rose-200 opacity-80' : 'border-slate-200'} p-6 shadow-sm flex flex-col justify-between gap-4">
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div class="flex items-center gap-2">
+                                    <span class="px-2.5 py-1 rounded-md text-[10px] font-extrabold border ${emo.cls}">${emo.label}</span>
+                                    <span class="px-2.5 py-1 rounded-md text-[10px] font-bold bg-slate-100 text-slate-700">${esc(r.category)}</span>
+                                    ${r.status === 'hidden' ? '<span class="px-2.5 py-1 rounded-md text-[10px] font-extrabold bg-rose-100 text-rose-700">HIDDEN</span>' : ''}
+                                </div>
+                                <div class="text-[#F28C28] text-xs font-extrabold">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</div>
+                            </div>
+                            <p class="text-sm text-slate-700 leading-relaxed">"${esc(r.review)}"</p>
+                            <div class="flex flex-wrap items-center justify-between text-xs text-slate-500">
+                                <span><strong class="text-[#10243A]">${esc(r.name)}</strong> &bull; ${esc(r.location)}</span>
+                                <span>${esc(r.date)}</span>
+                            </div>
+
+                            <div class="flex flex-wrap items-center gap-2 pt-1">
+                                <button type="button" data-rx="${r.id}:helpful" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-amber-50 text-xs font-bold transition">Helpful (${rx.helpful || 0})</button>
+                                <button type="button" data-rx="${r.id}:love" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-rose-50 text-xs font-bold transition">Love (${rx.love || 0})</button>
+                                <button type="button" data-rx="${r.id}:fire" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-orange-50 text-xs font-bold transition">Solid (${rx.fire || 0})</button>
+                                <button type="button" data-rx="${r.id}:clap" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-emerald-50 text-xs font-bold transition">Endorse (${rx.clap || 0})</button>
+                            </div>
+
+                            ${(r.replies && r.replies.length) ? `
+                            <div class="bg-[#F4F6F8] rounded-2xl p-3.5 space-y-2 border border-slate-200/80">
+                                ${r.replies.map(rep => `
+                                    <div class="flex items-start justify-between gap-2 text-xs">
+                                        <div>
+                                            <span class="font-extrabold text-[#10243A]">${esc(rep.author)}</span>
+                                            <span class="text-slate-400 text-[10px] ml-1">${esc(rep.date)}</span>
+                                            <p class="text-slate-700 mt-0.5">${esc(rep.text)}</p>
+                                        </div>
+                                        <button type="button" data-del-reply="${r.id}:${rep.id}" class="text-rose-600 hover:text-rose-800 font-bold text-[11px]">Delete</button>
+                                    </div>
+                                `).join('')}
+                            </div>` : ''}
+
+                            <form data-reply-form="${r.id}" class="flex gap-2">
+                                <input name="replyText" required placeholder="Write an official engineering team reply..." class="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-xs">
+                                <button type="submit" class="px-3.5 py-2 rounded-xl bg-[#10243A] text-white text-xs font-bold hover:bg-[#F28C28] hover:text-[#10243A] transition">Reply</button>
+                            </form>
+                        </div>
+
+                        <div class="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex gap-2">
+                                <button type="button" data-edit="${r.id}" class="px-3 py-1.5 rounded-lg bg-[#10243A] text-white text-xs font-bold hover:bg-[#F28C28] hover:text-[#10243A] transition">Edit / Modify</button>
+                                <button type="button" data-toggle-status="${r.id}" class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-bold hover:bg-slate-100 transition">${r.status === 'hidden' ? 'Publish' : 'Hide'}</button>
+                            </div>
+                            ${isDelPending
+                                ? `<div class="flex gap-1.5">
+                                     <button type="button" data-delete-confirm="${r.id}" class="px-3 py-1.5 rounded-lg bg-rose-600 text-white text-xs font-extrabold">Confirm Delete</button>
+                                     <button type="button" data-delete-cancel class="px-2.5 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">Cancel</button>
+                                   </div>`
+                                : `<button type="button" data-delete="${r.id}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-200 text-xs font-bold hover:bg-rose-600 hover:text-white transition">Delete</button>`
+                            }
+                        </div>
+                    </article>`;
+                }).join('');
+
+                listEl.querySelectorAll('[data-rx]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const [id, key] = btn.getAttribute('data-rx').split(':');
+                        window.HorllarxReviews.react(id, key);
+                    });
+                });
+                listEl.querySelectorAll('[data-reply-form]').forEach(form => {
+                    form.addEventListener('submit', e => {
+                        e.preventDefault();
+                        const id = form.getAttribute('data-reply-form');
+                        const txt = form.querySelector('input[name="replyText"]').value.trim();
+                        if (txt) window.HorllarxReviews.addReply(id, { author: 'DE LAW Engineering Desk', text: txt });
+                    });
+                });
+                listEl.querySelectorAll('[data-del-reply]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const [revId, repId] = btn.getAttribute('data-del-reply').split(':');
+                        window.HorllarxReviews.deleteReply(revId, repId);
+                    });
+                });
+                listEl.querySelectorAll('[data-toggle-status]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-toggle-status');
+                        const item = all.find(x => x.id === id);
+                        if (item) window.HorllarxReviews.update(id, { status: item.status === 'hidden' ? 'published' : 'hidden' });
+                    });
+                });
+                listEl.querySelectorAll('[data-delete]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        pendingDeleteId = btn.getAttribute('data-delete');
+                        renderAll();
+                    });
+                });
+                listEl.querySelectorAll('[data-delete-cancel]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        pendingDeleteId = null;
+                        renderAll();
+                    });
+                });
+                listEl.querySelectorAll('[data-delete-confirm]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-delete-confirm');
+                        pendingDeleteId = null;
+                        window.HorllarxReviews.remove(id);
+                    });
+                });
+                listEl.querySelectorAll('[data-edit]').forEach(btn => {
+                    btn.addEventListener('click', () => openModal(all.find(x => x.id === btn.getAttribute('data-edit'))));
+                });
+            }
+
+            const modal = document.getElementById('edit-modal');
+            function openModal(review) {
+                document.getElementById('modal-title').textContent = review ? 'Edit / Modify Review' : 'Add New Review';
+                document.getElementById('edit-id').value = review ? review.id : '';
+                document.getElementById('edit-name').value = review ? review.name : '';
+                document.getElementById('edit-location').value = review ? review.location : 'Sango Ota, Ogun State';
+                document.getElementById('edit-category').value = review ? review.category : catList[0];
+                document.getElementById('edit-rating').value = review ? String(review.rating) : '5';
+                document.getElementById('edit-emotion').value = review ? (review.emotion || 'delighted') : 'delighted';
+                document.getElementById('edit-status').value = review ? (review.status || 'published') : 'published';
+                document.getElementById('edit-text').value = review ? review.review : '';
+                modal.classList.remove('hidden');
+            }
+            function closeModal() { modal.classList.add('hidden'); }
+
+            document.getElementById('btn-new-review').addEventListener('click', () => openModal(null));
+            document.getElementById('modal-close').addEventListener('click', closeModal);
+            document.getElementById('modal-cancel').addEventListener('click', closeModal);
+            const resetBtn = document.getElementById('btn-reset-reviews');
+            resetBtn.addEventListener('click', () => {
+                if (!confirmReset) {
+                    confirmReset = true;
+                    resetBtn.textContent = 'Click again to confirm reset';
+                    setTimeout(() => {
+                        confirmReset = false;
+                        resetBtn.textContent = 'Reset Seed Overrides';
+                    }, 4000);
+                    return;
+                }
+                confirmReset = false;
+                resetBtn.textContent = 'Reset Seed Overrides';
+                window.HorllarxReviews.resetAll();
+            });
+
+            document.getElementById('edit-form').addEventListener('submit', e => {
+                e.preventDefault();
+                const id = document.getElementById('edit-id').value;
+                const payload = {
+                    name: document.getElementById('edit-name').value.trim(),
+                    location: document.getElementById('edit-location').value.trim(),
+                    category: document.getElementById('edit-category').value,
+                    rating: parseInt(document.getElementById('edit-rating').value, 10) || 5,
+                    emotion: document.getElementById('edit-emotion').value,
+                    status: document.getElementById('edit-status').value,
+                    review: document.getElementById('edit-text').value.trim()
+                };
+                if (id) window.HorllarxReviews.update(id, payload);
+                else window.HorllarxReviews.add(payload);
+                closeModal();
+            });
+
+            ['filter-search', 'filter-category', 'filter-emotion', 'filter-status'].forEach(id => {
+                document.getElementById(id).addEventListener('input', renderAll);
+                document.getElementById(id).addEventListener('change', renderAll);
+            });
+
+            window.addEventListener('hfhReviewsUpdated', renderAll);
+            renderAll();
+
+            function renderAdminChatThreads() {
+                const host = document.getElementById('admin-chat-threads');
+                if (!host || !window.HorllarxAIConcierge) return;
+                const threads = Object.values(window.HorllarxAIConcierge.getThreads() || {});
+                if (!threads.length) {
+                    host.innerHTML = '<div class="col-span-full text-sm text-slate-500 py-4">No active customer chat threads yet.</div>';
+                    return;
+                }
+                host.innerHTML = threads.map(t => `
+                    <div class="rounded-2xl border border-slate-200 p-4 bg-[#F4F6F8] space-y-3">
+                        <div class="flex items-center justify-between text-xs">
+                            <strong class="text-[#10243A]">${esc(t.clientName || t.clientId)}</strong>
+                            <span class="text-[10px] text-slate-500">${esc(t.clientId)}</span>
+                        </div>
+                        <div class="max-h-40 overflow-y-auto space-y-1.5 text-xs bg-white rounded-xl p-3 border border-slate-200">
+                            ${(t.messages || []).slice(-8).map(m => `
+                                <div><strong class="${m.sender === 'admin' ? 'text-emerald-700' : (m.sender === 'ai' ? 'text-[#F28C28]' : 'text-[#10243A]')}">${esc(m.sender.toUpperCase())}:</strong> ${esc(m.text)}</div>
+                            `).join('')}
+                        </div>
+                        <form data-admin-chat="${esc(t.clientId)}" class="flex gap-2">
+                            <input name="msg" required placeholder="Reply to client request..." class="flex-1 px-3 py-2 rounded-xl border border-slate-200 text-xs bg-white">
+                            <button type="submit" class="px-4 py-2 rounded-xl bg-[#10243A] text-white text-xs font-extrabold hover:bg-[#F28C28] hover:text-[#10243A] transition">Send</button>
+                        </form>
+                    </div>
+                `).join('');
+                host.querySelectorAll('[data-admin-chat]').forEach(f => {
+                    f.addEventListener('submit', (e) => {
+                        e.preventDefault();
+                        const cid = f.getAttribute('data-admin-chat');
+                        const txt = f.querySelector('input[name="msg"]').value.trim();
+                        if (txt) window.HorllarxAIConcierge.sendAdminReply(cid, txt);
+                    });
+                });
+            }
+            window.addEventListener('hfhConciergeUpdated', renderAdminChatThreads);
+            setTimeout(renderAdminChatThreads, 150);
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            if (!gate.ok) {
+                const main = document.querySelector('main') || document.body;
+                main.innerHTML = '<div class="max-w-xl mx-auto my-16 bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-extrabold text-[#10243A]">Administrator Access Required</h1><p class="text-sm text-slate-600">' +
+                    (gate.reason === 'unauthenticated' ? 'Please sign in with an authorized administrator account.' : (gate.reason === 'not-configured' ? 'Supabase authentication must be configured for admin access on this site.' : 'Your account does not have administrator privileges.')) +
+                    '</p><a href="auth.html?redirect=admin-reviews.html" class="inline-block px-5 py-2.5 rounded-xl bg-[#10243A] text-white text-xs font-extrabold">Sign In as Admin</a></div>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/ai-concierge-3d.js"></script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull;
+        Website developed by <a href="jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

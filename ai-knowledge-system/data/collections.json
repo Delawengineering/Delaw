@@ -1,0 +1,30 @@
+[
+  {
+    "id": "motor-rewinding-workshop",
+    "title": "Electric Motor Rewinding & Diagnostics",
+    "subtitle": "Class-F Copper Rewinding, Voltage Stabilizers & Workshop Testing",
+    "category": "Motor Rewinding & Coil Repairs",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0037_1e3e48d5.jpg"
+  },
+  {
+    "id": "solar-inverter-power",
+    "title": "DELAW Fire-Safe Solar & Lithium Systems",
+    "subtitle": "MPPT Inverters, LiFePO4 Batteries & Commercial Power Walls",
+    "category": "Solar & Inverter Systems",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0043_8abe3e04.jpg"
+  },
+  {
+    "id": "architectural-lighting",
+    "title": "Architectural POP Ceiling & Linear LED Lighting",
+    "subtitle": "Layered Recessed POP Profiles, Cove Strips & Chandeliers",
+    "category": "Architectural & POP LED Lighting",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0040_66452b7c.jpg"
+  },
+  {
+    "id": "appliance-workshop",
+    "title": "Commercial Washers, Dryers & Appliances",
+    "subtitle": "Laundromat, Kitchen & Residential Diagnostics Across 3 States",
+    "category": "Washing Machine Maintenance",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/markus-kammermann-8Mys18pKTfI-unsplash_7ead8df3.jpg"
+  }
+]

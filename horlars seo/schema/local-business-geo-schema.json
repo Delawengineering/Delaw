@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Horllarx Fashion Home",
+  "url": "https://horllarxfashionhome.netlify.app",
+  "telephone": [
+    "+2349137925237",
+    "+2348112967569"
+  ],
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.5244,
+    "longitude": 3.3792
+  },
+  "areaServed": [
+    "Lagos",
+    "Ogun State",
+    "Abuja",
+    "Port Harcourt",
+    "Ibadan",
+    "Nigeria"
+  ]
+}

@@ -1,0 +1,456 @@
+# TASK: REVERSE-ENGINEER MY ENTIRE WEBSITE AND GENERATE ITS COMPLETE ORIGINAL MASTER BUILD PROMPT FROM A–Z
+
+Act as an expert software architect, senior full-stack developer, UI/UX designer, technical documentation specialist and AI prompt engineer.
+
+I want you to thoroughly inspect my ENTIRE EXISTING WEBSITE PROJECT and reconstruct a comprehensive master AI development prompt that describes how this website was originally conceived, designed, developed and implemented.
+
+Your primary objective is to generate a highly detailed, reusable WEBSITE MASTER BUILD PROMPT that another AI coding agent could use to recreate my existing website as closely as possible, from scratch.
+
+IMPORTANT: Do not start rebuilding or modifying my website. This task is primarily for inspection, analysis, documentation and prompt generation.
+
+## 1. COMPLETE PROJECT INSPECTION
+
+Inspect every accessible part of my project, including:
+
+- All source code files.
+- HTML files.
+- CSS files.
+- JavaScript files.
+- React components, if applicable.
+- TypeScript files, if applicable.
+- Configuration files.
+- Package files.
+- Dependencies.
+- Assets and images.
+- Icons and logos.
+- Fonts.
+- Videos and animations.
+- Product databases.
+- JSON files.
+- CSV files.
+- SEO files and directories.
+- Sitemap files.
+- Robots.txt.
+- Manifest.json.
+- Documentation.
+- API integrations.
+- Third-party integrations.
+- Routing systems.
+- Backend functionality, if accessible.
+- Authentication systems, if applicable.
+- Database connections, if accessible.
+- Hosting and deployment configurations.
+
+Inspect nested directories and hidden configuration files where accessible.
+
+Do not limit the inspection to the homepage or visible pages.
+
+## 2. RECONSTRUCT THE ORIGINAL WEBSITE CONCEPT
+
+Determine and document:
+
+- Website name and brand identity.
+- Business purpose.
+- Industry and niche.
+- Target audience.
+- Geographic market.
+- Website objectives.
+- Main services or products.
+- Business model.
+- Unique selling propositions.
+- Brand positioning.
+- Overall user experience.
+
+Explain what the website is designed to achieve.
+
+## 3. RECONSTRUCT THE COMPLETE DESIGN SYSTEM
+
+Analyze the existing interface and document:
+
+- Overall design style.
+- Color palette and exact color values where discoverable.
+- Typography and font families.
+- Font sizes and weights.
+- Spacing system.
+- Layout structure.
+- Grid systems.
+- Border styles.
+- Shadows.
+- Buttons.
+- Cards.
+- Navigation.
+- Headers.
+- Footers.
+- Icons.
+- Image styles.
+- Backgrounds.
+- Animations.
+- Hover effects.
+- Transitions.
+- Responsive breakpoints.
+
+Describe the visual appearance of every major interface component.
+
+Include desktop, tablet and mobile layouts.
+
+## 4. DOCUMENT EVERY WEBSITE PAGE
+
+Identify every existing page and route.
+
+For each page, document:
+
+1. Page name.
+2. Page URL or route.
+3. Purpose.
+4. Layout.
+5. Components.
+6. Text content.
+7. Images and assets.
+8. Buttons and actions.
+9. Interactive elements.
+10. Navigation connections.
+11. SEO configuration.
+12. Responsive behavior.
+
+Include the homepage, category pages, product pages, search pages, about pages, contact pages, policy pages, checkout pages and other pages actually present.
+
+Do not assume pages exist when they cannot be verified.
+
+## 5. RECONSTRUCT ALL WEBSITE FUNCTIONALITIES
+
+Inspect and document every functional feature.
+
+Examples include:
+
+- Navigation menus.
+- Dropdown menus.
+- Mobile navigation.
+- Search functionality.
+- Product filtering.
+- Product sorting.
+- Category navigation.
+- Product details.
+- Shopping cart.
+- Wishlist.
+- Checkout.
+- Forms.
+- Contact functionality.
+- WhatsApp integration.
+- Social sharing.
+- User accounts.
+- Login and registration.
+- Payment integrations.
+- Notifications.
+- Interactive elements.
+- Animations.
+- Dynamic content.
+- API requests.
+- Data management.
+
+For each feature, explain how it works, its user interactions, its dependencies and its implementation.
+
+Only document features that exist or are supported by evidence in the project.
+
+## 6. RECONSTRUCT THE PRODUCT AND CONTENT SYSTEM
+
+Inspect all product and content databases.
+
+Document:
+
+- Product structure.
+- Product IDs.
+- Product names.
+- Descriptions.
+- Categories.
+- Subcategories.
+- Attributes.
+- Prices.
+- Images.
+- Image paths.
+- Product tags.
+- Search keywords.
+- Product URLs.
+- Related products.
+- Category relationships.
+
+Explain how products are loaded, displayed, searched and organized.
+
+## 7. RECONSTRUCT THE TECHNICAL ARCHITECTURE
+
+Identify the actual technologies used.
+
+Document:
+
+- Programming languages.
+- Frontend framework.
+- Backend framework, if applicable.
+- CSS framework.
+- Libraries.
+- Dependencies.
+- Routing architecture.
+- State management.
+- Data storage.
+- APIs.
+- Authentication.
+- Database.
+- Hosting platform.
+- Build system.
+- Deployment process.
+- Environment variables.
+- External services.
+
+Explain the relationship between the different parts of the application.
+
+Never assume a technology is used without finding evidence.
+
+## 8. RECONSTRUCT THE COMPLETE SEO SYSTEM
+
+Inspect and document:
+
+- Title tags.
+- Meta descriptions.
+- Canonical URLs.
+- Robots directives.
+- Open Graph metadata.
+- Twitter Card metadata.
+- JSON-LD structured data.
+- Product schema.
+- Organization schema.
+- Breadcrumb schema.
+- Image metadata.
+- Alt attributes.
+- Sitemap files.
+- Sitemap index.
+- Robots.txt.
+- Internal linking.
+- Category SEO.
+- Product SEO.
+- Keyword databases.
+- RSS and Atom feeds, if present.
+- Google Search Console preparation.
+- Bing Webmaster Tools preparation.
+- IndexNow, if implemented.
+- AI search optimization files, including llms.txt, if present.
+
+Explain how the website's SEO system operates and how it should be recreated.
+
+## 9. RECONSTRUCT THE USER JOURNEY
+
+Describe the complete customer journey from entering the website to completing the main intended action.
+
+Document:
+
+- Landing experience.
+- Navigation.
+- Product or service discovery.
+- Search and filtering.
+- Product evaluation.
+- Calls to action.
+- Contact or purchase process.
+- Confirmation and feedback.
+
+Include relevant decision points and interactions.
+
+## 10. IDENTIFY ALL EXTERNAL INTEGRATIONS
+
+Inspect the project for:
+
+- Payment providers.
+- WhatsApp.
+- Email services.
+- Analytics.
+- Google services.
+- Bing services.
+- Social media integrations.
+- APIs.
+- Cloud storage.
+- Hosting.
+- Third-party libraries.
+- Other external platforms.
+
+Explain what each integration does and how it connects to the website.
+
+Never expose secret API keys, passwords, tokens or private credentials in the generated prompt.
+
+## 11. RECONSTRUCT THE ORIGINAL AI WEBSITE-BUILDING PROMPT
+
+Using all the evidence gathered, write a comprehensive master prompt that could be submitted to another AI coding agent to recreate this website from scratch.
+
+The reconstructed prompt must contain:
+
+A. Project overview.
+
+B. Website concept and business requirements.
+
+C. Brand identity and design direction.
+
+D. Complete design system.
+
+E. Technology stack.
+
+F. Project architecture.
+
+G. Folder and file structure.
+
+H. Complete page and route requirements.
+
+I. Detailed page-by-page design instructions.
+
+J. All UI components.
+
+K. All interactive features.
+
+L. Product and content management.
+
+M. Data structures.
+
+N. API and external integrations.
+
+O. User journeys.
+
+P. SEO implementation.
+
+Q. Open Graph and social sharing.
+
+R. Structured data.
+
+S. Mobile responsiveness.
+
+T. Accessibility.
+
+U. Performance optimization.
+
+V. Security requirements.
+
+W. Hosting and deployment.
+
+X. Testing and quality assurance.
+
+Y. Maintenance and scalability.
+
+Z. Final acceptance criteria.
+
+Make the reconstructed prompt sufficiently detailed that a capable AI developer can understand the website without needing access to this original project.
+
+## 12. DISTINGUISH VERIFIED INFORMATION FROM INFERENCES
+
+This is extremely important.
+
+Do not invent missing information.
+
+Use these classifications:
+
+- VERIFIED: Directly confirmed by source code or project files.
+- OBSERVED: Identified from the visible website interface.
+- INFERRED: Reasonably deduced from available evidence.
+- UNKNOWN: Cannot be established from the accessible project.
+
+Clearly mark uncertain information.
+
+If a feature appears on the interface but its backend implementation is unavailable, document that limitation.
+
+Do not claim to have inspected external services or databases that are inaccessible.
+
+## 13. REQUIRED OUTPUT FILES
+
+Create a dedicated directory:
+
+website-reconstruction/
+
+Inside it, generate the following:
+
+1. MASTER-WEBSITE-BUILD-PROMPT.md
+
+The complete reconstructed website development prompt, from A–Z.
+
+2. WEBSITE-OVERVIEW.md
+
+Website concept, business objectives, audience and brand identity.
+
+3. DESIGN-SYSTEM.md
+
+Colors, typography, layouts, components, responsiveness and visual guidelines.
+
+4. WEBSITE-PAGES-AND-ROUTES.md
+
+Every discovered page, route and its detailed functionality.
+
+5. WEBSITE-FUNCTIONALITIES.md
+
+Complete inventory and explanation of interactive features.
+
+6. TECHNICAL-ARCHITECTURE.md
+
+Technology stack, dependencies, application architecture and integrations.
+
+7. PRODUCT-AND-CONTENT-STRUCTURE.md
+
+Product databases, categories, content models and data relationships.
+
+8. SEO-AND-METADATA.md
+
+Complete technical SEO and structured data implementation.
+
+9. USER-JOURNEYS.md
+
+Customer journeys and website interaction flows.
+
+10. PROJECT-FILE-STRUCTURE.md
+
+Organized directory and file inventory.
+
+11. EXTERNAL-INTEGRATIONS.md
+
+Third-party services and integrations.
+
+12. RECONSTRUCTION-REPORT.md
+
+Inspection methodology, verified findings, inferred information, unknowns and limitations.
+
+13. README.md
+
+Explain all generated documentation and how to use the master prompt.
+
+## 14. MASTER PROMPT QUALITY REQUIREMENTS
+
+The MASTER-WEBSITE-BUILD-PROMPT.md must:
+
+- Be comprehensive and detailed.
+- Be written as direct instructions to an AI website developer.
+- Contain enough technical detail to recreate the website.
+- Preserve the original brand identity.
+- Reproduce the existing visual design as closely as possible.
+- Reproduce all verified pages and functionality.
+- Preserve the original user experience.
+- Include actual technology requirements where verified.
+- Include complete responsive design instructions.
+- Include SEO and performance requirements.
+- Avoid unnecessary features that are not present in the original website.
+- Identify features that require additional backend implementation.
+
+Do not produce a generic website-building prompt.
+
+It must be specific to the actual website inspected.
+
+## 15. FINAL QUALITY CHECK
+
+Before completing the task:
+
+1. Confirm that the entire accessible project was inspected.
+2. Confirm that all discovered pages were documented.
+3. Confirm that all major functionalities were documented.
+4. Confirm that the design system was reconstructed.
+5. Confirm that the technology stack was identified.
+6. Confirm that SEO implementation was documented.
+7. Confirm that the master prompt covers all A–Z requirements.
+8. Confirm that unknown information is clearly identified.
+9. Confirm that no private credentials were exposed.
+10. Confirm that all documentation files were created successfully.
+
+## FINAL INSTRUCTION
+
+Do not modify, redesign, rebuild or replace my existing website.
+
+Your assignment is to reverse-engineer the existing website and generate a complete, professional, highly detailed and reusable AI WEBSITE MASTER BUILD PROMPT from A–Z.
+
+The final result must be specific enough that I can give MASTER-WEBSITE-BUILD-PROMPT.md to another AI coding agent and instruct it to recreate my website as closely as possible, including its design, pages, content structure, features, functionality, technical architecture and SEO system.

@@ -1,0 +1,135 @@
+/**
+ * DE LAW ELECTRICAL & REWINDING ENGINEERING SERVICES
+ * Brand Design System & Component Tokens
+ * Palette: Navy Blue (#10243A), Industrial Orange (#F28C28), White (#FFFFFF),
+ * Metallic Grey (#697586), Light Surface (#F4F6F8)
+ */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --delaw-navy: #10243A;
+  --delaw-navy-dark: #0A1828;
+  --delaw-navy-soft: #1B3654;
+  --delaw-orange: #F28C28;
+  --delaw-orange-hover: #D97719;
+  --delaw-white: #FFFFFF;
+  --delaw-slate: #697586;
+  --delaw-bg: #F4F6F8;
+  --delaw-border: #DCE2E8;
+  --delaw-text: #0F172A;
+}
+
+html, body {
+  font-family: 'Public Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--delaw-bg);
+  color: var(--delaw-text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-display, .font-editorial {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.font-mono, .tabular-nums {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official DE LAW Logo Integrity — Never crop, stretch, or distort */
+.delaw-logo-frame {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #FFFFFF;
+  border: 1px solid var(--delaw-border);
+  border-radius: 0.75rem;
+  padding: 4px 8px;
+  height: 46px;
+  max-width: 140px;
+  flex-shrink: 0;
+}
+
+.delaw-logo-frame--dark {
+  background: #10243A;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.delaw-logo-frame--lg {
+  height: 68px;
+  max-width: 190px;
+  padding: 6px 12px;
+  border-radius: 1rem;
+}
+
+.delaw-logo-img {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Card & Surface Elevation */
+.delaw-card {
+  background: #FFFFFF;
+  border: 1px solid var(--delaw-border);
+  border-radius: 1.25rem;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.delaw-card:hover {
+  transform: translateY(-3px);
+  border-color: #CBD5E1;
+  box-shadow: 0 14px 30px rgba(16, 36, 58, 0.08);
+}
+
+.delaw-card img {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.delaw-card:hover img {
+  transform: scale(1.03);
+}
+
+/* Active currency switch override matching industrial palette */
+.active-currency {
+  background: #FFFFFF !important;
+  color: #10243A !important;
+  box-shadow: 0 1px 4px rgba(16, 36, 58, 0.18);
+  font-weight: 800 !important;
+}
+
+/* Clean engineering placeholder when specific photo is not yet uploaded */
+.delaw-media-placeholder {
+  background: linear-gradient(135deg, #10243A 0%, #1B3654 100%);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.5rem;
+  position: relative;
+}
+
+/* Dropdown & scrollbar helpers */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.nav-dropdown:hover .nav-dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+.nav-dropdown-menu { opacity: 0; visibility: hidden; transform: translateY(8px); transition: all 0.2s ease; }
+
+/* Print Stylesheet for Quotations, Invoices, and Service Receipts */
+@media print {
+  header, nav, footer, .no-print, #kedi-wa-sticky, #kedi-notif-bell, .hfh-site-directory, #kedi-location-map-section {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .print-only-doc {
+    box-shadow: none !important;
+    border: 1px solid #CBD5E1 !important;
+  }
+}

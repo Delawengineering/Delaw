@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Service &amp; Equipment Catalog Admin | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="description" content="Manage DE LAW engineering services, PowerZen inverters, electric motor rewinding packages, and verified workshop imagery in Supabase.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://delawengineering.netlify.app/admin-products.html">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Public Sans', sans-serif; background: #F4F6F8; color: #10243A; }
+        h1, h2, h3, .font-heading { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-[#10243A] text-white border-b border-white/10 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 no-underline text-white">
+                <img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Engineering" class="h-10 w-auto max-w-[130px] object-contain rounded-lg bg-[#10243A]">
+                <span class="font-heading text-lg font-extrabold">DE LAW <span class="text-[#F28C28]">CATALOG ADMIN</span></span>
+            </a>
+            <nav class="flex flex-wrap gap-2 text-xs font-bold">
+                <a href="admin/index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20">Admin Hub</a>
+                <a href="admin-quotes.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-extrabold">Quote Desk</a>
+                <a href="admin/media-management.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20">Media Studio</a>
+                <a href="admin/product-importer.html" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold">Bulk Importer</a>
+                <a href="admin-orders.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20">Job Orders</a>
+                <a href="admin-reviews.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20">Reviews Studio</a>
+                <a href="shop.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20">View Services</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto w-full px-4 md:px-8 py-8 flex-1 space-y-6">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+            <div>
+                <p class="text-[11px] font-extrabold uppercase tracking-[0.22em] text-[#F28C28]">Supabase Catalog &amp; Workshop Equipment</p>
+                <h1 class="font-heading text-3xl font-extrabold text-[#10243A]">Engineering Services &amp; Equipment Manager</h1>
+                <p id="sb-status" class="text-xs text-slate-600 mt-1">Checking Supabase connection...</p>
+            </div>
+            <div class="flex flex-wrap gap-2">
+                <a href="admin/product-importer.html" class="px-4 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#10243A] text-xs font-extrabold transition">Bulk Import Manifest</a>
+                <button id="btn-add-prod" type="button" class="px-4 py-2.5 rounded-xl bg-[#10243A] text-white text-xs font-extrabold hover:bg-[#F28C28] hover:text-[#10243A] transition">+ New Service / Unit</button>
+            </div>
+        </div>
+
+        <!-- Search & Filter Bar -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center gap-3 shadow-sm">
+            <input id="prod-search" type="search" placeholder="Search by service, motor rating, SKU, or subcategory..." class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs flex-1 min-w-[200px]">
+            <select id="prod-cat-filter" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white">
+                <option value="all">All Categories</option>
+            </select>
+            <select id="prod-status-filter" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold bg-white">
+                <option value="all">All Statuses</option>
+                <option value="published">Published Only</option>
+                <option value="draft">Drafts Pending Review</option>
+                <option value="needs_review">Flagged (Needs Review)</option>
+                <option value="rejected">Rejected / Duplicates</option>
+                <option value="active">Active Only</option>
+                <option value="inactive">Inactive Only</option>
+                <option value="featured">Featured</option>
+                <option value="new">New Solutions</option>
+                <option value="bestseller">Most Requested</option>
+            </select>
+            <span id="prod-count-pill" class="text-xs font-bold text-slate-500">0 items</span>
+        </div>
+
+        <div id="prod-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </main>
+
+    <div id="prod-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-slate-200 max-w-xl w-full max-h-[92vh] overflow-y-auto p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h2 id="pm-title" class="font-heading text-xl font-extrabold text-[#10243A]">Service / Equipment Details</h2>
+                <button id="pm-close" type="button" class="w-8 h-8 rounded-full bg-slate-100 font-black">&times;</button>
+            </div>
+            <div id="pm-error-banner" class="hidden rounded-xl bg-rose-50 border border-rose-200 px-3.5 py-2.5 text-xs font-bold text-rose-700"></div>
+            <form id="pm-form" class="space-y-3 text-xs">
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Service / SKU ID</label>
+                        <input id="pm-id" required class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="DELAW-MOT-001">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Engineering Category</label>
+                        <input id="pm-cat" required class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="Motor Rewinding & Coil Repairs">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Service / Equipment Name</label>
+                        <input id="pm-name" required class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="3-Phase Electric Motor Stator Rewinding">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Subcategory</label>
+                        <input id="pm-subcat" class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="Industrial Coil Winding">
+                    </div>
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Base Estimate (NGN, 0 = WhatsApp Quote)</label>
+                        <input id="pm-price" type="number" min="0" value="0" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Standard Rate (Optional)</label>
+                        <input id="pm-orig-price" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Units / Slots</label>
+                        <input id="pm-stock" type="number" min="0" value="25" required class="w-full px-3 py-2 rounded-xl border border-slate-200">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Capacity / Tiers (comma-separated)</label>
+                        <input id="pm-sizes" value="1HP - 5HP, 7.5HP - 15HP, Site Inspection" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Specs / Modes (comma-separated)</label>
+                        <input id="pm-colors" value="Copper Winding, Industrial Spec" class="w-full px-3 py-2 rounded-xl border border-slate-200">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">Image URL or Upload to Supabase</label>
+                    <input id="pm-img" required class="w-full px-3 py-2 rounded-xl border border-slate-200 mb-2" placeholder="public/assets/aistudio/inverter__4__1f0b6220.jpg">
+                    <input id="pm-file" type="file" accept="image/*" class="text-xs">
+                </div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">Additional Gallery URLs (comma-separated, optional)</label>
+                    <input id="pm-gallery" class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="public/assets/aistudio/inverter__5__a660e573.jpg">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Publication Status</label>
+                        <select id="pm-pub-status" class="w-full px-3 py-2 rounded-xl border border-slate-200 bg-white font-bold">
+                            <option value="published">Published</option>
+                            <option value="draft">Draft (Hidden from Store)</option>
+                            <option value="rejected">Rejected</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Tags (comma-separated)</label>
+                        <input id="pm-tags" class="w-full px-3 py-2 rounded-xl border border-slate-200" placeholder="Motor Rewinding, Solar, Sango Ota">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">Technical Scope Description</label>
+                    <textarea id="pm-desc" rows="2" class="w-full px-3 py-2 rounded-xl border border-slate-200"></textarea>
+                </div>
+                <div class="flex flex-wrap gap-4 pt-1 font-bold">
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input id="pm-active" type="checkbox" checked class="accent-emerald-600"><span>Active</span></label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input id="pm-featured" type="checkbox" class="accent-[#F28C28]"><span>Featured</span></label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input id="pm-new" type="checkbox" class="accent-sky-600"><span>New Solution</span></label>
+                    <label class="flex items-center gap-1.5 cursor-pointer"><input id="pm-best" type="checkbox" class="accent-purple-600"><span>Most Requested</span></label>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button id="pm-cancel" type="button" class="px-4 py-2 rounded-xl border border-slate-200 font-bold">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white font-extrabold transition">Save Service / Unit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const statusEl = document.getElementById('sb-status');
+            const grid = document.getElementById('prod-grid');
+            const searchInp = document.getElementById('prod-search');
+            const catSel = document.getElementById('prod-cat-filter');
+            const stSel = document.getElementById('prod-status-filter');
+            const countPill = document.getElementById('prod-count-pill');
+            const modal = document.getElementById('prod-modal');
+            const errBanner = document.getElementById('pm-error-banner');
+            const sb = window.HFHSupabase ? await window.HFHSupabase.getClient() : null;
+
+            const gate = window.HFHSupabase
+                ? await window.HFHSupabase.requireAdmin()
+                : { ok: false, reason: 'not-configured' };
+
+            if (!gate.ok) {
+                statusEl.textContent = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase configuration is required to access Admin on a deployed site.'
+                        : 'Access denied: Administrator privileges required.');
+                document.getElementById('btn-add-prod').classList.add('hidden');
+                grid.innerHTML = `<div class="col-span-full bg-white rounded-2xl border border-rose-200 p-6 text-sm text-rose-700 font-bold">Restricted Admin Area. <a href="auth.html?redirect=admin-products.html" class="underline text-[#10243A] ml-1">Sign in as Admin</a></div>`;
+                return;
+            }
+
+            let allProducts = [];
+            let pendingDeleteId = null;
+
+            function esc(v) {
+                return String(v ?? '')
+                    .replace(/&/g, '&amp;')
+                    .replace(/</g, '&lt;')
+                    .replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;')
+                    .replace(/'/g, '&#39;');
+            }
+
+            function safeImg(url) {
+                const raw = String(url || '').trim();
+                if (!raw || /^\s*(javascript|data:text\/html|vbscript):/i.test(raw)) {
+                    return 'public/assets/aistudio/inverter__4__1f0b6220.jpg';
+                }
+                return esc(raw);
+            }
+
+            function populateCategoryOptions() {
+                const cats = Array.from(new Set(allProducts.map(p => p.category).filter(Boolean))).sort();
+                catSel.innerHTML = '<option value="all">All Categories</option>' + cats.map(c => `<option value="${esc(c)}">${esc(c)}</option>`).join('');
+            }
+
+            function renderGrid(readOnly) {
+                const q = (searchInp.value || '').trim().toLowerCase();
+                const cat = catSel.value;
+                const st = stSel.value;
+                const filtered = allProducts.filter(p => {
+                    const pubSt = p.publication_status || (p.is_active === false ? 'draft' : 'published');
+                    if (cat !== 'all' && p.category !== cat) return false;
+                    if (st === 'published' && pubSt !== 'published') return false;
+                    if (st === 'draft' && pubSt !== 'draft') return false;
+                    if (st === 'needs_review' && !p.needs_review) return false;
+                    if (st === 'rejected' && pubSt !== 'rejected') return false;
+                    if (st === 'active' && p.is_active === false) return false;
+                    if (st === 'inactive' && p.is_active !== false) return false;
+                    if (st === 'featured' && !p.is_featured) return false;
+                    if (st === 'new' && !p.is_new_arrival) return false;
+                    if (st === 'bestseller' && !p.is_best_seller) return false;
+                    if (q && !`${p.name} ${p.sku || p.id} ${p.subcategory || ''}`.toLowerCase().includes(q)) return false;
+                    return true;
+                });
+
+                countPill.textContent = `${filtered.length} of ${allProducts.length} items`;
+                grid.innerHTML = filtered.map(p => {
+                    const price = Number(p.price_ngn ?? p.price ?? 0);
+                    const safeId = esc(p.id);
+                    const pubSt = p.publication_status || (p.is_active === false ? 'draft' : 'published');
+                    const badgeCls = pubSt === 'published' ? 'bg-emerald-100 text-emerald-800' : (pubSt === 'rejected' ? 'bg-rose-100 text-rose-700' : 'bg-amber-100 text-amber-800');
+                    const confirmDel = pendingDeleteId === p.id;
+                    return `
+                        <div class="bg-white rounded-2xl border border-slate-200 p-4 space-y-3 shadow-sm">
+                            <div class="flex gap-3 items-center">
+                                <img src="${safeImg(p.img)}" alt="${esc(p.name)}" class="w-16 h-16 rounded-xl object-cover bg-slate-100">
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="px-2 py-0.5 rounded-full text-[9px] font-extrabold uppercase ${badgeCls}">${esc(pubSt)}</span>
+                                        ${p.needs_review ? '<span class="px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 text-[9px] font-extrabold uppercase">Review</span>' : ''}
+                                    </div>
+                                    <div class="text-sm font-extrabold truncate mt-0.5">${esc(p.name)}</div>
+                                    <div class="text-[11px] text-slate-500">${esc(p.category)}${p.subcategory ? ' &bull; ' + esc(p.subcategory) : ''}</div>
+                                    <div class="text-xs font-bold text-[#F28C28]">${price > 0 ? '₦' + price.toLocaleString() : 'Inspection Quote'} &bull; Qty: ${esc(p.stock_qty ?? 0)}</div>
+                                </div>
+                            </div>
+                            ${readOnly ? '' : `
+                            <div class="flex justify-end gap-2">
+                                <button type="button" data-edit="${safeId}" class="px-3 py-1 rounded-lg bg-slate-100 text-[#10243A] text-xs font-bold">Edit</button>
+                                ${confirmDel
+                                    ? `<button type="button" data-del-confirm="${safeId}" class="px-3 py-1 rounded-lg bg-rose-600 text-white text-xs font-extrabold">Confirm Delete</button>
+                                       <button type="button" data-del-cancel class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold">Cancel</button>`
+                                    : `<button type="button" data-del="${safeId}" class="px-3 py-1 rounded-lg bg-rose-50 text-rose-700 text-xs font-bold">Delete</button>`
+                                }
+                            </div>`}
+                        </div>
+                    `;
+                }).join('');
+
+                if (!readOnly) {
+                    grid.querySelectorAll('[data-edit]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            const p = allProducts.find(x => x.id === btn.getAttribute('data-edit'));
+                            if (!p) return;
+                            errBanner.classList.add('hidden');
+                            document.getElementById('pm-id').value = p.id || '';
+                            document.getElementById('pm-cat').value = p.category || '';
+                            document.getElementById('pm-name').value = p.name || '';
+                            document.getElementById('pm-subcat').value = p.subcategory || p.type || '';
+                            document.getElementById('pm-price').value = p.price_ngn ?? p.price ?? 0;
+                            document.getElementById('pm-orig-price').value = p.original_price_ngn ?? p.originalPrice ?? '';
+                            document.getElementById('pm-stock').value = p.stock_qty ?? 0;
+                            document.getElementById('pm-sizes').value = Array.isArray(p.sizes) ? p.sizes.join(', ') : '1HP - 5HP, 7.5HP - 15HP, Site Inspection';
+                            document.getElementById('pm-colors').value = Array.isArray(p.colors) ? p.colors.map(c => typeof c === 'string' ? c : c.name).join(', ') : 'Copper Winding';
+                            document.getElementById('pm-img').value = p.img || '';
+                            document.getElementById('pm-gallery').value = Array.isArray(p.gallery) ? p.gallery.join(', ') : (p.img || '');
+                            document.getElementById('pm-pub-status').value = p.publication_status || (p.is_active === false ? 'draft' : 'published');
+                            document.getElementById('pm-tags').value = Array.isArray(p.tags) ? p.tags.join(', ') : '';
+                            document.getElementById('pm-desc').value = p.description || p.desc || '';
+                            document.getElementById('pm-active').checked = p.is_active !== false;
+                            document.getElementById('pm-featured').checked = Boolean(p.is_featured);
+                            document.getElementById('pm-new').checked = Boolean(p.is_new_arrival);
+                            document.getElementById('pm-best').checked = Boolean(p.is_best_seller);
+                            modal.classList.remove('hidden');
+                        });
+                    });
+                    grid.querySelectorAll('[data-del]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            pendingDeleteId = btn.getAttribute('data-del');
+                            renderGrid(false);
+                        });
+                    });
+                    grid.querySelectorAll('[data-del-cancel]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            pendingDeleteId = null;
+                            renderGrid(false);
+                        });
+                    });
+                    grid.querySelectorAll('[data-del-confirm]').forEach(btn => {
+                        btn.addEventListener('click', async () => {
+                            await sb.from('products').delete().eq('id', btn.getAttribute('data-del-confirm'));
+                            pendingDeleteId = null;
+                            loadProducts();
+                        });
+                    });
+                }
+            }
+
+            if (!sb) {
+                statusEl.textContent = 'Local dev mode (Supabase not configured) — showing DE LAW service catalog from products.js (read-only).';
+                allProducts = typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.DELAW_PRODUCTS || window.HORLLARX_PRODUCTS || []);
+                populateCategoryOptions();
+                renderGrid(true);
+                [searchInp, catSel, stSel].forEach(el => el.addEventListener('input', () => renderGrid(true)));
+                [catSel, stSel].forEach(el => el.addEventListener('change', () => renderGrid(true)));
+                return;
+            }
+
+            statusEl.textContent = 'Connected to Supabase Postgres & Storage.';
+            async function loadProducts() {
+                const { data, error } = await sb.from('products').select('*').order('created_at', { ascending: false });
+                if (error) { statusEl.textContent = error.message; return; }
+                allProducts = data || [];
+                populateCategoryOptions();
+                renderGrid(false);
+            }
+            loadProducts();
+            [searchInp, catSel, stSel].forEach(el => el.addEventListener('input', () => renderGrid(false)));
+            [catSel, stSel].forEach(el => el.addEventListener('change', () => renderGrid(false)));
+
+            document.getElementById('btn-add-prod').addEventListener('click', () => {
+                errBanner.classList.add('hidden');
+                document.getElementById('pm-form').reset();
+                modal.classList.remove('hidden');
+            });
+            document.getElementById('pm-close').addEventListener('click', () => modal.classList.add('hidden'));
+            document.getElementById('pm-cancel').addEventListener('click', () => modal.classList.add('hidden'));
+
+            document.getElementById('pm-file').addEventListener('change', async (e) => {
+                const file = e.target.files[0];
+                if (!file || !sb) return;
+                const filePath = `${Date.now()}-${file.name.replace(/[^a-zA-Z0-9._-]/g, '_')}`;
+                const { error } = await sb.storage.from('product-images').upload(filePath, file);
+                if (!error) {
+                    const { data } = sb.storage.from('product-images').getPublicUrl(filePath);
+                    document.getElementById('pm-img').value = data.publicUrl;
+                }
+            });
+
+            document.getElementById('pm-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                errBanner.classList.add('hidden');
+                const orig = Number(document.getElementById('pm-orig-price').value);
+                const priceVal = Number(document.getElementById('pm-price').value) || 0;
+                const pubStatus = document.getElementById('pm-pub-status').value || 'published';
+                const isActive = pubStatus === 'published' && document.getElementById('pm-active').checked;
+                const sizesArr = document.getElementById('pm-sizes').value.split(',').map(s => s.trim()).filter(Boolean);
+
+                if (pubStatus === 'published' && (priceVal < 0 || !sizesArr.length)) {
+                    errBanner.textContent = 'At least one capacity/tier and a non-negative rate (0 = WhatsApp Quote) are required before publishing.';
+                    errBanner.classList.remove('hidden');
+                    return;
+                }
+
+                const primaryImg = document.getElementById('pm-img').value.trim();
+                const rawGallery = document.getElementById('pm-gallery').value.split(',').map(s => s.trim()).filter(Boolean);
+                const galleryArr = Array.from(new Set([primaryImg, ...rawGallery].filter(Boolean)));
+                const tagsArr = document.getElementById('pm-tags').value.split(',').map(s => s.trim()).filter(Boolean);
+
+                await sb.from('products').upsert({
+                    id: document.getElementById('pm-id').value.trim(),
+                    sku: document.getElementById('pm-id').value.trim().toUpperCase(),
+                    name: document.getElementById('pm-name').value.trim(),
+                    category: document.getElementById('pm-cat').value.trim(),
+                    subcategory: document.getElementById('pm-subcat').value.trim(),
+                    price_ngn: priceVal,
+                    original_price_ngn: orig > 0 ? orig : null,
+                    stock_qty: parseInt(document.getElementById('pm-stock').value, 10) || 0,
+                    sizes: sizesArr,
+                    colors: document.getElementById('pm-colors').value.split(',').map(s => s.trim()).filter(Boolean),
+                    tags: tagsArr,
+                    img: primaryImg,
+                    gallery: galleryArr,
+                    description: document.getElementById('pm-desc').value.trim(),
+                    publication_status: pubStatus,
+                    needs_review: pubStatus === 'published' ? false : undefined,
+                    is_active: isActive,
+                    is_featured: document.getElementById('pm-featured').checked,
+                    is_new_arrival: document.getElementById('pm-new').checked,
+                    is_best_seller: document.getElementById('pm-best').checked
+                });
+                modal.classList.add('hidden');
+                loadProducts();
+            });
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull;
+        Website developed by <a href="jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

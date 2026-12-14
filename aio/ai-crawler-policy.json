@@ -1,0 +1,35 @@
+{
+  "version": "1.0.0",
+  "crawlPolicy": "allow_public_index_and_ai_citation",
+  "allowedBots": [
+    "Googlebot",
+    "Google-Extended",
+    "Bingbot",
+    "OAI-SearchBot",
+    "GPTBot",
+    "PerplexityBot",
+    "ClaudeBot",
+    "Applebot-Extended"
+  ],
+  "disallowedPaths": [
+    "/admin/",
+    "/admin-orders.html",
+    "/admin-products.html",
+    "/admin-quotes.html",
+    "/admin-reviews.html",
+    "/auth.html",
+    "/account.html",
+    "/cart.html",
+    "/checkout.html",
+    "/debt-account.html",
+    "/supabase/",
+    "/netlify/",
+    "/scripts/"
+  ],
+  "preferredDiscoveryFiles": [
+    "/sitemap-index.xml",
+    "/llms.txt",
+    "/ai-knowledge-system/llms-full.txt",
+    "/llmo/llm-profile.json"
+  ]
+}

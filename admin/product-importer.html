@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulk Service &amp; Equipment Importer | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">CATALOG IMPORTER</span></span>
+                </a>
+                <span id="imp-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+            <nav class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="../admin-products.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Service Catalog</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Media Studio</a>
+                <a href="referrals.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Referral Console</a>
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Admin Hub</a>
+                <a href="../shop.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black">Services</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1 max-w-[1280px] w-full mx-auto p-4 md:p-8 space-y-6">
+        <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-3">
+            <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Authorized Catalog Ingestion</p>
+            <h1 class="font-editorial text-3xl font-black text-stone-950">Idempotent Product Bulk Importer</h1>
+            <p class="text-xs text-stone-600 leading-relaxed">
+                Upload or paste an authorized JSON or CSV catalog manifest. The importer enforces strict anti-duplication (SKU, normalized product name, image URL/path, and image hash), validates NGN pricing and descriptions, and saves new products directly to Supabase <code>public.products</code>.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+                <button id="btn-download-sample" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 bg-stone-50 hover:bg-stone-100 text-xs font-bold text-stone-800"><i class="fas fa-file-code mr-1.5"></i>Download 8-Category Engineering Sample JSON</button>
+                <label class="px-3.5 py-2 rounded-xl bg-[#10243A] hover:bg-slate-800 text-white text-xs font-bold cursor-pointer">
+                    <i class="fas fa-upload mr-1.5"></i>Upload JSON / CSV File
+                    <input id="imp-file" type="file" accept=".json,.csv,application/json,text/csv" class="hidden">
+                </label>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <section class="lg:col-span-7 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-3">
+                <div class="flex items-center justify-between">
+                    <h2 class="font-bold text-sm text-stone-950">Authorized Engineering Catalog Manifest (JSON Array)</h2>
+                    <button id="btn-validate" type="button" class="px-3.5 py-1.5 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-black">Run Anti-Duplication Check</button>
+                </div>
+                <textarea id="imp-json" rows="16" class="w-full p-3.5 rounded-xl border border-stone-200 bg-[#10243A] text-slate-200 font-mono text-[11px]" placeholder='[{"name":"...","category":"Motor Rewinding & Coil Repairs","subcategory":"3-Phase Stator Winding","price":85000,"img":"public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg","description":"..."}]'></textarea>
+            </section>
+
+            <section class="lg:col-span-5 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-4">
+                <h2 class="font-bold text-sm text-stone-950">Final Quality Check &amp; Deduplication Report</h2>
+                <div id="imp-report" class="grid grid-cols-2 gap-2.5 text-xs">
+                    <div class="p-3 rounded-xl bg-stone-50 border border-stone-200"><div class="text-[10px] font-bold text-stone-400 uppercase">Existing Catalog</div><div id="rep-existing" class="text-xl font-black mt-0.5">0</div></div>
+                    <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200"><div class="text-[10px] font-bold text-emerald-700 uppercase">Ready to Import</div><div id="rep-ready" class="text-xl font-black text-emerald-800 mt-0.5">0</div></div>
+                    <div class="p-3 rounded-xl bg-amber-50 border border-amber-200"><div class="text-[10px] font-bold text-amber-700 uppercase">Skipped Duplicates</div><div id="rep-dups" class="text-xl font-black text-amber-800 mt-0.5">0</div></div>
+                    <div class="p-3 rounded-xl bg-rose-50 border border-rose-200"><div class="text-[10px] font-bold text-rose-700 uppercase">Missing Img / Invalid</div><div id="rep-invalid" class="text-xl font-black text-rose-800 mt-0.5">0</div></div>
+                </div>
+                <div>
+                    <div class="text-[10px] font-black uppercase tracking-wider text-stone-400 mb-1.5">Category Distribution</div>
+                    <div id="rep-cats" class="space-y-1 text-xs max-h-48 overflow-y-auto text-stone-600">Run check to inspect category counts.</div>
+                </div>
+                <div class="pt-2 space-y-2">
+                    <button id="btn-commit-supabase" type="button" disabled class="w-full py-2.5 rounded-xl bg-emerald-600 disabled:opacity-40 hover:bg-emerald-500 text-white text-xs font-black">Import Verified Products to Supabase</button>
+                    <button id="btn-export-js" type="button" disabled class="w-full py-2 rounded-xl border border-stone-200 disabled:opacity-40 hover:bg-stone-50 text-xs font-bold text-stone-700">Export as products-imported.js</button>
+                </div>
+            </section>
+        </div>
+        <!-- Engineering Catalog & Staged Media Draft Studio -->
+        <section id="draft-review-studio" class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-4 border-b border-stone-100 pb-4">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.22em] text-[#F28C28]">Visual Media &amp; Draft Approval</p>
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Engineering Catalog &amp; Staged Media Draft Studio</h2>
+                    <p class="text-xs text-stone-500 mt-1">Inspect staged DE LAW field &amp; workshop equipment images, complete missing price/SKU/spec details, review flagged items, or approve for catalog publication.</p>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    <button id="btn-seed-joggers-drafts" type="button" class="px-4 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-xs font-black transition"><i class="fas fa-images mr-1.5"></i>Load / Sync Engineering Drafts</button>
+                    <button id="btn-export-published-joggers" type="button" class="px-4 py-2 rounded-xl border border-stone-300 bg-white hover:bg-stone-50 text-stone-800 text-xs font-black transition"><i class="fas fa-download mr-1.5"></i>Export Published Manifest</button>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-xs">
+                <input id="draft-search" type="search" placeholder="Search drafts by name, file ID, or notes..." class="px-3.5 py-2 rounded-xl border border-stone-200 flex-1 min-w-[220px]">
+                <select id="draft-status-filter" class="px-3.5 py-2 rounded-xl border border-stone-200 font-bold bg-white">
+                    <option value="all">All Imported Entries</option>
+                    <option value="draft">Drafts Pending Completion</option>
+                    <option value="needs_review">Flagged (Needs Review)</option>
+                    <option value="published">Approved &amp; Published</option>
+                    <option value="rejected">Rejected / Duplicates</option>
+                </select>
+                <span id="draft-count-badge" class="px-3 py-1.5 rounded-xl bg-stone-100 text-stone-700 font-black">0 entries</span>
+            </div>
+
+            <div id="draft-grid" class="grid grid-cols-1 lg:grid-cols-2 gap-4"></div>
+        </section>
+    </main>
+
+    <div id="imp-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/products-imported.js"></script>
+    <script defer src="../assets/js/products.js"></script>
+    <script defer src="../assets/js/joggers-drafts-manifest.js"></script>
+    <script defer src="../assets/js/product-importer.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

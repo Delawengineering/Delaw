@@ -1,0 +1,566 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "DE LAW Electrical & Rewinding Engineering Services Catalog",
+  "numberOfItems": 31,
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "Service",
+        "name": "3-Phase Industrial Electric Motor Rewinding & Load Testing",
+        "category": "Motor Rewinding & Coil Repairs",
+        "sku": "DL-RW-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-rw-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "85000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "Service",
+        "name": "Single-Phase Stator Coil Rewinding & Capacitor Replacement",
+        "category": "Motor Rewinding & Coil Repairs",
+        "sku": "DL-RW-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-rw-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0038_8255627a.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "35000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "Service",
+        "name": "Full Building Electrical Wiring & Circuitry (Surface & Conduit)",
+        "category": "Electrical Installations & Wiring",
+        "sku": "DL-EL-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-el-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__12__2b892944.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "150000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "Service",
+        "name": "Distribution Board (DB) Dressing, Changeover & NEPA Bypass Panel",
+        "category": "Electrical Installations & Wiring",
+        "sku": "DL-EL-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-el-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "65000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "Service",
+        "name": "Emergency Electrical Troubleshooting & Fault Tracing Callout",
+        "category": "Electrical Installations & Wiring",
+        "sku": "DL-EL-03",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-el-03",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__11__e72c40cc.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "20000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "Service",
+        "name": "Digital Voltage-Current Display DB & Itel Smart Backup Wiring",
+        "category": "Electrical Installations & Wiring",
+        "sku": "DL-EL-04",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-el-04",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0036_2e413c06.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "58000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 7,
+      "item": {
+        "@type": "Service",
+        "name": "Recessed Linear POP Ceiling LED Profile & Warm Cove Illumination",
+        "category": "Architectural & POP LED Lighting",
+        "sku": "DL-LT-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-lt-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0045_3944d64d.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "95000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 8,
+      "item": {
+        "@type": "Service",
+        "name": "Feature TV Wall Backlit LED, Skirting Strips & AC Point Finishing",
+        "category": "Architectural & POP LED Lighting",
+        "sku": "DL-LT-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-lt-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0051_618cda3e.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "72000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 9,
+      "item": {
+        "@type": "Service",
+        "name": "Chandelier Rigging, Boutique Vanity Mirrors & Track Spotlighting",
+        "category": "Architectural & POP LED Lighting",
+        "sku": "DL-LT-03",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-lt-03",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0050_b0f0c4b6.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "48000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 10,
+      "item": {
+        "@type": "Service",
+        "name": "Industrial Motor Control Panel Wiring & Contactor Maintenance",
+        "category": "Industrial Electrical Engineering",
+        "sku": "DL-IN-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-in-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__5__4ebb3477.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "120000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 11,
+      "item": {
+        "@type": "Service",
+        "name": "Voltage Stabilizers & Power Control Systems Calibration & Repair",
+        "category": "Industrial Electrical Engineering",
+        "sku": "DL-IN-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-in-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0037_1e3e48d5.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "25000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 12,
+      "item": {
+        "@type": "Service",
+        "name": "100A Three-Phase Knife Isolator Switchgear & Copper Busbar Panel",
+        "category": "Industrial Electrical Engineering",
+        "sku": "DL-IN-03",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-in-03",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "135000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 13,
+      "item": {
+        "@type": "Service",
+        "name": "Residential 3.5kVA – 5kVA Hybrid Solar Inverter & Lithium System",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__5__a660e573.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "1850000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 14,
+      "item": {
+        "@type": "Service",
+        "name": "Rooftop Solar Panel Array Mounting & Hybrid PV Integration",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/solar-panel__2__5c6426bd.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "1250000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 15,
+      "item": {
+        "@type": "Service",
+        "name": "Dual Felicity Hybrid Inverters & Triple LiFePO4 Tower Bank",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-03",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-03",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "4950000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 16,
+      "item": {
+        "@type": "Service",
+        "name": "Energy Audit, Inverter Repair & Battery Health Diagnostics",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-04",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-04",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__7__0c6eb450.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "25000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "Service",
+        "name": "Africell Twin Wall Lithium & Fire-Protected Hybrid Inverter Package",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-05",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-05",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0043_8abe3e04.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "3650000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 18,
+      "item": {
+        "@type": "Service",
+        "name": "LuxPowerTek 48V Hybrid Inverter & Lvtopsun 51.2V LiFePO4 Power Wall",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-06",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-06",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0058_bb211c8d.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "2950000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 19,
+      "item": {
+        "@type": "Service",
+        "name": "Commercial 6-Inverter Multi-Bank Solar & Backup Power Plant Wall",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-07",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-07",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0070_74d0477e.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "8900000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 20,
+      "item": {
+        "@type": "Service",
+        "name": "Starter MPPT Solar Inverter & 200Ah–220Ah Tubular/Gel Package",
+        "category": "Solar & Inverter Systems",
+        "sku": "DL-SL-08",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-sl-08",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0062_e7fbb034.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "495000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 21,
+      "item": {
+        "@type": "Service",
+        "name": "Surface & Submersible Pumping Machine Rewinding & Seal Overhaul",
+        "category": "Water Pumps & Pressure Systems",
+        "sku": "DL-PM-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-pm-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__2__8c468c1e.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "38000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 22,
+      "item": {
+        "@type": "Service",
+        "name": "Portable Water Pump & Air Compressor Motor Servicing",
+        "category": "Water Pumps & Pressure Systems",
+        "sku": "DL-PM-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-pm-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__3__e3230a5c.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "30000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 23,
+      "item": {
+        "@type": "Service",
+        "name": "Gas & Petrol Generator Electrical Servicing & Alternator Rewinding",
+        "category": "Generator Repair & Servicing",
+        "sku": "DL-GN-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-gn-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/delaw_1e1f39e6.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "45000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 24,
+      "item": {
+        "@type": "Service",
+        "name": "Electric & Gas Cooker, Microwave & Baking Oven Repair",
+        "category": "Appliance & Heating Repairs",
+        "sku": "DL-AP-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-ap-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/zoshua-colah-KGDAMKJZ0G8-unsplash_824d8667.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "22000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 25,
+      "item": {
+        "@type": "Service",
+        "name": "Standing, Wall & Ceiling Fan + Electric Iron Coil & Capacitor Repair",
+        "category": "Appliance & Heating Repairs",
+        "sku": "DL-AP-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-ap-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/machine_repair_5d592acb.webp",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "10000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 26,
+      "item": {
+        "@type": "Service",
+        "name": "Front-Load & Top-Load Washing Machine Repair & Servicing",
+        "category": "Washing Machine Maintenance",
+        "sku": "DL-WM-01",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-wm-01",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/washing_machine_repair_be9c140c.webp",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "28000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 27,
+      "item": {
+        "@type": "Service",
+        "name": "Commercial Laundry Washer & Dryer Motor Maintenance Contract",
+        "category": "Washing Machine Maintenance",
+        "sku": "DL-WM-02",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-wm-02",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/oli-woodman-nUL_PP69IPA-unsplash_4031c358.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "75000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 28,
+      "item": {
+        "@type": "Service",
+        "name": "Commercial 3x Hybrid Inverter & 4-Rack LiFePO4 Microgrid Package",
+        "category": "Solar & Inverter Systems",
+        "sku": "DLW-SLR-501",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-imp-solar-commercial",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__1__9a0427b6.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "9500000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 29,
+      "item": {
+        "@type": "Service",
+        "name": "Felicity Wall Hybrid Inverter, Lithium Battery & Fire Safety Package",
+        "category": "Solar & Inverter Systems",
+        "sku": "DLW-SLR-502",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-imp-solar-deye-5kw",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0052_e5950434.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "2850000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 30,
+      "item": {
+        "@type": "Service",
+        "name": "Automatic Transfer Switch (ATS) & Voltage Surge Protection DB Wiring",
+        "category": "Industrial Electrical Engineering",
+        "sku": "DLW-PNL-503",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-imp-ats-panel",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__2__fe0c8ae0.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "245000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 31,
+      "item": {
+        "@type": "Service",
+        "name": "PowerZen Hybrid MPPT Solar Inverter Supply & Commissioning (1.5kW–6.5kW)",
+        "category": "Solar & Inverter Systems",
+        "sku": "DLW-SLR-504",
+        "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-imp-powerzen-mppt",
+        "image": "https://delawengineering.netlify.app/public/assets/aistudio/inverter__4__1f0b6220.jpg",
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "NGN",
+          "price": "420000",
+          "availability": "https://schema.org/InStock"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "environment": "static-client-with-json-defaults",
+  "globalEnabled": false,
+  "showOnAllEligiblePages": false,
+  "devices": {
+    "desktop": true,
+    "tablet": true,
+    "mobile": true
+  },
+  "loadingStrategy": "lazy",
+  "maxPlacementsPerPage": 4,
+  "frequencyCapMinutes": 0,
+  "autoRefreshPermitted": false,
+  "adBlockerDetection": false,
+  "customContainerClass": "hfh-ad-slot",
+  "customContainerPrefix": "hfh-ad-",
+  "publishMode": "draft-until-published",
+  "lastPublishedAt": null,
+  "lastSavedAt": "2026-12-07T00:00:00Z",
+  "note": "Public baseline defaults only. Never store secret API keys or private credentials in this file."
+}

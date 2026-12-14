@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://delawengineering.netlify.app/advertisements.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE LAW Engineering 3D Showcase Studio</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Create diverse 3D advertisement templates with interactive 3D transitions, countdown timers, upcoming future products, and instant page/section deployment.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .kad-panel {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+        }
+        .kad-input {
+            width: 100%;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.65rem;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+        .kad-input:focus {
+            outline: none;
+            border-color: #3b82f6;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.14);
+        }
+        .kad-toast {
+            position: fixed;
+            bottom: 1.75rem;
+            right: 1.75rem;
+            z-index: 9999;
+            transform: translateY(140%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .kad-toast.show { transform: translateY(0); }
+        input[type="checkbox"] {
+            width: 15px;
+            height: 15px;
+            accent-color: #2563eb;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-slate-50 antialiased text-slate-900">
+
+    <!-- ======= HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800 hover:bg-emerald-50 hover:text-emerald-600 transition" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center gap-2.5 no-underline"><span class="delaw-logo-frame h-10 px-1.5"><img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><span class="hidden sm:block text-xs font-extrabold tracking-tight text-[#10243A] leading-tight">DE LAW ELECTRICAL<br><span class="text-[#F28C28] text-[10px]">ENGINEERING SERVICES</span></span></a>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-5 text-[11px] font-black uppercase tracking-widest text-slate-500">
+                    <a href="index.html" class="hover:text-emerald-600 transition">Home</a>
+                    <a href="shop.html" class="hover:text-emerald-600 transition">Catalog</a>
+                    <a href="flashsale.html" class="text-rose-600 hover:text-rose-700 transition inline-flex items-center gap-1"><i class="fas fa-bolt"></i>Flash Sale</a>
+                    <a href="price-effects.html" class="text-emerald-600 hover:text-emerald-700 transition inline-flex items-center gap-1"><i class="fas fa-coins"></i>Price Effects</a>
+                    <a href="campaigns.html" class="text-amber-600 hover:text-amber-700 transition inline-flex items-center gap-1"><i class="fas fa-bullhorn"></i>Campaigns</a>
+                    <a href="advertisements.html" class="text-blue-600 border-b-2 border-blue-600 pb-1 inline-flex items-center gap-1"><i class="fas fa-cube"></i>3D Ads</a>
+                    <a href="banners.html" class="text-teal-700 hover:text-teal-800 transition inline-flex items-center gap-1"><i class="fas fa-images"></i>Banners</a>
+                    <a href="sales-funnel.html" class="text-emerald-700 hover:text-emerald-800 transition inline-flex items-center gap-1"><i class="fas fa-filter"></i>Funnels</a>
+                    <a href="order-tracking.html" class="hover:text-emerald-600 transition">Track Order</a>
+                    <a href="admin-orders.html" class="hover:text-emerald-600 transition">Admin Orders</a>
+                    <a href="Ai-Ask.html" class="text-teal-700 hover:text-teal-800 transition">Fault Desk</a>
+                    <a href="cart.html" class="hover:text-emerald-600 transition">Cart</a>
+                </nav>
+
+                <div class="flex items-center gap-3 md:gap-4">
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-100 p-1 rounded-full border border-slate-200">
+                        <button type="button" data-currency-set="NGN" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition">&#8358;</button>
+                        <button type="button" data-currency-set="USD" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition">$</button>
+                        <button type="button" data-currency-set="PI" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition">&#960;</button>
+                    </div>
+                    <a href="auth.html" data-auth-link class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950 text-white text-[10px] font-black uppercase tracking-widest hover:bg-emerald-600 transition whitespace-nowrap">
+                        <i class="fas fa-user-circle"></i><span>Sign in</span>
+                    </a>
+                    <a href="cart.html" class="relative flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 transition" aria-label="View Cart">
+                        <i class="far fa-shopping-bag text-lg text-slate-900"></i>
+                        <span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-emerald-600 text-white text-[9px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 text-xs font-black uppercase tracking-widest text-slate-600">
+            <a href="index.html" class="block py-1.5 hover:text-emerald-600">Home</a>
+            <a href="shop.html" class="block py-1.5 hover:text-emerald-600">Catalog</a>
+            <a href="flashsale.html" class="block py-1.5 text-rose-600">Flash Sale</a>
+            <a href="price-effects.html" class="block py-1.5 text-emerald-600">Price Effects</a>
+            <a href="campaigns.html" class="block py-1.5 text-amber-600">Campaigns</a>
+            <a href="advertisements.html" class="block py-1.5 text-blue-600">3D Ads</a>
+            <a href="banners.html" class="block py-1.5 text-teal-700">Banner Studio</a>
+            <a href="sales-funnel.html" class="block py-1.5 text-emerald-700">Sales Funnels</a>
+            <a href="order-tracking.html" class="block py-1.5 hover:text-emerald-600">Track Order</a>
+            <a href="admin-orders.html" class="block py-1.5 hover:text-emerald-600">Admin Orders</a>
+            <a href="partner-with-horlars-fashion-home.html" class="block py-1.5 text-emerald-700 font-black">Contractors &amp; B2B</a>
+            <a href="Ai-Ask.html" class="block py-1.5 text-teal-700 font-black">Fault Desk</a>
+            <a href="cart.html" class="block py-1.5 hover:text-emerald-600">Cart</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO ======= -->
+    <section class="bg-gradient-to-br from-slate-950 via-blue-950 to-emerald-950 text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="max-w-2xl">
+                <div class="inline-flex items-center gap-2 bg-blue-500/20 border border-blue-400/40 text-blue-200 px-3.5 py-1.5 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+                    <span class="w-2 h-2 rounded-full bg-blue-400 animate-ping"></span>
+                    <span>3D Transitions &bull; Flip / Cube / Tilt Parallax &bull; Instant Sync</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight leading-tight mb-4">
+                    3D <span class="text-sky-400">Advertisement</span> Campaign Studio
+                </h1>
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                    Design high-depth 3D advertisement campaigns featuring 3D Cube Rotators, 3D Flip Cards, Cursor Tilt Billboards, and Upcoming Future Product promos—deployed immediately to your chosen webpages and sections.
+                </p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 min-w-[310px] space-y-4">
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-active-ads" class="text-xl font-black text-sky-400">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Active Ads</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-upc-count" class="text-xl font-black text-amber-300">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Upcoming</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-pages-count" class="text-xl font-black text-emerald-400">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Pages</div>
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <button type="button" onclick="spawnAd('ad-3d-tilt-billboard')" class="flex-1 bg-sky-400 text-slate-950 py-2.5 px-4 rounded-xl text-xs font-black uppercase tracking-wider hover:bg-sky-300 transition">
+                        <i class="fas fa-plus mr-1"></i> New 3D Ad
+                    </button>
+                    <button type="button" onclick="resetAdDefaults()" class="bg-white/15 text-white py-2.5 px-3.5 rounded-xl text-xs font-bold hover:bg-white/25 transition" title="Reset defaults">
+                        <i class="fas fa-undo"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-10">
+
+        <!-- ======= UPCOMING FUTURE PRODUCTS SYNC BAR ======= -->
+        <div id="kedi-upcoming-bar"></div>
+
+        <!-- ======= 3D TEMPLATES QUICK SPAWNER ======= -->
+        <section class="kad-panel p-6 md:p-8 shadow-sm">
+            <div class="mb-5">
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-blue-600">8 Interactive 3D Ad Templates</span>
+                <h2 class="text-2xl font-black text-slate-950">Spawn a New 3D Advertisement Campaign</h2>
+                <p class="text-xs text-slate-500 mt-1">Click any 3D template below to create a live ad with configurable perspective, tilt intensity, timer, and target pages/sections.</p>
+            </div>
+            <div id="ad-template-gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+        <!-- ======= FILTER TOOLBAR ======= -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2.5">
+                <select id="filter-tpl" onchange="renderAdList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All 3D Templates</option>
+                </select>
+                <select id="filter-page" onchange="renderAdList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Chosen Webpages</option>
+                </select>
+                <select id="filter-sec" onchange="renderAdList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Target Sections</option>
+                </select>
+                <select id="filter-status" onchange="renderAdList()" class="bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                    <option value="all">All Ads</option>
+                    <option value="upcoming">Upcoming Future Products Ads</option>
+                    <option value="active">Active Only</option>
+                    <option value="paused">Paused Only</option>
+                </select>
+            </div>
+            <div class="flex items-center gap-2">
+                <button type="button" onclick="toggleAllAds(true)" class="px-3.5 py-2 rounded-xl bg-blue-600 text-white text-[10px] font-black uppercase tracking-wider hover:bg-blue-700 transition">Activate All</button>
+                <button type="button" onclick="toggleAllAds(false)" class="px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-[10px] font-black uppercase tracking-wider hover:bg-slate-300 transition">Pause All</button>
+            </div>
+        </div>
+
+        <!-- ======= ACTIVE 3D AD CAMPAIGNS & LIVE INTERACTIVE PREVIEWS ======= -->
+        <section id="ads-list" class="space-y-8"></section>
+
+    </main>
+
+    <!-- ======= LIVE LOCATION, CONSULTANT & MAP BEFORE FOOTER ======= -->
+    <section id="kedi-location-map-section"></section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="bg-slate-950 text-white py-14 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5 mb-1"><span class="delaw-logo-frame-dark h-10 px-2"><img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><h4 class="text-base font-extrabold tracking-tight text-white">DE LAW ENGINEERING</h4></div>
+                <p class="text-[10px] text-slate-400 uppercase tracking-[0.25em]">3D Advertisement Campaigns &bull; Future Launches &bull; Instant Sync</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="index.html" class="hover:text-emerald-400 transition">Home</a>
+                <a href="shop.html" class="hover:text-emerald-400 transition">Catalog</a>
+                <a href="flashsale.html" class="hover:text-rose-400 transition">Flash Sale</a>
+                <a href="price-effects.html" class="hover:text-emerald-400 transition">Price Effects</a>
+                <a href="campaigns.html" class="hover:text-amber-400 transition">Campaigns</a>
+                <a href="advertisements.html" class="text-sky-400">3D Ads</a>
+                <a href="order-tracking.html" class="hover:text-emerald-400 transition">Track Order</a>
+                <a href="admin-orders.html" class="hover:text-amber-400 transition">Admin Orders</a>
+                <a href="partner-with-horlars-fashion-home.html" class="hover:text-emerald-400 transition">Partner</a>
+                <a href="contact.html" class="hover:text-teal-400 transition">Contact</a>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="privacy-policy.html" class="hover:text-emerald-400 transition">Privacy Policy</a>
+                <a href="cookie-policy.html" class="hover:text-emerald-400 transition">Cookie Policy</a>
+                <a href="shipping-policy.html" class="hover:text-emerald-400 transition">Shipping Policy</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Return &amp; Refund Policy</a>
+                <a href="terms-and-licensing.html" class="hover:text-emerald-400 transition">Terms &amp; Licenses</a>
+            </div>
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest">&copy; 2026 DE LAW Electrical & Rewinding Engineering Services. All Rights Reserved.</p>
+        </div>
+    
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-stone-400">Website developed by <a href="jude-intellisoft.html" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- Instant Effect Toast -->
+    <div id="kad-toast" class="kad-toast bg-slate-950 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-sky-400/30 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-sky-400 text-slate-950 flex items-center justify-center text-sm"><i class="fas fa-cube"></i></div>
+        <div>
+            <div class="text-xs font-black text-sky-300 uppercase tracking-wider">3D Ad Campaign Updated</div>
+            <div id="kad-toast-msg" class="text-xs text-slate-200 font-semibold">Live across chosen webpages &amp; sections.</div>
+        </div>
+    </div>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/product-manager-engine.js"></script>
+    <script defer src="assets/js/upcoming-product-bar.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/flashsale-engine.js"></script>
+    <script defer src="assets/js/price-effect-engine.js"></script>
+    <script defer src="assets/js/campaign-engine.js"></script>
+    <script defer src="assets/js/ad-campaign-engine.js"></script>
+    <script defer src="assets/js/banner-engine.js"></script>
+    <script defer src="assets/js/faq-engine.js"></script>
+    <script defer src="assets/js/cookie-consent.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/mobile-wa.js"></script>
+
+    <script>
+        let _toastTimer = null;
+
+        function esc(v) {
+            return String(v ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function toLocalDt(ms) {
+            const d = new Date(Number(ms) || (Date.now() + 86400000));
+            const pad = n => String(n).padStart(2, '0');
+            return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById('kad-toast');
+            const m = document.getElementById('kad-toast-msg');
+            if (!t || !m) return;
+            m.textContent = msg;
+            t.classList.add('show');
+            clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
+        }
+
+        function populateFilters() {
+            const ka = window.KediAds;
+            if (!ka) return;
+            const tSel = document.getElementById('filter-tpl');
+            const pSel = document.getElementById('filter-page');
+            const sSel = document.getElementById('filter-sec');
+            if (tSel && tSel.options.length <= 1) {
+                ka.AD_TEMPLATES.forEach(t => tSel.add(new Option(t.name, t.id)));
+            }
+            if (pSel && pSel.options.length <= 1) {
+                ka.TARGET_PAGES.forEach(p => pSel.add(new Option(p.label, p.id)));
+            }
+            if (sSel && sSel.options.length <= 1) {
+                ka.TARGET_SECTIONS.forEach(s => sSel.add(new Option(s.label, s.id)));
+            }
+        }
+
+        function renderTemplateGallery() {
+            const ka = window.KediAds;
+            const grid = document.getElementById('ad-template-gallery');
+            if (!ka || !grid) return;
+
+            grid.innerHTML = ka.AD_TEMPLATES.map(t => `
+                <button type="button" onclick="spawnAd('${esc(t.id)}')" class="text-left bg-slate-50 hover:bg-blue-50 border border-slate-200 hover:border-blue-400 rounded-2xl p-4 transition group flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <span class="text-[9px] font-black uppercase tracking-widest text-blue-700 bg-blue-100 px-2 py-0.5 rounded-full">3D</span>
+                            <i class="fas fa-plus-circle text-slate-300 group-hover:text-blue-600 transition"></i>
+                        </div>
+                        <div class="text-sm font-black text-slate-950">${esc(t.name)}</div>
+                        <p class="text-[11px] text-slate-500 mt-1 leading-snug">${esc(t.desc)}</p>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function spawnAd(templateId) {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            const tpl = ka.AD_TEMPLATES.find(t => t.id === templateId) || ka.AD_TEMPLATES[0];
+            const catalog = ka.getFullCatalog();
+            const upc = catalog.find(p => p.upcoming) || catalog[0];
+            const isDock = templateId === 'ad-3d-floating-holo';
+
+            cfg.ads.unshift({
+                id: 'ad-' + Date.now().toString(36),
+                name: 'New ' + tpl.name,
+                enabled: true,
+                template: tpl.id,
+                transition3d: tpl.id.includes('cube') ? 'cube-spin' : (tpl.id.includes('flip') ? 'flip-y' : 'tilt-parallax'),
+                perspectivePx: 900,
+                tiltIntensity: 'medium',
+                autoAnimate3d: true,
+                speedSec: 6,
+                theme: isDock ? 'navy' : 'emerald',
+                sponsorTag: upc && upc.upcoming ? 'UPCOMING LAUNCH • 3D AD' : 'SPONSORED • 3D AD',
+                headline: (upc ? upc.name : 'DE LAW Engineering Showcase Ad') + ' — 3D Promotion',
+                subtext: upc ? upc.desc : 'Interactive 3D promotional campaign synced instantly across chosen webpages.',
+                ctaText: 'View Deal',
+                ctaUrl: upc ? ('shop-single.html?id=' + upc.id) : 'shop.html',
+                image: upc ? upc.img : 'public/assets/aistudio/inverter__4__1f0b6220.jpg',
+                featuredProductId: upc ? upc.id : '',
+                timerEnabled: true,
+                timerFormat: tpl.id === 'ad-3d-marquee-bar' || isDock ? 'compact' : 'boxes',
+                durationMs: 24 * 3600 * 1000,
+                endAt: Date.now() + 24 * 3600 * 1000,
+                autoLoop: true,
+                pages: ['advertisements.html', 'index.html', 'shop.html', 'flashsale.html'],
+                sections: [isDock ? 'floating-ad-dock' : 'hero-deals']
+            });
+
+            ka.saveConfig(cfg);
+            renderAll();
+            showToast(`Spawned new "${tpl.name}" 3D ad campaign!`);
+        }
+
+        function duplicateAd(id) {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            const src = cfg.ads.find(a => a.id === id);
+            if (!src) return;
+            const copy = JSON.parse(JSON.stringify(src));
+            copy.id = 'ad-' + Date.now().toString(36);
+            copy.name = src.name + ' (Copy)';
+            cfg.ads.unshift(copy);
+            ka.saveConfig(cfg);
+            renderAll();
+            showToast(`Duplicated "${src.name}".`);
+        }
+
+        function deleteAd(id) {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            cfg.ads = cfg.ads.filter(a => a.id !== id);
+            ka.saveConfig(cfg);
+            renderAll();
+            showToast('3D Ad deleted cleanly.');
+        }
+
+        function toggleAllAds(flag) {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            cfg.ads.forEach(a => { a.enabled = flag; });
+            ka.saveConfig(cfg);
+            renderAll();
+            showToast(flag ? 'Activated all 3D ad campaigns.' : 'Paused all 3D ad campaigns.');
+        }
+
+        function resetAdDefaults() {
+            window.KediAds.resetConfig();
+            renderAll();
+            showToast('Restored default 3D Advertisement Campaigns.');
+        }
+
+        function saveAdFields(id, resetTimerFromHours = false) {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            const ad = cfg.ads.find(a => a.id === id);
+            if (!ad) return;
+
+            ad.enabled = document.getElementById(`ad-en-${id}`).checked;
+            ad.name = document.getElementById(`ad-name-${id}`).value.trim() || ad.name;
+            ad.template = document.getElementById(`ad-tpl-${id}`).value;
+            ad.transition3d = document.getElementById(`ad-tr3d-${id}`).value;
+            ad.perspectivePx = Number(document.getElementById(`ad-persp-${id}`).value) || 900;
+            ad.tiltIntensity = document.getElementById(`ad-tilt-${id}`).value;
+            ad.autoAnimate3d = document.getElementById(`ad-anim-${id}`).checked;
+            ad.speedSec = Number(document.getElementById(`ad-spd-${id}`).value) || 6;
+            ad.theme = document.getElementById(`ad-thm-${id}`).value;
+            ad.sponsorTag = document.getElementById(`ad-tag-${id}`).value.trim() || 'SPONSORED';
+            ad.headline = document.getElementById(`ad-hd-${id}`).value.trim() || ad.headline;
+            ad.subtext = document.getElementById(`ad-sub-${id}`).value.trim();
+            ad.ctaText = document.getElementById(`ad-cta-${id}`).value.trim() || 'Explore Offer';
+            ad.ctaUrl = document.getElementById(`ad-url-${id}`).value.trim() || 'shop.html';
+            ad.image = document.getElementById(`ad-img-${id}`).value;
+            ad.featuredProductId = document.getElementById(`ad-prd-${id}`).value;
+
+            ad.timerEnabled = document.getElementById(`ad-ten-${id}`).checked;
+            ad.timerFormat = document.getElementById(`ad-tfmt-${id}`).value;
+            ad.autoLoop = document.getElementById(`ad-loop-${id}`).checked;
+
+            const hrs = Math.max(1, Number(document.getElementById(`ad-hrs-${id}`).value) || 24);
+            if (resetTimerFromHours) {
+                ad.durationMs = hrs * 3600000;
+                ad.endAt = Date.now() + ad.durationMs;
+            } else {
+                const dtVal = document.getElementById(`ad-dt-${id}`).value;
+                if (dtVal) {
+                    const parsed = new Date(dtVal).getTime();
+                    if (!isNaN(parsed)) ad.endAt = parsed;
+                }
+            }
+
+            ad.pages = Array.from(document.querySelectorAll(`input[data-ad-page="${id}"]:checked`)).map(c => c.value);
+            ad.sections = Array.from(document.querySelectorAll(`input[data-ad-sec="${id}"]:checked`)).map(c => c.value);
+
+            ka.saveConfig(cfg);
+            renderAll();
+            showToast(`3D Ad "${ad.name}" updated across ${ad.pages.length} page(s).`);
+        }
+
+        function setAdAllPages(id, flag) {
+            document.querySelectorAll(`input[data-ad-page="${id}"]`).forEach(c => { c.checked = flag; });
+            saveAdFields(id, false);
+        }
+
+        function renderAdList() {
+            const ka = window.KediAds;
+            const cfg = ka.getConfig();
+            const listEl = document.getElementById('ads-list');
+            if (!listEl) return;
+
+            const catalog = ka.getFullCatalog();
+            const upcomingIds = new Set(catalog.filter(p => p.upcoming).map(p => p.id));
+
+            const tplF = document.getElementById('filter-tpl')?.value || 'all';
+            const pgF = document.getElementById('filter-page')?.value || 'all';
+            const secF = document.getElementById('filter-sec')?.value || 'all';
+            const stF = document.getElementById('filter-status')?.value || 'all';
+
+            const filtered = cfg.ads.filter(ad => {
+                if (tplF !== 'all' && ad.template !== tplF) return false;
+                if (pgF !== 'all' && !(ad.pages || []).includes(pgF)) return false;
+                if (secF !== 'all' && !(ad.sections || []).includes(secF)) return false;
+                if (stF === 'active' && !ad.enabled) return false;
+                if (stF === 'paused' && ad.enabled) return false;
+                if (stF === 'upcoming' && !upcomingIds.has(ad.featuredProductId)) return false;
+                return true;
+            });
+
+            if (!filtered.length) {
+                listEl.innerHTML = `<div class="kad-panel p-10 text-center text-sm font-bold text-slate-400">No 3D ads match the current filter.</div>`;
+                return;
+            }
+
+            listEl.innerHTML = filtered.map(ad => {
+                const preview = ka.buildAdHtml(ad);
+                const hrsVal = Math.max(1, Math.round((Number(ad.durationMs) || 86400000) / 3600000));
+                const isUpc = upcomingIds.has(ad.featuredProductId);
+
+                return `
+                    <div class="kad-panel p-6 md:p-8 shadow-sm space-y-6">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+                            <div>
+                                <div class="flex items-center gap-2 flex-wrap">
+                                    <span class="px-2.5 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider ${ad.enabled ? 'bg-blue-100 text-blue-800' : 'bg-slate-200 text-slate-600'}">${ad.enabled ? 'Live 3D Active' : 'Paused'}</span>
+                                    ${isUpc ? '<span class="px-2.5 py-0.5 rounded-full text-[9px] font-black uppercase tracking-wider bg-amber-100 text-amber-800"><i class="fas fa-rocket mr-1"></i>Upcoming Product Ad</span>' : ''}
+                                    <span class="text-[10px] font-bold text-slate-400">Pages: ${(ad.pages || []).length} &bull; Sections: ${(ad.sections || []).length}</span>
+                                </div>
+                                <h3 class="text-xl font-black text-slate-950 mt-1">${esc(ad.name)}</h3>
+                            </div>
+                            <div class="flex flex-wrap items-center gap-2">
+                                <label class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-100 cursor-pointer">
+                                    <input id="ad-en-${esc(ad.id)}" type="checkbox" ${ad.enabled ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                    <span class="text-xs font-black uppercase">${ad.enabled ? 'ON' : 'OFF'}</span>
+                                </label>
+                                <button type="button" onclick="duplicateAd('${esc(ad.id)}')" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-xs font-bold text-slate-700 transition"><i class="far fa-copy mr-1"></i> Duplicate</button>
+                                <button type="button" onclick="deleteAd('${esc(ad.id)}')" class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-xs font-bold text-rose-600 transition"><i class="far fa-trash-alt"></i></button>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Interactive 3D Preview (Move Cursor / Hover / Click to Flip &amp; Rotate)</div>
+                            <div class="bg-slate-100 p-5 rounded-2xl border border-slate-200">
+                                ${preview}
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 bg-slate-50 p-5 rounded-2xl border border-slate-200">
+                            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3">
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Ad Campaign Name</label>
+                                    <input id="ad-name-${esc(ad.id)}" type="text" value="${esc(ad.name)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">3D Ad Template</label>
+                                    <select id="ad-tpl-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        ${ka.AD_TEMPLATES.map(t => `<option value="${t.id}" ${t.id === ad.template ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">3D Effect Transition</label>
+                                    <select id="ad-tr3d-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        ${ka.TRANSITION_3D_EFFECTS.map(t => `<option value="${t.id}" ${t.id === ad.transition3d ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">3D Perspective Depth</label>
+                                    <select id="ad-persp-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        <option value="600" ${ad.perspectivePx === 600 ? 'selected' : ''}>600px (Deep 3D)</option>
+                                        <option value="900" ${ad.perspectivePx === 900 ? 'selected' : ''}>900px (Balanced)</option>
+                                        <option value="1200" ${ad.perspectivePx === 1200 ? 'selected' : ''}>1200px (Subtle)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Tilt Intensity</label>
+                                    <select id="ad-tilt-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        <option value="subtle" ${ad.tiltIntensity === 'subtle' ? 'selected' : ''}>Subtle</option>
+                                        <option value="medium" ${ad.tiltIntensity === 'medium' ? 'selected' : ''}>Medium</option>
+                                        <option value="dramatic" ${ad.tiltIntensity === 'dramatic' ? 'selected' : ''}>Dramatic</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">3D Speed (Sec)</label>
+                                    <input id="ad-spd-${esc(ad.id)}" type="number" min="2" max="20" value="${ad.speedSec}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Theme Palette</label>
+                                    <select id="ad-thm-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        ${ka.THEME_PALETTES.map(p => `<option value="${p.id}" ${p.id === ad.theme ? 'selected' : ''}>${p.name}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Sponsor Tag</label>
+                                    <input id="ad-tag-${esc(ad.id)}" type="text" value="${esc(ad.sponsorTag)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Featured Product (All + Upcoming)</label>
+                                    <select id="ad-prd-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        <option value="">None</option>
+                                        ${catalog.map(p => `<option value="${esc(p.id)}" ${p.id === ad.featuredProductId ? 'selected' : ''}>${p.upcoming ? '[UPCOMING] ' : ''}${esc(p.name)}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Headline</label>
+                                    <input id="ad-hd-${esc(ad.id)}" type="text" value="${esc(ad.headline)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Ad Visual Asset</label>
+                                    <select id="ad-img-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        ${ka.AD_ASSETS.map(im => `<option value="${im}" ${im === ad.image ? 'selected' : ''}>${im.split('/').pop()}</option>`).join('')}
+                                    </select>
+                                </div>
+                                <div class="sm:col-span-3">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Ad Body / Description</label>
+                                    <input id="ad-sub-${esc(ad.id)}" type="text" value="${esc(ad.subtext)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">CTA Label</label>
+                                    <input id="ad-cta-${esc(ad.id)}" type="text" value="${esc(ad.ctaText)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">CTA URL</label>
+                                    <input id="ad-url-${esc(ad.id)}" type="text" value="${esc(ad.ctaUrl)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Timer Style</label>
+                                    <select id="ad-tfmt-${esc(ad.id)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}')">
+                                        <option value="boxes" ${ad.timerFormat === 'boxes' ? 'selected' : ''}>4-Box Countdown</option>
+                                        <option value="compact" ${ad.timerFormat === 'compact' ? 'selected' : ''}>Compact HUD</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Hours Timer</label>
+                                    <input id="ad-hrs-${esc(ad.id)}" type="number" min="1" max="720" value="${hrsVal}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}', true)">
+                                </div>
+                                <div class="sm:col-span-2">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Exact End Date/Time</label>
+                                    <input id="ad-dt-${esc(ad.id)}" type="datetime-local" value="${toLocalDt(ad.endAt)}" class="kad-input" onchange="saveAdFields('${esc(ad.id)}', false)">
+                                </div>
+                                <div class="sm:col-span-3 flex flex-wrap gap-5 pt-1">
+                                    <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                                        <input id="ad-anim-${esc(ad.id)}" type="checkbox" ${ad.autoAnimate3d ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                        <span>Auto 3D Motion</span>
+                                    </label>
+                                    <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                                        <input id="ad-ten-${esc(ad.id)}" type="checkbox" ${ad.timerEnabled ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                        <span>Live Timer</span>
+                                    </label>
+                                    <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                                        <input id="ad-loop-${esc(ad.id)}" type="checkbox" ${ad.autoLoop ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                        <span>Auto-Restart</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="lg:col-span-5 space-y-4">
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                    <div class="flex items-center justify-between mb-2">
+                                        <span class="text-[10px] font-black uppercase tracking-wider text-slate-700">Specific Chosen Webpages</span>
+                                        <div class="flex gap-2">
+                                            <button type="button" onclick="setAdAllPages('${esc(ad.id)}', true)" class="text-[10px] font-black text-blue-700 hover:underline">All</button>
+                                            <button type="button" onclick="setAdAllPages('${esc(ad.id)}', false)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                                        </div>
+                                    </div>
+                                    <div class="grid grid-cols-2 gap-1.5 text-[11px] font-semibold text-slate-600">
+                                        ${ka.TARGET_PAGES.map(pg => `
+                                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                                <input type="checkbox" data-ad-page="${esc(ad.id)}" value="${esc(pg.id)}" ${(ad.pages || []).includes(pg.id) ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                                <span class="truncate">${esc(pg.label)}</span>
+                                            </label>
+                                        `).join('')}
+                                    </div>
+                                </div>
+
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200">
+                                    <div class="text-[10px] font-black uppercase tracking-wider text-blue-700 mb-2">Specific Chosen Sections</div>
+                                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] font-semibold text-slate-600">
+                                        ${ka.TARGET_SECTIONS.map(sec => `
+                                            <label class="flex items-center gap-1.5 cursor-pointer">
+                                                <input type="checkbox" data-ad-sec="${esc(ad.id)}" value="${esc(sec.id)}" ${(ad.sections || []).includes(sec.id) ? 'checked' : ''} onchange="saveAdFields('${esc(ad.id)}')">
+                                                <span class="truncate">${esc(sec.label)}</span>
+                                            </label>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            ka.bindInteractive3dTilt();
+            ka.applyToCurrentPage();
+        }
+
+        function updateHeroStats() {
+            const ka = window.KediAds;
+            if (!ka) return;
+            const cfg = ka.getConfig();
+            const active = cfg.ads.filter(a => a.enabled);
+            const pgs = new Set();
+            active.forEach(a => (a.pages || []).forEach(p => pgs.add(p)));
+            const upcCount = (window.getKediUpcomingProducts ? window.getKediUpcomingProducts() : (window.KEDI_UPCOMING_PRODUCTS || [])).length;
+
+            document.getElementById('stat-active-ads').textContent = active.length;
+            document.getElementById('stat-upc-count').textContent = upcCount;
+            document.getElementById('stat-pages-count').textContent = pgs.size;
+        }
+
+        function renderAll() {
+            populateFilters();
+            renderTemplateGallery();
+            renderAdList();
+            updateHeroStats();
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-nav-drawer');
+            if (btn && drawer) {
+                btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+            }
+            renderAll();
+            window.addEventListener('kediAdsUpdated', updateHeroStats);
+            window.addEventListener('kediCatalogUpdated', renderAll);
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            let gate = { ok: false, reason: 'verification-failed' };
+            try {
+                gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            } catch (_) {
+                gate = { ok: false, reason: 'verification-failed' };
+            }
+            if (!gate.ok) {
+                const msg = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase authentication must be configured for admin access on this site.'
+                        : (gate.reason === 'verification-failed'
+                            ? 'Administrator verification failed. Access blocked.'
+                            : 'Your account does not have administrator privileges.'));
+                document.body.innerHTML = '<main class="min-h-screen flex items-center justify-center bg-[#faf8f5] p-6"><div class="max-w-xl w-full bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' + msg + '</p><a href="auth.html?redirect=' + encodeURIComponent('advertisements.html') + '" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div></main>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

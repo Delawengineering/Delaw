@@ -1,0 +1,32 @@
+id,name,category,serviceCount
+sub-1,Industrial Rewinding Service,Motor Rewinding & Coil Repairs,1
+sub-2,Coil Rewinding Service,Motor Rewinding & Coil Repairs,1
+sub-3,Building Electrical Engineering,Electrical Installations & Wiring,1
+sub-4,Distribution & Protection,Electrical Installations & Wiring,1
+sub-5,Diagnostics & Repair,Electrical Installations & Wiring,1
+sub-6,Smart Metered Distribution,Electrical Installations & Wiring,1
+sub-7,POP & Linear LED Wiring,Architectural & POP LED Lighting,1
+sub-8,Feature Wall & Interior Fit-Out,Architectural & POP LED Lighting,1
+sub-9,Commercial & Luxury Lighting,Architectural & POP LED Lighting,1
+sub-10,Control Panel Engineering,Industrial Electrical Engineering,1
+sub-11,Voltage Protection,Industrial Electrical Engineering,1
+sub-12,Heavy Switchgear & Busbars,Industrial Electrical Engineering,1
+sub-13,Solar + Lithium Backup,Solar & Inverter Systems,1
+sub-14,PV Array & Commissioning,Solar & Inverter Systems,1
+sub-15,Heavy Duty Backup,Solar & Inverter Systems,1
+sub-16,Solar Maintenance & Audit,Solar & Inverter Systems,1
+sub-17,Fire-Safe Lithium System,Solar & Inverter Systems,1
+sub-18,Smart Hybrid Energy Wall,Solar & Inverter Systems,1
+sub-19,Industrial Multi-Bank Array,Solar & Inverter Systems,1
+sub-20,Starter Backup System,Solar & Inverter Systems,1
+sub-21,Pump Repair & Rewinding,Water Pumps & Pressure Systems,1
+sub-22,Pump & Compressor Service,Water Pumps & Pressure Systems,1
+sub-23,Generator Engineering,Generator Repair & Servicing,1
+sub-24,Kitchen & Heating Engineering,Appliance & Heating Repairs,1
+sub-25,Motor & Heating Appliance Repair,Appliance & Heating Repairs,1
+sub-26,Appliance Diagnostics,Washing Machine Maintenance,1
+sub-27,Commercial Preventive Care,Washing Machine Maintenance,1
+sub-28,Turnkey Engineering System,Solar & Inverter Systems,1
+sub-29,Complete Installation,Solar & Inverter Systems,1
+sub-30,Panel Fabrication & Wiring,Industrial Electrical Engineering,1
+sub-31,Equipment & Installation,Solar & Inverter Systems,1

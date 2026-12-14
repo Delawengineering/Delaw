@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mat-1",
+    "name": "Class-F Enamelled Copper Winding Wire",
+    "spec": "155C thermal rating, high-conductivity pure copper",
+    "application": "Industrial 3-phase motors, pump motors & alternators"
+  },
+  {
+    "id": "mat-2",
+    "name": "Nomex & DMD Slot Insulation Paper",
+    "spec": "Dielectric thermal barrier liner",
+    "application": "Stator core slot protection during coil rewinding"
+  },
+  {
+    "id": "mat-3",
+    "name": "LiFePO4 Deep-Cycle Battery Storage",
+    "spec": "48V / 24V Lithium Iron Phosphate BMS bank",
+    "application": "DELAW Solar hybrid inverter installations"
+  },
+  {
+    "id": "mat-4",
+    "name": "MCB, RCCB & Surge Protection Devices",
+    "spec": "DIN-rail DIN breakers + AC/DC SPD arrestors",
+    "application": "Residential, commercial & factory distribution boards"
+  }
+]

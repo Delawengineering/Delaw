@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "speakable": {
+    "@type": "SpeakableSpecification",
+    "cssSelector": [
+      "h1",
+      ".delaw-aeo-summary",
+      "[data-speakable='true']",
+      "main h2",
+      "meta[name='description']"
+    ]
+  },
+  "voiceSnippets": [
+    {
+      "intent": "contact_address",
+      "voiceAnswer": "DE LAW Electrical and Rewinding Engineering Services is located at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, Nigeria. Call or WhatsApp 08167404788."
+    },
+    {
+      "intent": "services_summary",
+      "voiceAnswer": "DE LAW provides electric motor rewinding, building electrical wiring, POP linear LED lighting, industrial control panels, solar and hybrid inverter installation, water pump repairs, generator servicing, and washing machine or heating appliance repair across Ogun, Lagos, and Ekiti States."
+    }
+  ]
+}

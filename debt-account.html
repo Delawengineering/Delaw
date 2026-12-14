@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Service Balance &amp; Dispatch Settlement | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+    </style>
+    <link rel="stylesheet" href="assets/css/site-directory.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-[#10243A] text-white border-b border-white/10 sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 md:px-8 py-4 flex flex-wrap items-center justify-between gap-3">
+            <a href="index.html" class="flex items-center gap-3 no-underline">
+                <div class="delaw-logo-frame-dark h-11 w-14">
+                    <img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Official Logo" class="delaw-logo-img">
+                </div>
+                <div>
+                    <div class="font-display text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">SERVICE SETTLEMENT</span></div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-slate-300">Dispatch &amp; Outstanding Service Balance</div>
+                </div>
+            </a>
+            <div class="flex items-center gap-2 text-xs font-bold">
+                <a href="account.html" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition">Client Portal</a>
+                <a href="checkout.html" class="px-3.5 py-2 rounded-xl bg-[#F28C28] hover:bg-[#D97415] text-white font-extrabold transition">Booking Checkout</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl w-full mx-auto px-4 md:px-8 py-10 flex-1 space-y-8">
+        <section class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-5">
+            <div>
+                <p class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#F28C28]">Field Dispatch &amp; Service Balance Settlement</p>
+                <h1 class="font-display text-3xl md:text-4xl font-extrabold text-[#10243A] mt-1">Settle Outstanding Service / Dispatch Balance</h1>
+                <p class="text-xs text-slate-600 mt-1.5 max-w-2xl">
+                    If you initially chose Workshop Drop-Off / Pickup and DE LAW Electrical &amp; Rewinding Engineering Services later arranged equipment dispatch or additional field mobilisation, any pending balance is tracked here. Enter your Job Reference ID, Email, or Phone below.
+                </p>
+            </div>
+
+            <form id="debt-lookup-form" class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs">
+                <input id="lookup-order" type="text" placeholder="Job ID (e.g. DELAW-1234567)" class="px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 font-bold">
+                <input id="lookup-email" type="email" placeholder="Email Address" class="px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 font-semibold">
+                <input id="lookup-phone" type="tel" placeholder="Phone / WhatsApp" class="px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 font-semibold">
+                <button type="submit" class="px-5 py-3 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white font-extrabold uppercase tracking-wider transition">Check Balance</button>
+            </form>
+
+            <div id="debt-summary-banner" class="hidden rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4"></div>
+        </section>
+
+        <section id="debt-results-section" class="space-y-4">
+            <div id="debt-list" class="space-y-4"></div>
+        </section>
+    </main>
+
+    <!-- Settle Balance Modal -->
+    <div id="settle-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl border border-slate-200 max-w-md w-full p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h2 class="font-display text-xl font-extrabold text-[#10243A]">Settle Engineering Balance</h2>
+                <button id="sm-close" type="button" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 font-black">&times;</button>
+            </div>
+            <div class="rounded-xl bg-[#10243A] text-white p-4 space-y-2 text-xs">
+                <div class="flex justify-between"><span class="text-slate-300">Amount Due</span><span id="sm-amount" class="font-black text-[#F28C28] text-base tabular-nums">&#8358;0</span></div>
+                <div class="flex justify-between"><span class="text-slate-300" id="sm-bank-label">OPay / Bank Account</span><span class="font-bold tabular-nums" id="sm-account-num">08167404788</span></div>
+                <div class="flex justify-between gap-2"><span class="text-slate-300 shrink-0">Account Name</span><span class="font-bold text-right" id="sm-account-name">DE LAW Electrical &amp; Rewinding Eng. Services</span></div>
+            </div>
+            <form id="sm-form" class="space-y-3 text-xs">
+                <input id="sm-debt-id" type="hidden">
+                <div>
+                    <label for="sm-method" class="block font-bold text-slate-600 mb-1">Payment Method</label>
+                    <select id="sm-method" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-bold">
+                        <option value="BANK">Direct Bank Transfer (OPay: 08167404788)</option>
+                        <option value="PI">Pi Network (&pi;)</option>
+                        <option value="CRYPTO">Crypto (USDT / BTC / ETH)</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="sm-ref" class="block font-bold text-slate-600 mb-1">Transfer Reference / Sender Name</label>
+                    <input id="sm-ref" required placeholder="e.g. Sender Name or TxRef" class="w-full px-3 py-2.5 rounded-xl border border-slate-200">
+                </div>
+                <button type="submit" class="w-full py-3 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white font-extrabold uppercase tracking-wider transition">Submit Payment Proof</button>
+            </form>
+        </div>
+    </div>
+
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html">Track Service Job</a></li>
+                        <li><a href="auth.html">Client Sign In / Register</a></li>
+                        <li><a href="account.html">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <footer class="bg-[#08121E] text-slate-400 py-6 px-4 border-t border-white/10 text-center text-xs">
+        &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; <a href="tel:+2348167404788" class="text-[#F28C28]">08167404788</a> &bull; <a href="mailto:delawjoseph0@gmail.com" class="text-slate-300">delawjoseph0@gmail.com</a>
+    </footer>
+
+    <script src="assets/js/supabase-config.local.js"></script>
+    <script src="assets/js/supabase-client.js"></script>
+    <script src="assets/js/auth.js"></script>
+    <script src="assets/js/express-dispatch-engine.js"></script>
+    <script src="assets/js/debt-account-engine.js"></script>
+    <script>
+        (function () {
+            function esc(v) {
+                return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            }
+            function fmt(n) {
+                return '\u20A6' + Math.round(Number(n) || 0).toLocaleString();
+            }
+
+            function getQuery() {
+                return {
+                    orderId: document.getElementById('lookup-order').value.trim(),
+                    email: document.getElementById('lookup-email').value.trim(),
+                    phone: document.getElementById('lookup-phone').value.trim()
+                };
+            }
+
+            function render() {
+                const q = getQuery();
+                const listEl = document.getElementById('debt-list');
+                const bannerEl = document.getElementById('debt-summary-banner');
+                if (!window.HFHDebtAccount) return;
+
+                const hasFilter = Boolean(q.orderId || q.email || q.phone);
+                const matches = hasFilter ? window.HFHDebtAccount.getDebtsForCustomer(q) : [];
+
+                if (!hasFilter) {
+                    bannerEl.classList.add('hidden');
+                    listEl.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">Enter your Job ID, Email, or Phone Number above to check your DE LAW Service Balance.</div>`;
+                    return;
+                }
+
+                const unpaid = matches.filter(d => d.status === 'unpaid' || d.status === 'pending_verification');
+                const unpaidTotal = unpaid.reduce((s, d) => s + (Number(d.amount) || 0), 0);
+
+                bannerEl.classList.remove('hidden');
+                if (unpaidTotal > 0) {
+                    bannerEl.className = 'rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 bg-rose-50 border border-rose-200 text-rose-950';
+                    bannerEl.innerHTML = `
+                        <div>
+                            <div class="text-[10px] font-extrabold uppercase tracking-wider text-rose-700">Outstanding Service / Dispatch Balance</div>
+                            <div class="text-2xl font-black text-rose-900 tabular-nums">${fmt(unpaidTotal)}</div>
+                            <div class="text-xs text-rose-700">${unpaid.length} unpaid / pending balance record(s)</div>
+                        </div>
+                        <a href="https://wa.me/2348167404788?text=${encodeURIComponent('Hello DE LAW Engineering, I want to settle my outstanding dispatch/service balance of ' + fmt(unpaidTotal))}" target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-[#1E7E48] text-white text-xs font-extrabold">Settle via WhatsApp (08167404788)</a>
+                    `;
+                } else {
+                    bannerEl.className = 'rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4 bg-emerald-50 border border-emerald-200 text-emerald-950';
+                    bannerEl.innerHTML = `
+                        <div>
+                            <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-700">Account Standing</div>
+                            <div class="text-xl font-black text-emerald-900">No Outstanding Balance (&#8358;0)</div>
+                            <div class="text-xs text-emerald-700">Your service account is clear.</div>
+                        </div>
+                    `;
+                }
+
+                if (!matches.length) {
+                    listEl.innerHTML = `<div class="bg-white rounded-2xl border border-slate-200 p-8 text-center text-sm text-slate-500">No service balance records found for the provided details.</div>`;
+                    return;
+                }
+
+                const statusStyles = {
+                    unpaid: 'bg-rose-100 text-rose-800',
+                    pending_verification: 'bg-orange-100 text-[#C26A12]',
+                    paid: 'bg-emerald-100 text-emerald-800',
+                    waived: 'bg-slate-200 text-slate-700'
+                };
+                const statusLabels = {
+                    unpaid: 'Unpaid — Action Required',
+                    pending_verification: 'Payment Submitted — Awaiting Admin Verification',
+                    paid: 'Paid & Settled',
+                    waived: 'Waived'
+                };
+
+                listEl.innerHTML = matches.map(d => `
+                    <div class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm flex flex-wrap items-center justify-between gap-4">
+                        <div class="space-y-1.5">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="text-sm font-extrabold text-[#10243A]">${d.orderId ? 'Job #' + esc(d.orderId) : esc(d.id)}</span>
+                                <span class="px-2.5 py-0.5 rounded-lg text-[10px] font-extrabold uppercase ${statusStyles[d.status] || 'bg-slate-100'}">${statusLabels[d.status] || d.status}</span>
+                            </div>
+                            <div class="text-xs font-bold text-slate-700">${esc(d.dispatchZoneName)} ${d.cityState ? '• ' + esc(d.cityState) : ''}</div>
+                            <div class="text-xs text-slate-500">${esc(d.reason)}</div>
+                            ${d.paymentReference ? `<div class="text-[11px] font-bold text-[#C26A12]">Submitted Ref (${esc(d.paymentMethod)}): ${esc(d.paymentReference)}</div>` : ''}
+                        </div>
+                        <div class="text-right space-y-2">
+                            <div class="text-2xl font-black text-rose-700 tabular-nums">${fmt(d.amount)}</div>
+                            ${(d.status === 'unpaid' || d.status === 'pending_verification')
+                                ? `<button type="button" data-pay-debt="${esc(d.id)}" class="px-4 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-bold transition">${d.status === 'pending_verification' ? 'Update Payment Ref' : 'Pay Now'}</button>`
+                                : ''}
+                        </div>
+                    </div>
+                `).join('');
+
+                listEl.querySelectorAll('[data-pay-debt]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const debt = matches.find(x => x.id === btn.getAttribute('data-pay-debt'));
+                        if (!debt) return;
+                        document.getElementById('sm-debt-id').value = debt.id;
+                        document.getElementById('sm-amount').textContent = fmt(debt.amount);
+                        document.getElementById('sm-ref').value = debt.paymentReference || '';
+                        if (window.HFHExpressDispatch) {
+                            const cfg = window.HFHExpressDispatch.getConfig();
+                            document.getElementById('sm-bank-label').textContent = cfg.debtBankName || 'OPay / Bank Account';
+                            document.getElementById('sm-account-num').textContent = cfg.debtAccountNumber || '08167404788';
+                            document.getElementById('sm-account-name').textContent = cfg.debtAccountName || 'DE LAW Electrical & Rewinding Engineering Services';
+                        }
+                        document.getElementById('settle-modal').classList.remove('hidden');
+                    });
+                });
+            }
+
+            document.getElementById('sm-close').addEventListener('click', () => {
+                document.getElementById('settle-modal').classList.add('hidden');
+            });
+
+            document.getElementById('sm-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const id = document.getElementById('sm-debt-id').value;
+                const method = document.getElementById('sm-method').value;
+                const ref = document.getElementById('sm-ref').value.trim();
+                await window.HFHDebtAccount.submitPayment(id, { paymentMethod: method, paymentReference: ref });
+                document.getElementById('settle-modal').classList.add('hidden');
+                render();
+            });
+
+            document.getElementById('debt-lookup-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                render();
+            });
+
+            document.addEventListener('DOMContentLoaded', async () => {
+                const params = new URLSearchParams(window.location.search);
+                if (params.get('order')) document.getElementById('lookup-order').value = params.get('order');
+                if (params.get('email')) document.getElementById('lookup-email').value = params.get('email');
+                if (params.get('phone')) document.getElementById('lookup-phone').value = params.get('phone');
+
+                if (!document.getElementById('lookup-email').value && window.AuraAuth) {
+                    const s = window.AuraAuth.getSession();
+                    if (s?.email) document.getElementById('lookup-email').value = s.email;
+                }
+
+                if (window.HFHDebtAccount) await window.HFHDebtAccount.syncFromSupabase();
+                render();
+            });
+
+            window.addEventListener('hfhDebtAccountUpdated', render);
+        })();
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

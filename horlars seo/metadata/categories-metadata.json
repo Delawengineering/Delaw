@@ -1,0 +1,102 @@
+[
+  {
+    "id": "t-shirts",
+    "name": "T-Shirts",
+    "subtitle": "Heavyweight Boxy & Graphic Tees",
+    "bannerImg": "assets/img/fashion/tshirt-navy.jpg",
+    "accent": "#0f172a",
+    "badge": "Street Essential",
+    "layoutStyle": "grid",
+    "desc": "280gsm combed cotton oversized tees, crest graphic drops, and breathable luxury everyday tops."
+  },
+  {
+    "id": "agbada-collections",
+    "name": "Agbada Collections",
+    "subtitle": "Hand-Embroidered Regal 3-Piece Sets",
+    "bannerImg": "assets/img/gallery/Agbada - 140k.jpg",
+    "accent": "#92400e",
+    "badge": "Royal Atelier",
+    "layoutStyle": "editorial",
+    "desc": "Architectural Nigerian Agbada robes with metallic threadwork, inner kaftan, Sokoto trousers & matching Fila cap."
+  },
+  {
+    "id": "joggers",
+    "name": "Joggers",
+    "subtitle": "Tapered Fleece & Track Co-ords",
+    "bannerImg": "assets/img/fashion/joggers-corteiz.jpg",
+    "accent": "#1e293b",
+    "badge": "Urban Motion",
+    "layoutStyle": "scroll",
+    "desc": "Heavyweight French terry joggers, splatter-dye hoodie sets, and ribbed-cuff streetwear track pants."
+  },
+  {
+    "id": "baggy-jeans",
+    "name": "Baggy Jeans",
+    "subtitle": "Wide-Leg Denim & Cargo Silhouettes",
+    "bannerImg": "assets/img/fashion/baggy-jeans-1.jpg",
+    "accent": "#1d4ed8",
+    "badge": "Denim Lab",
+    "layoutStyle": "cards",
+    "desc": "90s relaxed-fit selvedge & distressed washed denim, carpenter cuts, and oversized utility cargo jeans."
+  },
+  {
+    "id": "ankara-clothing",
+    "name": "Ankara Clothing",
+    "subtitle": "Contemporary Wax-Print Couture",
+    "bannerImg": "assets/img/fashion/ankara-collection.jpg",
+    "accent": "#b45309",
+    "badge": "Heritage Print",
+    "layoutStyle": "split",
+    "desc": "Tailored Ankara blazer sets, modern architectural prints, and vibrant 100% cotton Dutch-style wax fabrics."
+  },
+  {
+    "id": "native-clothes-materials",
+    "name": "Native Clothes & Materials",
+    "subtitle": "Ready-to-Wear Native & Ceremonial Fabrics",
+    "bannerImg": "assets/img/gallery/Native wears -25k.jpg",
+    "accent": "#0369a1",
+    "badge": "Cultural Craft",
+    "layoutStyle": "showcase",
+    "desc": "Mandarin-collar two-piece native wears, beaded ceremonial weaves, and crisp breathable native cottons."
+  },
+  {
+    "id": "senator-materials",
+    "name": "Senator Materials",
+    "subtitle": "7-Star Cashmere & Italian Wool Yardage",
+    "bannerImg": "assets/img/fashion/senator-tweed.jpg",
+    "accent": "#334155",
+    "badge": "Tailor Grade",
+    "layoutStyle": "grid",
+    "desc": "Anti-wrinkle super-fine cashmere, pinstriped senator suiting rolls, and bespoke tailored two-piece kaftans."
+  },
+  {
+    "id": "jonkoso-materials",
+    "name": "Jonkoso Materials",
+    "subtitle": "Authentic Hand-Loomed Ceremonial Weaves",
+    "bannerImg": "assets/img/fashion/jonkoso-materials.jpg",
+    "accent": "#7c2d12",
+    "badge": "Artisanal Loom",
+    "layoutStyle": "editorial",
+    "desc": "Rich textured Jonkoso fabrics in burnt gold, burgundy, and deep indigo crafted for heirloom tailoring."
+  },
+  {
+    "id": "dansiki-clothes",
+    "name": "Dansiki Clothes",
+    "subtitle": "Artisan-Embroidered Tunic Sets",
+    "bannerImg": "assets/img/gallery/dansiki styles 40k.jpg",
+    "accent": "#4338ca",
+    "badge": "Signature Stitch",
+    "layoutStyle": "cards",
+    "desc": "Relaxed wide-sleeve Dansiki tunics adorned with traditional neckline embroidery and matching trousers."
+  },
+  {
+    "id": "vintage-clothes-materials",
+    "name": "Vintage Clothes & Materials",
+    "subtitle": "Retro Silk Prints & Archive Apparel",
+    "bannerImg": "assets/img/fashion/vintage-aloha.jpg",
+    "accent": "#9a3412",
+    "badge": "Archive Drop",
+    "layoutStyle": "scroll",
+    "desc": "Breezy retro-print camp collar shirts, monogrammed resort co-ords, and silky vintage patterned textiles."
+  }
+]

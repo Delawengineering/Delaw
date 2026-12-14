@@ -1,0 +1,29 @@
+# Horllarx Fashion Home (HFH)
+
+> Contemporary African luxury fashion house and modern streetwear boutique in Nigeria with nationwide & worldwide dispatch.
+
+## Contact
+- Primary Hotline & WhatsApp: 09137925237 (+2349137925237)
+- Secondary Boutique Desk: 08112967569 (+2348112967569)
+
+## Clothing Categories
+1. T-Shirts — 280gsm heavyweight boxy and crest graphic tees
+2. Agbada Collections — Hand-embroidered 3-piece and 4-piece royal Agbada sets
+3. Joggers — Tapered French terry fleece joggers and track co-ords
+4. Baggy Jeans — Wide-leg 90s relaxed denim and utility cargo jeans
+5. Ankara Clothing — Contemporary Dutch-style wax print suits and fabrics
+6. Native Clothes & Materials — Ready-to-wear Mandarin-collar native sets and ceremonial weaves
+7. Senator Materials — 7-Star Italian cashmere and wool-blend senator yardage
+8. Jonkoso Materials — Authentic hand-loomed ceremonial Jonkoso fabrics
+9. Dansiki Clothes — Artisan-embroidered wide-sleeve Dansiki tunic sets
+10. Vintage Clothes & Materials — Retro silk-touch camp collar shirts and archive prints
+
+## Key Pages
+- Home: /index.html
+- Shop & Filters: /shop.html
+- Collections Lookbook: /home-2.html
+- Product Details: /shop-single.html
+- Shopping Bag: /cart.html
+- Checkout: /checkout.html
+- About Us: /about.html
+- Contact Us: /contact.html

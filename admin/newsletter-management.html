@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Newsletter Management System | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .nav-pill.active { background: #10243A; color: #ffffff; }
+        .nav-pill.active i { color: #F28C28; }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">NEWSLETTER</span></span>
+                </a>
+                <span id="nl-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+
+            <nav aria-label="Centralized Website Management" class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-th-large mr-1"></i>Admin Hub</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-photo-video mr-1"></i>Media</a>
+                <a href="advertising.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-ad mr-1"></i>Advertising</a>
+                <a href="email-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-envelope mr-1"></i>Email</a>
+                <a href="popup-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-window-restore mr-1"></i>Popups</a>
+                <a href="newsletter-management.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black shadow-sm"><i class="fas fa-newspaper mr-1"></i>Newsletter</a>
+                <a href="../index.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-white transition ml-1">Website</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="nl-access-gate" class="hidden max-w-lg mx-auto my-16 bg-white rounded-3xl border border-stone-200 p-8 text-center shadow-xl space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-shield-alt"></i></div>
+        <h1 class="font-editorial text-2xl font-black text-stone-950">Administrator Access Required</h1>
+        <p id="nl-gate-reason" class="text-xs text-stone-600">Sign in with an administrator account to manage subscribers and campaigns.</p>
+        <a href="../auth.html?redirect=admin/newsletter-management.html" class="inline-block px-5 py-2.5 rounded-xl bg-[#0b0d12] text-white text-xs font-black">Sign In</a>
+    </div>
+
+    <div id="nl-admin-shell" class="flex-1 max-w-[1440px] w-full mx-auto flex flex-col lg:flex-row gap-6 p-4 md:p-6">
+
+        <!-- Sidebar -->
+        <aside class="w-full lg:w-64 shrink-0 bg-white rounded-2xl border border-stone-200 p-4 shadow-sm flex flex-col gap-1.5 h-fit">
+            <div class="px-3 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Newsletter Console</div>
+            <button type="button" data-tab="subscribers" class="nav-pill active w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-users w-4"></i><span>Subscribers</span></button>
+            <button type="button" data-tab="campaigns" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-bullhorn w-4"></i><span>Campaigns</span></button>
+            <div class="mt-4 pt-4 border-t border-stone-200 space-y-2 text-[11px] text-stone-500 px-2">
+                <div class="font-black text-stone-800">Connected Systems</div>
+                <p>Leads captured via <strong>System 3 (Popups)</strong> are saved here with consent and automatically receive the Welcome Email from <strong>System 2 (Email)</strong>.</p>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="flex-1 min-w-0 space-y-6">
+
+            <!-- KPIs -->
+            <div id="nl-kpis" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+
+            <!-- TAB 1: SUBSCRIBERS -->
+            <section id="tab-subscribers" class="tab-panel active space-y-4">
+                <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <input id="sub-search" type="search" placeholder="Search email or name..." class="px-3.5 py-2 rounded-xl border border-stone-200 text-xs w-56">
+                        <select id="sub-status-filter" class="px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold bg-white">
+                            <option value="all">All Statuses</option>
+                            <option value="subscribed">Subscribed</option>
+                            <option value="unsubscribed">Unsubscribed</option>
+                            <option value="bounced">Bounced</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <button id="btn-add-sub" type="button" class="px-3.5 py-2 rounded-xl bg-[#0b0d12] text-white text-xs font-bold"><i class="fas fa-user-plus mr-1"></i>Add Subscriber</button>
+                        <button id="btn-export-csv" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 bg-white hover:bg-stone-50 text-xs font-bold text-stone-700"><i class="fas fa-download mr-1"></i>Export CSV</button>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-x-auto">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-stone-50 border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <tr>
+                                <th class="px-4 py-3">Subscriber</th>
+                                <th class="px-4 py-3">Status</th>
+                                <th class="px-4 py-3">Consent</th>
+                                <th class="px-4 py-3">Source</th>
+                                <th class="px-4 py-3">Welcome Email</th>
+                                <th class="px-4 py-3">Subscribed At</th>
+                                <th class="px-4 py-3 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="subscribers-tbody" class="divide-y divide-stone-100"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- TAB 2: CAMPAIGNS -->
+            <section id="tab-campaigns" class="tab-panel space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone-100 pb-3">
+                        <div>
+                            <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Newsletter Broadcast</p>
+                            <h2 class="font-editorial text-2xl font-black text-stone-950">Compose &amp; Send Campaign</h2>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <button id="btn-save-campaign" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 bg-white hover:bg-stone-50 text-xs font-bold">Save Draft</button>
+                            <button id="btn-send-campaign" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black"><i class="fas fa-paper-plane mr-1.5"></i>Send to Subscribers</button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Campaign Title (Internal)</label>
+                            <input id="camp-title" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 font-bold" placeholder="Preventive Electrical &amp; Solar Maintenance Audit">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Email Subject Line</label>
+                            <input id="camp-subject" type="text" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 font-bold" placeholder="Scheduled Engineering &amp; Power Updates from {{website_name}}">
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block font-bold text-stone-600 mb-1">HTML Content (supports <code>{{user_name}}</code>, <code>{{user_email}}</code>, <code>{{website_name}}</code>, <code>{{unsubscribe_url}}</code>)</label>
+                            <textarea id="camp-html" rows="10" class="w-full px-3.5 py-2 rounded-xl border border-stone-200 font-mono text-[11px] bg-[#10243A] text-slate-200"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-3">
+                    <h3 class="font-bold text-sm text-stone-950">Campaign History</h3>
+                    <div id="campaigns-list" class="space-y-2 text-xs"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="nl-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/email-templates-defaults.js"></script>
+    <script defer src="../assets/js/newsletter-management-dashboard.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

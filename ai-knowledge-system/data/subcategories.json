@@ -1,0 +1,188 @@
+[
+  {
+    "id": "sub-1",
+    "name": "Industrial Rewinding Service",
+    "category": "Motor Rewinding & Coil Repairs",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-2",
+    "name": "Coil Rewinding Service",
+    "category": "Motor Rewinding & Coil Repairs",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-3",
+    "name": "Building Electrical Engineering",
+    "category": "Electrical Installations & Wiring",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-4",
+    "name": "Distribution & Protection",
+    "category": "Electrical Installations & Wiring",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-5",
+    "name": "Diagnostics & Repair",
+    "category": "Electrical Installations & Wiring",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-6",
+    "name": "Smart Metered Distribution",
+    "category": "Electrical Installations & Wiring",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-7",
+    "name": "POP & Linear LED Wiring",
+    "category": "Architectural & POP LED Lighting",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-8",
+    "name": "Feature Wall & Interior Fit-Out",
+    "category": "Architectural & POP LED Lighting",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-9",
+    "name": "Commercial & Luxury Lighting",
+    "category": "Architectural & POP LED Lighting",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-10",
+    "name": "Control Panel Engineering",
+    "category": "Industrial Electrical Engineering",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-11",
+    "name": "Voltage Protection",
+    "category": "Industrial Electrical Engineering",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-12",
+    "name": "Heavy Switchgear & Busbars",
+    "category": "Industrial Electrical Engineering",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-13",
+    "name": "Solar + Lithium Backup",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-14",
+    "name": "PV Array & Commissioning",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-15",
+    "name": "Heavy Duty Backup",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-16",
+    "name": "Solar Maintenance & Audit",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-17",
+    "name": "Fire-Safe Lithium System",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-18",
+    "name": "Smart Hybrid Energy Wall",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-19",
+    "name": "Industrial Multi-Bank Array",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-20",
+    "name": "Starter Backup System",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-21",
+    "name": "Pump Repair & Rewinding",
+    "category": "Water Pumps & Pressure Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-22",
+    "name": "Pump & Compressor Service",
+    "category": "Water Pumps & Pressure Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-23",
+    "name": "Generator Engineering",
+    "category": "Generator Repair & Servicing",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-24",
+    "name": "Kitchen & Heating Engineering",
+    "category": "Appliance & Heating Repairs",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-25",
+    "name": "Motor & Heating Appliance Repair",
+    "category": "Appliance & Heating Repairs",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-26",
+    "name": "Appliance Diagnostics",
+    "category": "Washing Machine Maintenance",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-27",
+    "name": "Commercial Preventive Care",
+    "category": "Washing Machine Maintenance",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-28",
+    "name": "Turnkey Engineering System",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-29",
+    "name": "Complete Installation",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-30",
+    "name": "Panel Fabrication & Wiring",
+    "category": "Industrial Electrical Engineering",
+    "serviceCount": 1
+  },
+  {
+    "id": "sub-31",
+    "name": "Equipment & Installation",
+    "category": "Solar & Inverter Systems",
+    "serviceCount": 1
+  }
+]

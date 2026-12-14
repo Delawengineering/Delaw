@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243A">
+  <title>Client &amp; Contractor Access | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Sign in or create your DE LAW Electrical &amp; Rewinding Engineering Services client portal account to track motor rewinding jobs, site maintenance, and service invoices.">
+  <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+  <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/fontawesome.css">
+  <link rel="stylesheet" href="assets/css/delaw-brand.css">
+  <link rel="stylesheet" href="assets/css/site-directory.css">
+  <style>
+    :root { --ink:#10243A; --accent:#F28C28; --accent-dark:#D97415; --line:#E2E8F0; --muted:#64748B; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:'Public Sans',system-ui,sans-serif; background:#F4F6F8; color:var(--ink); }
+    .shell { min-height:100vh; display:grid; grid-template-columns:minmax(0,1fr) minmax(430px,540px); }
+    .brand-panel { position:relative; overflow:hidden; display:flex; flex-direction:column; justify-content:space-between; padding:48px; color:white; background:radial-gradient(circle at 80% 20%,rgba(242,140,40,.20),transparent 38%),linear-gradient(145deg,#10243A,#08121E 78%); }
+    .brand-panel:after { content:""; position:absolute; width:420px; height:420px; border-radius:50%; right:-180px; bottom:-200px; border:80px solid rgba(242,140,40,.08); pointer-events:none; }
+    .brand { position:relative; z-index:1; display:inline-flex; align-items:center; gap:14px; text-decoration:none; color:white; }
+    .pitch { position:relative; z-index:1; max-width:560px; }
+    .pitch .eyebrow { color:#F28C28; font-size:12px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    .pitch h1 { margin:12px 0 18px; max-width:520px; font-family:'Plus Jakarta Sans',sans-serif; font-size:44px; line-height:1.08; letter-spacing:-.02em; font-weight:800; }
+    .pitch p { max-width:520px; color:#CBD5E1; line-height:1.75; margin:0; }
+    .trust { position:relative; z-index:1; display:flex; gap:28px; color:#94A3B8; font-size:13px; flex-wrap:wrap; }
+    .trust strong { display:block; color:white; margin-bottom:3px; }
+    .auth-panel { display:flex; align-items:center; justify-content:center; padding:36px; background:#F4F6F8; }
+    .auth-card { width:min(100%,410px); }
+    .back { display:inline-flex; align-items:center; gap:8px; color:var(--muted); text-decoration:none; font-size:13px; font-weight:700; margin-bottom:22px; }
+    .back:hover { color:var(--ink); }
+    .tabs { display:grid; grid-template-columns:1fr 1fr; padding:4px; border-radius:14px; background:#E2E8F0; margin-bottom:24px; }
+    .tab { border:0; background:transparent; height:44px; border-radius:10px; font-weight:800; font-size:14px; color:var(--muted); cursor:pointer; transition:all .2s; }
+    .tab.active { background:white; color:var(--ink); box-shadow:0 4px 16px rgba(16,36,58,.08); }
+    h2 { margin:0 0 6px; font-family:'Plus Jakarta Sans',sans-serif; font-size:28px; font-weight:800; }
+    .subtitle { margin:0 0 20px; color:var(--muted); font-size:14px; line-height:1.5; }
+    .google-btn { width:100%; height:48px; border:1.5px solid var(--line); border-radius:12px; background:white; color:var(--ink); font:inherit; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; gap:10px; cursor:pointer; }
+    .divider { display:flex; align-items:center; gap:12px; margin:18px 0; color:#94A3B8; font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.08em; }
+    .divider:before, .divider:after { content:""; flex:1; height:1px; background:var(--line); }
+    .field { display:block; margin-bottom:14px; }
+    .field label { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; font-size:12px; font-weight:800; color:#1E293B; }
+    .optional { font-weight:500; color:#94A3B8; font-size:11px; }
+    .field input { width:100%; height:48px; border:1.5px solid var(--line); border-radius:12px; padding:0 14px; background:white; color:var(--ink); font:inherit; font-size:14px; outline:none; }
+    .field input:focus { border-color:var(--accent-dark); box-shadow:0 0 0 4px rgba(242,140,40,.15); }
+    .field input.invalid { border-color:#ef4444; }
+    .password-row { position:relative; }
+    .password-row input { padding-right:48px; }
+    .toggle-password { position:absolute; right:8px; top:6px; width:36px; height:36px; border:0; background:transparent; color:var(--muted); cursor:pointer; display:flex; align-items:center; justify-content:center; border-radius:8px; }
+    .strength-wrap { margin-top:8px; display:none; }
+    .auth-card.signup .strength-wrap { display:block; }
+    .strength-track { height:5px; border-radius:99px; background:#E2E8F0; overflow:hidden; }
+    .strength-fill { height:100%; width:0; transition:width .25s ease; }
+    .strength-text { margin-top:5px; font-size:11.5px; font-weight:600; color:var(--muted); min-height:16px; }
+    .row-meta { display:flex; align-items:center; justify-content:space-between; margin:4px 0 18px; font-size:13px; }
+    .remember { display:inline-flex; align-items:center; gap:8px; color:#475569; font-weight:600; cursor:pointer; }
+    .link-btn { border:0; background:none; padding:0; color:var(--accent-dark); font:inherit; font-size:13px; font-weight:700; cursor:pointer; }
+    .submit { width:100%; height:50px; border:0; border-radius:12px; background:var(--ink); color:white; font:inherit; font-size:14px; font-weight:800; cursor:pointer; }
+    .submit:hover { background:var(--accent-dark); }
+    .feedback { min-height:20px; margin:14px 0 0; font-size:13px; line-height:1.5; border-radius:10px; }
+    .feedback.is-error { padding:10px 12px; background:#fef2f2; border:1px solid #fecaca; color:#b91c1c; }
+    .feedback.is-success { padding:10px 12px; background:#ecfdf5; border:1px solid #a7f3d0; color:#065f46; }
+    .signup-only, .reset-only { display:none; }
+    .auth-card.signup .signup-only { display:block; }
+    .auth-card.signup .signin-only { display:none; }
+    .auth-card.reset .signin-only, .auth-card.reset .signup-only, .auth-card.reset .social-block, .auth-card.reset .tabs, .auth-card.reset #password-field { display:none; }
+    .auth-card.reset .reset-only { display:block; }
+    .reset-local-box { display:none; margin-top:12px; padding-top:12px; border-top:1px solid var(--line); }
+    .reset-local-box.visible { display:block; }
+    @media(max-width:900px) { .shell { grid-template-columns:1fr; } .brand-panel { min-height:210px; padding:28px; } .pitch h1 { font-size:32px; } .trust { display:none; } }
+  </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body>
+  <main class="shell">
+    <section class="brand-panel">
+      <a class="brand" href="index.html">
+        <div class="delaw-logo-frame-dark" style="height:54px;width:72px;">
+          <img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Electrical &amp; Rewinding Engineering Services" class="delaw-logo-img">
+        </div>
+        <div>
+          <div style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:19px;letter-spacing:-0.01em;">DE LAW</div>
+          <div style="font-size:10px;text-transform:uppercase;letter-spacing:0.18em;color:#F28C28;font-weight:700;">Electrical &amp; Rewinding Engineering</div>
+        </div>
+      </a>
+      <div class="pitch">
+        <div class="eyebrow">DE LAW Client &amp; Contractor Portal</div>
+        <h1>Track motor rewinding, solar &amp; site installations in one place.</h1>
+        <p>Sign in to manage workshop repair tickets, view saved facility &amp; motor specifications, download PDF quotations or invoices, and coordinate field engineers across Ogun, Lagos &amp; Ekiti States.</p>
+      </div>
+      <div class="trust">
+        <div><strong>08167404788</strong>Dispatch &amp; WhatsApp</div>
+        <div><strong>delawjoseph0@gmail.com</strong>Engineering Support</div>
+        <div><strong>Sango Ota</strong>Workshop Hub</div>
+      </div>
+    </section>
+
+    <section class="auth-panel">
+      <div class="auth-card" id="auth-card">
+        <a class="back" href="shop.html"><span aria-hidden="true">&larr;</span> Back to engineering services</a>
+
+        <div class="tabs" role="tablist" aria-label="Authentication mode">
+          <button class="tab active" id="signin-tab" type="button" role="tab" aria-selected="true">Sign in</button>
+          <button class="tab" id="signup-tab" type="button" role="tab" aria-selected="false">Create account</button>
+        </div>
+
+        <h2 id="form-title">Welcome back</h2>
+        <p class="subtitle" id="form-subtitle">Sign in to continue to your DE LAW Engineering account.</p>
+
+        <div class="social-block">
+          <button class="google-btn" id="google-signin-btn" type="button">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+              <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+              <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+              <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+            </svg>
+            <span>Continue with Google</span>
+          </button>
+          <div class="divider">or continue with email</div>
+        </div>
+
+        <form id="aura-auth-form" method="post" action="auth.html" novalidate>
+          <div class="field signup-only">
+            <label for="name">Full name / Company</label>
+            <input id="name" name="name" type="text" autocomplete="name" placeholder="Your full name or company name">
+          </div>
+          <div class="field signup-only">
+            <label for="phone">Phone / WhatsApp <span class="optional">Optional</span></label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="08167404788">
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="username" required placeholder="you@example.com">
+          </div>
+          <div class="field" id="password-field">
+            <label for="password">Password</label>
+            <div class="password-row">
+              <input id="password" name="password" type="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters">
+              <button class="toggle-password" type="button" data-toggle-target="password" aria-label="Show password"><i class="fas fa-eye"></i></button>
+            </div>
+            <div class="strength-wrap" id="strength-wrap">
+              <div class="strength-track"><div class="strength-fill" id="strength-fill"></div></div>
+              <div class="strength-text" id="strength-text">Use at least 8 characters</div>
+            </div>
+          </div>
+          <div class="field signup-only">
+            <label for="confirm-password">Confirm password</label>
+            <div class="password-row">
+              <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Re-enter your password">
+              <button class="toggle-password" type="button" data-toggle-target="confirm-password" aria-label="Show confirm password"><i class="fas fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="field signup-only">
+            <label for="referral-code">Partner / Referral Code <span class="optional">Optional</span></label>
+            <input id="referral-code" name="referralCode" type="text" autocomplete="off" placeholder="e.g. DELAW8A2B" style="text-transform:uppercase;">
+            <div class="strength-text" id="referral-code-status" style="margin-top:5px;">Enter a referral code if invited by a partner</div>
+          </div>
+          <div class="row-meta signin-only">
+            <label class="remember"><input type="checkbox" id="remember-me" checked><span>Remember me &amp; save login</span></label>
+            <button class="link-btn" id="forgot-password-btn" type="button">Forgot password?</button>
+          </div>
+          <div class="reset-local-box" id="reset-local-box">
+            <div class="field">
+              <label for="reset-new-password">New password</label>
+              <div class="password-row">
+                <input id="reset-new-password" type="password" autocomplete="new-password" minlength="8" placeholder="Enter new password (8+ chars)">
+                <button class="toggle-password" type="button" data-toggle-target="reset-new-password" aria-label="Show new password"><i class="fas fa-eye"></i></button>
+              </div>
+            </div>
+          </div>
+          <button class="submit" id="submit-button" type="submit">Sign in</button>
+          <p class="feedback" id="auth-feedback" role="alert" aria-live="polite"></p>
+          <div class="reset-only" style="margin-top:16px;text-align:center;">
+            <button class="link-btn" id="back-to-signin-btn" type="button">&larr; Back to sign in</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/database.js"></script>
+  <script type="module" src="assets/js/firebase-init.js"></script>
+  <script src="assets/js/referral-client.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script>
+    const card = document.getElementById('auth-card');
+    const signinTab = document.getElementById('signin-tab');
+    const signupTab = document.getElementById('signup-tab');
+    const form = document.getElementById('aura-auth-form');
+    const title = document.getElementById('form-title');
+    const subtitle = document.getElementById('form-subtitle');
+    const submit = document.getElementById('submit-button');
+    const feedback = document.getElementById('auth-feedback');
+    const password = document.getElementById('password');
+    const confirmPassword = document.getElementById('confirm-password');
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const phoneInput = document.getElementById('phone');
+    const rememberInput = document.getElementById('remember-me');
+    const googleBtn = document.getElementById('google-signin-btn');
+    const strengthFill = document.getElementById('strength-fill');
+    const strengthText = document.getElementById('strength-text');
+    const resetLocalBox = document.getElementById('reset-local-box');
+    const resetNewPassword = document.getElementById('reset-new-password');
+    const referralInput = document.getElementById('referral-code');
+    const referralStatus = document.getElementById('referral-code-status');
+
+    let mode = 'signin';
+    let localResetPending = false;
+    let recoveryPending = false;
+    const emailFieldWrap = emailInput.closest('.field');
+
+    function clearInvalidFields() {
+      [nameInput, emailInput, password, confirmPassword, resetNewPassword].forEach(el => {
+        if (el) el.classList.remove('invalid');
+      });
+    }
+
+    function markInvalidField(field) {
+      clearInvalidFields();
+      if (field === 'name') nameInput.classList.add('invalid');
+      else if (field === 'email') emailInput.classList.add('invalid');
+      else if (field === 'password') password.classList.add('invalid');
+      else if (field === 'confirmPassword') confirmPassword.classList.add('invalid');
+      else if (field === 'resetNewPassword') resetNewPassword.classList.add('invalid');
+      else if (field === 'both') {
+        emailInput.classList.add('invalid');
+        password.classList.add('invalid');
+      }
+    }
+
+    function setFeedback(message, type = 'error') {
+      feedback.textContent = message || '';
+      feedback.className = 'feedback' + (message ? (type === 'success' ? ' is-success' : ' is-error') : '');
+    }
+
+    function enterRecoveryMode() {
+      mode = 'reset';
+      localResetPending = false;
+      recoveryPending = true;
+      clearInvalidFields();
+      card.classList.remove('signup');
+      card.classList.add('reset');
+      resetLocalBox.classList.add('visible');
+      if (emailFieldWrap) emailFieldWrap.style.display = 'none';
+      emailInput.required = false;
+      password.required = false;
+      resetNewPassword.required = true;
+      title.textContent = 'Set a new password';
+      subtitle.textContent = 'Enter a new password (at least 8 characters) to complete your password reset.';
+      submit.textContent = 'Update password';
+      setFeedback('');
+    }
+
+    function setMode(next, keepFeedback = false) {
+      mode = next;
+      localResetPending = false;
+      recoveryPending = false;
+      clearInvalidFields();
+      resetLocalBox.classList.remove('visible');
+      if (emailFieldWrap) emailFieldWrap.style.display = '';
+      emailInput.required = true;
+      resetNewPassword.required = false;
+      card.classList.remove('signup', 'reset');
+      if (mode === 'signup') card.classList.add('signup');
+      if (mode === 'reset') card.classList.add('reset');
+
+      signinTab.classList.toggle('active', mode === 'signin');
+      signupTab.classList.toggle('active', mode === 'signup');
+
+      if (mode === 'reset') {
+        title.textContent = 'Reset your password';
+        subtitle.textContent = 'Enter your account email to recover portal access.';
+        submit.textContent = 'Send reset link';
+        password.required = false;
+      } else if (mode === 'signup') {
+        title.textContent = 'Create your Client Account';
+        subtitle.textContent = 'Join DE LAW Electrical & Rewinding Engineering Services to track service jobs and manage equipment specs.';
+        submit.textContent = 'Create account';
+        password.required = true;
+        password.autocomplete = 'new-password';
+      } else {
+        title.textContent = 'Welcome back';
+        subtitle.textContent = 'Sign in to continue to your DE LAW Client Portal.';
+        submit.textContent = 'Sign in';
+        password.required = true;
+        password.autocomplete = 'current-password';
+      }
+      if (!keepFeedback) setFeedback('');
+    }
+
+    [nameInput, emailInput, password, confirmPassword, resetNewPassword].forEach(el => {
+      if (el) el.addEventListener('input', () => el.classList.remove('invalid'));
+    });
+
+    signinTab.addEventListener('click', () => setMode('signin'));
+    signupTab.addEventListener('click', () => setMode('signup'));
+    document.getElementById('forgot-password-btn').addEventListener('click', () => setMode('reset'));
+    document.getElementById('back-to-signin-btn').addEventListener('click', () => setMode('signin'));
+
+    document.querySelectorAll('[data-toggle-target]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const input = document.getElementById(btn.dataset.toggleTarget);
+        if (!input) return;
+        const reveal = input.type === 'password';
+        input.type = reveal ? 'text' : 'password';
+        btn.innerHTML = reveal ? '<i class="fas fa-eye-slash"></i>' : '<i class="fas fa-eye"></i>';
+      });
+    });
+
+    password.addEventListener('input', () => {
+      if (!window.AuraAuth?.evaluatePasswordStrength) return;
+      const res = window.AuraAuth.evaluatePasswordStrength(password.value);
+      strengthFill.style.width = res.pct + '%';
+      strengthFill.style.backgroundColor = res.color;
+      strengthText.textContent = res.label || 'Use at least 8 characters';
+    });
+
+    async function verifyReferralInput(code) {
+      if (!referralInput || !referralStatus) return;
+      const clean = window.HFHReferral ? window.HFHReferral.normalizeCode(code) : String(code || '').trim().toUpperCase();
+      if (!clean) {
+        referralStatus.textContent = "Enter a referral code if invited by a partner";
+        referralStatus.style.color = '#64748B';
+        return;
+      }
+      if (!window.HFHReferral) return;
+      try {
+        const res = await window.HFHReferral.validateReferralCode(clean);
+        if (res && res.valid) {
+          referralStatus.textContent = res.referrerName
+            ? `Invited by ${res.referrerName} (${res.referralCode})`
+            : `Valid referral code (${res.referralCode})`;
+          referralStatus.style.color = '#059669';
+          localStorage.setItem('hfh_pending_referral_code_v1', res.referralCode);
+          sessionStorage.setItem('hfh_pending_referral_code_v1', res.referralCode);
+        } else if (res && res.reason === 'programme_inactive') {
+          referralStatus.textContent = 'Referral code recorded (programme currently paused).';
+          referralStatus.style.color = '#b45309';
+        } else {
+          referralStatus.textContent = 'Referral code could not be verified yet.';
+          referralStatus.style.color = '#b91c1c';
+        }
+      } catch (_) {}
+    }
+
+    if (referralInput) {
+      let refTimer = null;
+      referralInput.addEventListener('input', () => {
+        clearTimeout(refTimer);
+        refTimer = setTimeout(() => verifyReferralInput(referralInput.value), 350);
+      });
+    }
+
+    googleBtn.addEventListener('click', async () => {
+      setFeedback('');
+      googleBtn.disabled = true;
+      try {
+        if (referralInput && referralInput.value && window.HFHReferral) {
+          const typedRef = window.HFHReferral.normalizeCode(referralInput.value);
+          if (typedRef) {
+            localStorage.setItem('hfh_pending_referral_code_v1', typedRef);
+            sessionStorage.setItem('hfh_pending_referral_code_v1', typedRef);
+          }
+        }
+        const result = await window.AuraAuth.signInWithGoogle({ remember: rememberInput.checked });
+        if (result?.ok && !result?.redirecting) {
+          if (window.HFHReferral?.syncPendingAttribution) {
+            await window.HFHReferral.syncPendingAttribution('', 'link').catch(() => {});
+          }
+          window.location.href = window.AuraAuth.getSafeRedirect('account.html');
+        }
+      } catch (caught) {
+        setFeedback(caught.message || 'Google Sign-In could not be completed.');
+      } finally { googleBtn.disabled = false; }
+    });
+
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      clearInvalidFields();
+      setFeedback('');
+      submit.disabled = true;
+      submit.textContent = 'Please wait...';
+      try {
+        const email = emailInput.value;
+        const pass = password.value;
+        if (mode === 'reset') {
+          if (recoveryPending) {
+            const res = await window.AuraAuth.completePasswordReset(resetNewPassword.value);
+            resetNewPassword.value = '';
+            setMode('signin', true);
+            setFeedback(res.message, 'success');
+          } else if (localResetPending) {
+            const res = await window.AuraAuth.resetLocalPassword(email, resetNewPassword.value);
+            setFeedback(res.message, 'success');
+            setTimeout(() => setMode('signin'), 1200);
+          } else {
+            const res = await window.AuraAuth.resetPassword(email);
+            if (res.local) { localResetPending = true; resetLocalBox.classList.add('visible'); }
+            setFeedback(res.message, 'success');
+          }
+          return;
+        }
+        if (mode === 'signup') {
+          if (pass !== confirmPassword.value) {
+            const mismatchErr = new Error('Passwords do not match.');
+            mismatchErr.field = 'confirmPassword';
+            throw mismatchErr;
+          }
+          const typedReferral = referralInput ? referralInput.value.trim() : '';
+          const result = await window.AuraAuth.signup(email, pass, nameInput.value, {
+            phone: phoneInput.value,
+            referralCode: typedReferral,
+            referralSource: (new URLSearchParams(window.location.search).get('ref') ? 'link' : 'manual_code'),
+            remember: true
+          });
+          if (result?.ok) {
+            const msg = result.message || 'Account created! Please sign in to continue.';
+            setMode('signin');
+            emailInput.value = email;
+            password.value = '';
+            confirmPassword.value = '';
+            setFeedback(msg, 'success');
+          }
+          return;
+        }
+        const result = await window.AuraAuth.login(email, pass, { remember: rememberInput.checked });
+        if (result?.ok) {
+          try {
+            if (rememberInput.checked) {
+              localStorage.setItem('hfh_remembered_email', window.AuraAuth.normalizeEmail(email));
+              if (window.PasswordCredential && navigator.credentials?.store) {
+                const cred = new window.PasswordCredential({
+                  id: window.AuraAuth.normalizeEmail(email),
+                  password: pass,
+                  name: result.user?.name || email
+                });
+                await navigator.credentials.store(cred).catch(() => {});
+              }
+            } else {
+              localStorage.removeItem('hfh_remembered_email');
+            }
+          } catch (_) {}
+          window.location.href = window.AuraAuth.getSafeRedirect('account.html');
+        }
+      } catch (caught) {
+        if (caught?.field) markInvalidField(caught.field);
+        setFeedback(caught.message || 'Could not complete authentication.');
+      } finally {
+        submit.disabled = false;
+        submit.textContent = mode === 'signup' ? 'Create account' : (mode === 'reset' ? ((localResetPending || recoveryPending) ? 'Update password' : 'Send reset link') : 'Sign in');
+      }
+    });
+
+    (async function restoreRememberedCredentials() {
+      try {
+        const params = new URLSearchParams(window.location.search);
+        const hash = window.location.hash || '';
+        if (params.get('type') === 'recovery' || hash.includes('type=recovery')) return;
+
+        const savedEmail = localStorage.getItem('hfh_remembered_email');
+        if (savedEmail && !emailInput.value) {
+          emailInput.value = savedEmail;
+        }
+
+        if (navigator.credentials?.get && window.PasswordCredential) {
+          const cred = await navigator.credentials.get({ password: true, mediation: 'optional' });
+          if (cred && cred.type === 'password') {
+            if (cred.id) emailInput.value = cred.id;
+            if (cred.password) password.value = cred.password;
+          }
+        }
+      } catch (_) {}
+    })();
+
+    (function handleAuthRedirect() {
+      const searchParams = new URLSearchParams(window.location.search);
+      const hashParams = new URLSearchParams((window.location.hash || '').replace(/^#/, ''));
+      const errorDesc = hashParams.get('error_description') || searchParams.get('error_description');
+      const errorCode = hashParams.get('error_code') || searchParams.get('error_code') || hashParams.get('error') || searchParams.get('error');
+      const type = hashParams.get('type') || searchParams.get('type');
+      const hasTokenOrCode = Boolean(hashParams.get('access_token')) || Boolean(searchParams.get('code'));
+      const isRecovery = type === 'recovery';
+      const isVerified = !isRecovery && (
+        searchParams.get('verified') === '1'
+        || type === 'signup'
+        || type === 'email'
+        || hasTokenOrCode
+      );
+
+      function cleanUrl() {
+        if (window.history?.replaceState) {
+          window.history.replaceState({}, document.title, window.location.pathname);
+        }
+      }
+
+      if (errorCode || errorDesc) {
+        if (isRecovery) {
+          setMode('reset');
+          setFeedback('This password reset link is invalid or has expired. Please enter your email below to request a new reset link.', 'error');
+        } else {
+          setMode('signin');
+          const friendly = errorCode === 'otp_expired'
+            ? 'This link has expired or was already used. Sign in or request a new link.'
+            : (errorDesc || 'Verification link is invalid or expired.');
+          setFeedback(friendly, 'error');
+        }
+        cleanUrl();
+        return;
+      }
+
+      window.addEventListener('DOMContentLoaded', async () => {
+        let sawRecoveryEvent = false;
+        if (window.HFHSupabase?.isConfigured?.()) {
+          try {
+            await window.HFHSupabase.onAuthStateChange((event) => {
+              if (event === 'PASSWORD_RECOVERY') {
+                sawRecoveryEvent = true;
+                enterRecoveryMode();
+                cleanUrl();
+              }
+            });
+          } catch (_) {}
+        }
+
+        if (isRecovery) {
+          if (window.HFHSupabase?.isConfigured?.()) {
+            try {
+              const session = await window.HFHSupabase.getSession();
+              if (session || sawRecoveryEvent) {
+                enterRecoveryMode();
+              } else {
+                setMode('reset');
+                setFeedback('This password reset link is invalid or has expired. Please request a new reset link below.', 'error');
+              }
+            } catch (_) {
+              setMode('reset');
+              setFeedback('This password reset link could not be verified. Please request a new reset link below.', 'error');
+            }
+          } else {
+            enterRecoveryMode();
+          }
+          cleanUrl();
+          return;
+        }
+
+        if (isVerified) {
+          if (window.HFHSupabase?.isConfigured?.()) {
+            try { await window.HFHSupabase.getSession(); } catch (_) {}
+          }
+          if (sawRecoveryEvent) return;
+          setMode('signin');
+          setFeedback('Welcome to DE LAW Engineering Services! Your email is verified. Please sign in to access your Client Portal.', 'success');
+          cleanUrl();
+          if (window.HFHSupabase?.isConfigured?.()) {
+            window.HFHSupabase.signOut().catch(() => {});
+          }
+          return;
+        }
+
+        const pendingRef = window.HFHReferral ? window.HFHReferral.captureRefFromUrl() : '';
+        const urlMode = (searchParams.get('mode') || '').toLowerCase();
+        if (urlMode === 'signup' || urlMode === 'register' || searchParams.get('ref')) {
+          setMode('signup');
+        }
+        if (pendingRef && referralInput) {
+          referralInput.value = pendingRef;
+          verifyReferralInput(pendingRef);
+        }
+      });
+    })();
+  </script>
+  <script defer src="assets/js/cookie-consent.js"></script>
+  <script defer src="assets/js/geo-seo-engine.js"></script>
+  <script defer src="assets/js/supabase-config.local.js"></script>
+  <script defer src="assets/js/supabase-client.js"></script>
+  <script defer src="assets/js/advertising-engine.js"></script>
+
+  <!-- ======= SITE DIRECTORY ======= -->
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html">Track Service Job</a></li>
+                        <li><a href="auth.html" aria-current="page">Client Sign In / Register</a></li>
+                        <li><a href="account.html">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+  <footer class="bg-[#08121E] text-slate-400 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+    &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; <a href="tel:+2348167404788" class="text-[#F28C28] font-bold">08167404788</a>
+  </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

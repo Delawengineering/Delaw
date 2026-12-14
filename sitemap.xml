@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://delawengineering.netlify.app/</loc><priority>1.0</priority></url>
+  <url><loc>https://delawengineering.netlify.app/home-2.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/home-3.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/home-4.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/home-5.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/shop.html</loc><priority>0.9</priority></url>
+  <url><loc>https://delawengineering.netlify.app/shop-left-sidebar.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/shop-single.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/about.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/contact.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/advertisements.html</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/sales-funnel.html</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/cart.html</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/checkout.html</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/order-tracking.html</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/account.html</loc><priority>0.6</priority></url>
+  <url><loc>https://delawengineering.netlify.app/auth.html</loc><priority>0.6</priority></url>
+  <url><loc>https://delawengineering.netlify.app/refer-and-earn.html</loc><priority>0.6</priority></url>
+  <url><loc>https://delawengineering.netlify.app/privacy-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://delawengineering.netlify.app/refund-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://delawengineering.netlify.app/shipping-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://delawengineering.netlify.app/cookie-policy.html</loc><priority>0.4</priority></url>
+  <url><loc>https://delawengineering.netlify.app/terms-and-licensing.html</loc><priority>0.4</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/motor-rewinding/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/electrical-installations/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/architectural-pop-lighting/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/industrial-engineering/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/solar-inverter-systems/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/water-pumps-motors/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/generator-servicing/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/appliance-heating-repairs/</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/categories/washing-machine-service/</loc><priority>0.8</priority></url>
+</urlset>

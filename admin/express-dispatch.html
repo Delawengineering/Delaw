@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Dispatch &amp; Mobilisation Rates | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1400px] mx-auto px-4 md:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-[#F28C28] transition" title="Back to Management Suite">
+                    <i class="fas fa-arrow-left text-xs"></i>
+                </a>
+                <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                <div>
+                    <div class="font-editorial text-lg font-extrabold tracking-tight">DE LAW <span class="text-[#F28C28]">DISPATCH &amp; MOBILISATION</span></div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-slate-300">Live Site Mobilisation &amp; Delivery Rate Management</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap">
+                <span id="ed-auth-badge" class="px-3 py-1 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+                <a href="../checkout.html" target="_blank" class="px-3.5 py-1.5 rounded-lg bg-[#F28C28] hover:bg-[#d97706] text-[#10243A] text-xs font-black transition">Preview Booking</a>
+                <a href="index.html" class="px-3.5 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-xs font-bold">Admin Hub</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Access Gate -->
+    <div id="ed-access-gate" class="hidden flex-1 flex items-center justify-center p-6">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-md w-full p-8 text-center space-y-4 shadow-xl">
+            <div class="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center mx-auto text-xl">
+                <i class="fas fa-lock"></i>
+            </div>
+            <h1 class="font-editorial text-2xl font-black text-stone-950">Admin Access Required</h1>
+            <p id="ed-gate-reason" class="text-xs text-stone-600">Sign in with an authorized administrator account to manage Express Dispatch rates.</p>
+            <div class="flex justify-center gap-2 pt-2">
+                <a href="../auth.html?redirect=admin/express-dispatch.html" class="px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In</a>
+                <a href="../index.html" class="px-5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold">Storefront</a>
+            </div>
+        </div>
+    </div>
+
+    <main id="ed-admin-shell" class="flex-1 max-w-[1400px] w-full mx-auto p-4 md:p-8 space-y-6">
+        <!-- Status Banner -->
+        <div id="ed-status-banner" class="hidden rounded-2xl px-4 py-3 text-xs font-bold flex items-center justify-between gap-3"></div>
+
+        <!-- Top Controls: Global Settings & Live Fee Simulator -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <!-- Global Dispatch Rules -->
+            <section class="lg:col-span-7 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+                <div class="flex items-center justify-between gap-3 flex-wrap">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Global Rules</p>
+                        <h2 class="font-editorial text-2xl font-black text-stone-950">Express Dispatch Settings</h2>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <button id="btn-reset-defaults" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 hover:bg-stone-50 text-xs font-bold text-stone-700 transition">Reset Defaults</button>
+                        <button id="btn-save-all" type="button" class="px-4 py-2 rounded-xl bg-stone-950 hover:bg-amber-600 text-white text-xs font-black transition flex items-center gap-2">
+                            <i class="fas fa-save"></i><span>Save &amp; Apply to Checkout</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+                    <div>
+                        <label for="cfg-default-fee" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1.5">Default Fallback Fee (&#8358;)</label>
+                        <input id="cfg-default-fee" type="number" min="0" step="100" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-sm font-bold text-stone-900 focus:outline-none focus:border-amber-600">
+                        <p class="text-[11px] text-stone-400 mt-1">Used when a customer's city doesn't match any zone.</p>
+                    </div>
+                    <div>
+                        <label for="cfg-free-threshold" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1.5">Free Express Dispatch Over (&#8358;)</label>
+                        <input id="cfg-free-threshold" type="number" min="0" step="1000" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 text-sm font-bold text-stone-900 focus:outline-none focus:border-amber-600">
+                        <p class="text-[11px] text-stone-400 mt-1">Set to <code>0</code> to always charge distance fee.</p>
+                    </div>
+                </div>
+
+                <label class="flex items-center gap-3 p-3.5 rounded-2xl bg-stone-50 border border-stone-200 cursor-pointer">
+                    <input id="cfg-pod-free" type="checkbox" class="w-4 h-4 accent-amber-600">
+                    <div>
+                        <span class="block text-xs font-black text-stone-900">Waive Express Dispatch for Payment on Delivery (POD)</span>
+                        <span class="block text-[11px] text-stone-500">When enabled, customers choosing Payment on Delivery see FREE dispatch at checkout.</span>
+                    </div>
+                </label>
+
+                <div class="pt-3 border-t border-stone-100 space-y-3">
+                    <div class="text-[10px] font-black uppercase tracking-[0.2em] text-emerald-700">Checkout Fulfillment &amp; Control Switches</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <label class="flex items-center gap-2.5 p-3 rounded-2xl bg-stone-50 border border-stone-200 cursor-pointer">
+                            <input id="cfg-dispatch-enabled" type="checkbox" class="w-4 h-4 accent-amber-600">
+                            <span class="text-xs font-black text-stone-900">Enable Express Dispatch</span>
+                        </label>
+                        <label class="flex items-center gap-2.5 p-3 rounded-2xl bg-stone-50 border border-stone-200 cursor-pointer">
+                            <input id="cfg-pickup-enabled" type="checkbox" class="w-4 h-4 accent-emerald-600">
+                            <span class="text-xs font-black text-stone-900">Enable Self-Pickup</span>
+                        </label>
+                        <div>
+                            <label for="cfg-default-fulfillment" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Default Option</label>
+                            <select id="cfg-default-fulfillment" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                                <option value="dispatch">Express Dispatch</option>
+                                <option value="pickup">Self-Pickup</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="cfg-pickup-address" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Workshop Pickup Address</label>
+                            <input id="cfg-pickup-address" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                        <div>
+                            <label for="cfg-pickup-hours" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Pickup Hours</label>
+                            <input id="cfg-pickup-hours" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                        <div>
+                            <label for="cfg-pickup-days" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Hold Window (Days)</label>
+                            <input id="cfg-pickup-days" type="number" min="1" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                        <div>
+                            <label for="cfg-late-surcharge" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Late Surcharge (&#8358;)</label>
+                            <input id="cfg-late-surcharge" type="number" min="0" step="100" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label for="cfg-pickup-policy" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Checkout Pickup Warning Note</label>
+                            <input id="cfg-pickup-policy" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs text-stone-800">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div>
+                            <label for="cfg-debt-bank" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Debt Bank / Wallet</label>
+                            <input id="cfg-debt-bank" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                        <div>
+                            <label for="cfg-debt-acct-num" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Debt Account Number</label>
+                            <input id="cfg-debt-acct-num" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                        <div>
+                            <label for="cfg-debt-acct-name" class="block text-[11px] font-black uppercase tracking-wider text-stone-500 mb-1">Debt Account Name</label>
+                            <input id="cfg-debt-acct-name" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold text-stone-900">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <label class="flex items-center gap-3 p-3 rounded-2xl bg-rose-50/70 border border-rose-200 cursor-pointer">
+                            <input id="cfg-block-pickup-debt" type="checkbox" class="w-4 h-4 accent-rose-600">
+                            <div>
+                                <span class="block text-xs font-black text-rose-950">Block Self-Pickup When In Debt</span>
+                                <span class="block text-[11px] text-rose-700">Disables Self-Pickup on checkout until debt is paid.</span>
+                            </div>
+                        </label>
+                        <label class="flex items-center gap-3 p-3 rounded-2xl bg-amber-50/70 border border-amber-200 cursor-pointer">
+                            <input id="cfg-block-checkout-debt" type="checkbox" class="w-4 h-4 accent-amber-600">
+                            <div>
+                                <span class="block text-xs font-black text-amber-950">Require Debt Settlement at Checkout</span>
+                                <span class="block text-[11px] text-amber-800">Locks outstanding debt into new checkout orders.</span>
+                            </div>
+                        </label>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Live Checkout Fee Simulator -->
+            <section class="lg:col-span-5 bg-[#10243A] text-white rounded-3xl border border-[#F28C28]/25 p-6 shadow-sm space-y-4">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Live Preview</p>
+                    <h2 class="font-editorial text-2xl font-black">Checkout Distance Simulator</h2>
+                    <p class="text-xs text-slate-300 mt-0.5">Test how <code>checkout.html</code> calculates Dispatch &amp; Site Mobilisation for any location.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                    <div class="sm:col-span-2">
+                        <label for="sim-city" class="block text-[10px] font-black uppercase tracking-wider text-slate-300 mb-1">Customer City / State</label>
+                        <input id="sim-city" type="text" value="Sango Ota, Ogun State" placeholder="e.g. Sango Ota, Ikeja, Ado-Ekiti, Ibadan" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white placeholder-slate-400 focus:outline-none focus:border-[#F28C28]">
+                    </div>
+                    <div>
+                        <label for="sim-subtotal" class="block text-[10px] font-black uppercase tracking-wider text-slate-300 mb-1">Order Subtotal (&#8358;)</label>
+                        <input id="sim-subtotal" type="number" min="0" value="140000" class="w-full px-3.5 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white focus:outline-none focus:border-[#F28C28]">
+                    </div>
+                    <div>
+                        <label for="sim-method" class="block text-[10px] font-black uppercase tracking-wider text-slate-300 mb-1">Payment Method</label>
+                        <select id="sim-method" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0b1929] border border-white/15 text-white focus:outline-none focus:border-[#F28C28]">
+                            <option value="bank">Bank Transfer / OPay / Paystack</option>
+                            <option value="pod">Payment on Delivery (POD)</option>
+                        </select>
+                    </div>
+                    <div class="sm:col-span-2">
+                        <label for="sim-fulfillment" class="block text-[10px] font-black uppercase tracking-wider text-slate-300 mb-1">Fulfillment Choice</label>
+                        <select id="sim-fulfillment" class="w-full px-3.5 py-2.5 rounded-xl bg-[#0b1929] border border-white/15 text-white focus:outline-none focus:border-[#F28C28]">
+                            <option value="dispatch">DE LAW Field Dispatch (Distance Fee)</option>
+                            <option value="pickup">Workshop Self-Pickup (&#8358;0 Extra Fee)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="rounded-2xl bg-white/5 border border-white/10 p-4 flex items-center justify-between gap-3">
+                    <div>
+                        <div id="sim-zone-name" class="text-xs font-black text-amber-300">Matched Zone</div>
+                        <div id="sim-zone-meta" class="text-[11px] text-stone-400">Distance &amp; ETA</div>
+                    </div>
+                    <div id="sim-fee-result" class="text-2xl font-black text-emerald-400">&#8358;2,500</div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Distance Zones Table & Editor -->
+        <section class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Distance Pricing Tiers</p>
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Dispatch Zones &amp; Fees</h2>
+                </div>
+                <button id="btn-add-zone" type="button" class="px-4 py-2 rounded-xl bg-amber-600 hover:bg-amber-700 text-white text-xs font-black transition flex items-center gap-2">
+                    <i class="fas fa-plus"></i><span>Add Distance Zone</span>
+                </button>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                    <thead>
+                        <tr class="border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <th class="py-3 pr-3">Status</th>
+                            <th class="py-3 pr-3">Zone Name</th>
+                            <th class="py-3 pr-3">Distance</th>
+                            <th class="py-3 pr-3">Express Fee (&#8358;)</th>
+                            <th class="py-3 pr-3">Delivery ETA</th>
+                            <th class="py-3 pr-3">Auto-Match Keywords</th>
+                            <th class="py-3 text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="zones-tbody" class="divide-y divide-stone-100"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Self-Pickup Orders: Convert Stubborn Pickups to Dispatch + Debt -->
+        <section class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-emerald-700">Self-Pickup Monitoring</p>
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Self-Pickup Orders &rarr; Convert to Dispatch</h2>
+                    <p class="text-xs text-stone-500 mt-0.5">If a customer chose Workshop Self-Pickup to avoid dispatch fees and failed to collect, convert their order to DE LAW Field Dispatch and bill their Debt Account.</p>
+                </div>
+                <button id="btn-refresh-pickups" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 hover:bg-stone-50 text-xs font-bold text-stone-700 transition">Refresh Orders</button>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                    <thead>
+                        <tr class="border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <th class="py-3 pr-3">Order ID</th>
+                            <th class="py-3 pr-3">Customer</th>
+                            <th class="py-3 pr-3">Contact</th>
+                            <th class="py-3 pr-3">Order Total</th>
+                            <th class="py-3 pr-3">Status</th>
+                            <th class="py-3 text-right">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="pickup-orders-tbody" class="divide-y divide-stone-100"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Customer Debt Account Management -->
+        <section class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.2em] text-rose-700">Debt Recovery &amp; Ledger</p>
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Customer Debt Accounts</h2>
+                    <p class="text-xs text-stone-500 mt-0.5">Track outstanding Express Dispatch fees owed by customers and verify their settlements.</p>
+                </div>
+                <div class="flex items-center gap-2 flex-wrap">
+                    <button id="btn-export-debts" type="button" class="px-3.5 py-2 rounded-xl border border-stone-200 hover:bg-stone-50 text-xs font-bold text-stone-700 transition">Export CSV</button>
+                    <a href="../debt-account.html" target="_blank" class="px-3.5 py-2 rounded-xl border border-stone-200 hover:bg-stone-50 text-xs font-bold text-stone-700 transition">Customer Debt Portal &rarr;</a>
+                    <button id="btn-add-debt" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-black transition flex items-center gap-2">
+                        <i class="fas fa-plus"></i><span>Add Debt Charge</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                <div class="rounded-2xl bg-rose-50 border border-rose-200 p-4">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-rose-700">Unpaid Outstanding</div>
+                    <div id="debt-stat-unpaid" class="text-xl font-black text-rose-950 mt-1">&#8358;0</div>
+                </div>
+                <div class="rounded-2xl bg-amber-50 border border-amber-200 p-4">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-amber-700">Pending Verification</div>
+                    <div id="debt-stat-pending" class="text-xl font-black text-amber-950 mt-1">&#8358;0</div>
+                </div>
+                <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-4">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-emerald-700">Total Collected</div>
+                    <div id="debt-stat-paid" class="text-xl font-black text-emerald-950 mt-1">&#8358;0</div>
+                </div>
+                <div class="rounded-2xl bg-stone-50 border border-stone-200 p-4">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-stone-500">Active Debt Records</div>
+                    <div id="debt-stat-count" class="text-xl font-black text-stone-950 mt-1">0</div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <input id="debt-search" type="text" placeholder="Search by customer name, email, phone, or order ID..." class="flex-1 min-w-[220px] px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-semibold">
+                <select id="debt-filter-status" class="px-3.5 py-2.5 rounded-xl border border-stone-200 text-xs font-bold">
+                    <option value="all">All Statuses</option>
+                    <option value="unpaid">Unpaid</option>
+                    <option value="pending_verification">Pending Verification</option>
+                    <option value="paid">Paid / Settled</option>
+                    <option value="waived">Waived</option>
+                </select>
+            </div>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left text-xs">
+                    <thead>
+                        <tr class="border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <th class="py-3 pr-3">Status</th>
+                            <th class="py-3 pr-3">Customer</th>
+                            <th class="py-3 pr-3">Order / Zone</th>
+                            <th class="py-3 pr-3">Amount Due</th>
+                            <th class="py-3 pr-3">Payment Ref</th>
+                            <th class="py-3 text-right">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="debts-tbody" class="divide-y divide-stone-100"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Add Manual Debt / Convert Pickup Modal -->
+    <div id="debt-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-lg w-full p-6 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <h2 id="dm-title" class="font-editorial text-xl font-black text-stone-950">Add Customer Debt Charge</h2>
+                <button id="dm-close" type="button" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 font-black">&times;</button>
+            </div>
+            <form id="dm-form" class="space-y-3 text-xs">
+                <input id="dm-mode" type="hidden" value="manual">
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="dm-order-id" class="block font-bold text-stone-600 mb-1">Job / Order ID</label>
+                        <input id="dm-order-id" placeholder="e.g. DELAW-1234567" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 font-bold">
+                    </div>
+                    <div>
+                        <label for="dm-name" class="block font-bold text-stone-600 mb-1">Customer Name</label>
+                        <input id="dm-name" required placeholder="Full Name" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="dm-email" class="block font-bold text-stone-600 mb-1">Email</label>
+                        <input id="dm-email" type="email" placeholder="customer@example.com" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                    <div>
+                        <label for="dm-phone" class="block font-bold text-stone-600 mb-1">Phone / WhatsApp</label>
+                        <input id="dm-phone" placeholder="081..." class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="dm-zone" class="block font-bold text-stone-600 mb-1">Dispatch Distance Zone</label>
+                        <select id="dm-zone" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 font-bold"></select>
+                    </div>
+                    <div>
+                        <label for="dm-amount" class="block font-bold text-stone-600 mb-1">Debt Amount (&#8358;)</label>
+                        <input id="dm-amount" type="number" min="0" step="100" required class="w-full px-3 py-2.5 rounded-xl border border-stone-200 font-black text-rose-700">
+                    </div>
+                </div>
+                <div>
+                    <label for="dm-city" class="block font-bold text-stone-600 mb-1">Delivery City / Address</label>
+                    <input id="dm-city" placeholder="e.g. Sango Ota, Ogun State" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                </div>
+                <div>
+                    <label for="dm-reason" class="block font-bold text-stone-600 mb-1">Reason / Note</label>
+                    <textarea id="dm-reason" rows="2" class="w-full px-3 py-2 rounded-xl border border-stone-200">Self-Pickup not collected — DE LAW arranged Field Dispatch</textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button id="dm-cancel" type="button" class="px-4 py-2 rounded-xl border border-stone-200 font-bold">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-black transition">Bill Debt Account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add / Edit Zone Modal -->
+    <div id="zone-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-lg w-full p-6 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <h2 id="zm-title" class="font-editorial text-xl font-black text-stone-950">Add Distance Zone</h2>
+                <button id="zm-close" type="button" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 font-black">&times;</button>
+            </div>
+            <form id="zm-form" class="space-y-3 text-xs">
+                <input id="zm-id" type="hidden">
+                <div>
+                    <label for="zm-name" class="block font-bold text-stone-600 mb-1">Zone Name</label>
+                    <input id="zm-name" required placeholder="e.g. Lagos Island & Lekki" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div>
+                        <label for="zm-distance" class="block font-bold text-stone-600 mb-1">Distance Label</label>
+                        <input id="zm-distance" required placeholder="e.g. 0 – 15 km" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                    <div>
+                        <label for="zm-min-km" class="block font-bold text-stone-600 mb-1">Min km</label>
+                        <input id="zm-min-km" type="number" min="0" value="0" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                    <div>
+                        <label for="zm-max-km" class="block font-bold text-stone-600 mb-1">Max km</label>
+                        <input id="zm-max-km" type="number" min="0" value="15" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label for="zm-fee" class="block font-bold text-stone-600 mb-1">Express Dispatch Fee (&#8358;)</label>
+                        <input id="zm-fee" type="number" min="0" step="100" required placeholder="2500" class="w-full px-3 py-2.5 rounded-xl border border-stone-200 font-bold">
+                    </div>
+                    <div>
+                        <label for="zm-eta" class="block font-bold text-stone-600 mb-1">Estimated Delivery Time</label>
+                        <input id="zm-eta" required placeholder="e.g. Same Day / Next Day" class="w-full px-3 py-2.5 rounded-xl border border-stone-200">
+                    </div>
+                </div>
+                <div>
+                    <label for="zm-keywords" class="block font-bold text-stone-600 mb-1">Auto-Match City / State Keywords (comma-separated)</label>
+                    <textarea id="zm-keywords" rows="2" placeholder="lekki, victoria island, ikoyi, ajah" class="w-full px-3 py-2 rounded-xl border border-stone-200"></textarea>
+                </div>
+                <label class="flex items-center gap-2 pt-1 cursor-pointer">
+                    <input id="zm-active" type="checkbox" checked class="w-4 h-4 accent-amber-600">
+                    <span class="font-bold text-stone-700">Active on Checkout</span>
+                </label>
+                <div class="flex justify-end gap-2 pt-3">
+                    <button id="zm-cancel" type="button" class="px-4 py-2 rounded-xl border border-stone-200 font-bold">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-stone-950 hover:bg-amber-600 text-white font-black transition">Save Zone</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+
+    <script src="../assets/js/supabase-config.local.js"></script>
+    <script src="../assets/js/supabase-client.js"></script>
+    <script src="../assets/js/express-dispatch-engine.js"></script>
+    <script src="../assets/js/debt-account-engine.js"></script>
+    <script>
+        (function () {
+            let config = window.HFHExpressDispatch.getConfig();
+
+            function esc(val) {
+                return String(val ?? '')
+                    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            function fmtNgn(val) {
+                return '\u20A6' + Math.round(Number(val) || 0).toLocaleString();
+            }
+
+            function showBanner(msg, type = 'success') {
+                const el = document.getElementById('ed-status-banner');
+                if (!el) return;
+                el.className = 'rounded-2xl px-4 py-3 text-xs font-bold flex items-center justify-between gap-3 ' +
+                    (type === 'error'
+                        ? 'bg-rose-50 text-rose-800 border border-rose-200'
+                        : 'bg-emerald-50 text-emerald-800 border border-emerald-200');
+                el.innerHTML = `<span>${esc(msg)}</span><button type="button" onclick="this.parentElement.classList.add('hidden')" class="font-black text-sm">&times;</button>`;
+                el.classList.remove('hidden');
+            }
+
+            function renderGlobalSettings() {
+                document.getElementById('cfg-default-fee').value = config.defaultFee;
+                document.getElementById('cfg-free-threshold').value = config.freeOverAmount;
+                document.getElementById('cfg-pod-free').checked = Boolean(config.podFreeDelivery);
+                document.getElementById('cfg-dispatch-enabled').checked = config.dispatchEnabled !== false;
+                document.getElementById('cfg-pickup-enabled').checked = config.pickupEnabled !== false;
+                document.getElementById('cfg-default-fulfillment').value = config.defaultFulfillment === 'pickup' ? 'pickup' : 'dispatch';
+                document.getElementById('cfg-pickup-address').value = config.pickupAddress || '';
+                document.getElementById('cfg-pickup-hours').value = config.pickupHours || '';
+                document.getElementById('cfg-pickup-days').value = config.pickupHoldDays || 3;
+                document.getElementById('cfg-late-surcharge').value = config.latePickupSurcharge || 0;
+                document.getElementById('cfg-pickup-policy').value = config.pickupPolicyNote || '';
+                document.getElementById('cfg-debt-bank').value = config.debtBankName || '';
+                document.getElementById('cfg-debt-acct-num').value = config.debtAccountNumber || '';
+                document.getElementById('cfg-debt-acct-name').value = config.debtAccountName || '';
+                document.getElementById('cfg-block-pickup-debt').checked = config.allowPickupWhenInDebt === false;
+                document.getElementById('cfg-block-checkout-debt').checked = Boolean(config.blockCheckoutWhenInDebt);
+            }
+
+            function renderZones() {
+                const tbody = document.getElementById('zones-tbody');
+                if (!tbody) return;
+                if (!config.zones.length) {
+                    tbody.innerHTML = `<tr><td colspan="7" class="py-8 text-center text-stone-400">No distance zones configured. Click "Add Distance Zone" or "Reset Defaults".</td></tr>`;
+                    return;
+                }
+
+                tbody.innerHTML = config.zones.map(z => `
+                    <tr class="hover:bg-stone-50/70 transition">
+                        <td class="py-3.5 pr-3">
+                            <button type="button" data-toggle-zone="${esc(z.id)}" class="px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider ${z.active !== false ? 'bg-emerald-100 text-emerald-800' : 'bg-stone-200 text-stone-600'}">
+                                ${z.active !== false ? 'Active' : 'Paused'}
+                            </button>
+                        </td>
+                        <td class="py-3.5 pr-3 font-black text-stone-900">${esc(z.name)}</td>
+                        <td class="py-3.5 pr-3 font-semibold text-stone-600">${esc(z.distanceRange)}</td>
+                        <td class="py-3.5 pr-3 font-black text-amber-700">${fmtNgn(z.fee)}</td>
+                        <td class="py-3.5 pr-3 text-stone-600">${esc(z.eta)}</td>
+                        <td class="py-3.5 pr-3 text-stone-500 max-w-xs truncate" title="${esc(z.keywords)}">${esc(z.keywords || '—')}</td>
+                        <td class="py-3.5 text-right whitespace-nowrap space-x-1.5">
+                            <button type="button" data-edit-zone="${esc(z.id)}" class="px-2.5 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold">Edit</button>
+                            <button type="button" data-delete-zone="${esc(z.id)}" class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold">Delete</button>
+                        </td>
+                    </tr>
+                `).join('');
+
+                tbody.querySelectorAll('[data-toggle-zone]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-toggle-zone');
+                        const zone = config.zones.find(z => z.id === id);
+                        if (zone) {
+                            zone.active = zone.active === false;
+                            persistChanges('Zone status updated and applied to checkout.');
+                        }
+                    });
+                });
+
+                tbody.querySelectorAll('[data-edit-zone]').forEach(btn => {
+                    btn.addEventListener('click', () => openZoneModal(btn.getAttribute('data-edit-zone')));
+                });
+
+                tbody.querySelectorAll('[data-delete-zone]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const id = btn.getAttribute('data-delete-zone');
+                        config.zones = config.zones.filter(z => z.id !== id);
+                        persistChanges('Zone removed and checkout updated.');
+                    });
+                });
+            }
+
+            function updateSimulator() {
+                readGlobalInputs();
+                const cityState = document.getElementById('sim-city').value;
+                const subtotal = Number(document.getElementById('sim-subtotal').value) || 0;
+                const paymentMethod = document.getElementById('sim-method').value;
+                const fulfillmentType = document.getElementById('sim-fulfillment')?.value || 'dispatch';
+
+                const quote = window.HFHExpressDispatch.calculateFee({
+                    cityState,
+                    subtotal,
+                    paymentMethod,
+                    fulfillmentType,
+                    config
+                });
+
+                document.getElementById('sim-zone-name').textContent = quote.fulfillmentType === 'pickup'
+                    ? 'Self-Pickup Selected'
+                    : (quote.zone ? quote.zone.name : 'Default Fallback Rate');
+                document.getElementById('sim-zone-meta').textContent = quote.fulfillmentType === 'pickup'
+                    ? 'Customer collects at DE LAW Workshop, Sango Ota (₦0 extra fee)'
+                    : (quote.zone
+                        ? `${quote.zone.distanceRange} • ${quote.zone.eta} (matched by ${quote.matchedBy})`
+                        : `No keyword match — using default fallback fee`);
+                document.getElementById('sim-fee-result').textContent = quote.isFree ? 'FREE' : fmtNgn(quote.fee);
+            }
+
+            function readGlobalInputs() {
+                config.defaultFee = Math.max(0, Number(document.getElementById('cfg-default-fee').value) || 0);
+                config.freeOverAmount = Math.max(0, Number(document.getElementById('cfg-free-threshold').value) || 0);
+                config.podFreeDelivery = document.getElementById('cfg-pod-free').checked;
+                config.dispatchEnabled = document.getElementById('cfg-dispatch-enabled').checked;
+                config.pickupEnabled = document.getElementById('cfg-pickup-enabled').checked;
+                config.defaultFulfillment = document.getElementById('cfg-default-fulfillment').value === 'pickup' ? 'pickup' : 'dispatch';
+                config.pickupAddress = document.getElementById('cfg-pickup-address').value.trim();
+                config.pickupHours = document.getElementById('cfg-pickup-hours').value.trim();
+                config.pickupHoldDays = Math.max(1, Number(document.getElementById('cfg-pickup-days').value) || 3);
+                config.latePickupSurcharge = Math.max(0, Number(document.getElementById('cfg-late-surcharge').value) || 0);
+                config.pickupPolicyNote = document.getElementById('cfg-pickup-policy').value.trim();
+                config.debtBankName = document.getElementById('cfg-debt-bank').value.trim();
+                config.debtAccountNumber = document.getElementById('cfg-debt-acct-num').value.trim();
+                config.debtAccountName = document.getElementById('cfg-debt-acct-name').value.trim();
+                config.allowPickupWhenInDebt = !document.getElementById('cfg-block-pickup-debt').checked;
+                config.blockCheckoutWhenInDebt = document.getElementById('cfg-block-checkout-debt').checked;
+            }
+
+            async function persistChanges(successMsg = 'Express Dispatch rates saved and applied to checkout.') {
+                readGlobalInputs();
+                const res = await window.HFHExpressDispatch.saveConfig(config);
+                config = res.config;
+                renderGlobalSettings();
+                renderZones();
+                updateSimulator();
+                if (res.supabaseSynced) {
+                    showBanner(successMsg + ' (Synced to Supabase & Browser)');
+                } else {
+                    showBanner(successMsg + ' (Applied locally for immediate checkout effect)');
+                }
+            }
+
+            function openZoneModal(zoneId = '') {
+                const modal = document.getElementById('zone-modal');
+                const zone = zoneId ? config.zones.find(z => z.id === zoneId) : null;
+                document.getElementById('zm-title').textContent = zone ? 'Edit Distance Zone' : 'Add Distance Zone';
+                document.getElementById('zm-id').value = zone ? zone.id : '';
+                document.getElementById('zm-name').value = zone ? zone.name : '';
+                document.getElementById('zm-distance').value = zone ? zone.distanceRange : '';
+                document.getElementById('zm-min-km').value = zone ? zone.minKm : 0;
+                document.getElementById('zm-max-km').value = zone ? zone.maxKm : 50;
+                document.getElementById('zm-fee').value = zone ? zone.fee : 3500;
+                document.getElementById('zm-eta').value = zone ? zone.eta : '1 – 2 Business Days';
+                document.getElementById('zm-keywords').value = zone ? zone.keywords : '';
+                document.getElementById('zm-active').checked = zone ? zone.active !== false : true;
+                modal.classList.remove('hidden');
+            }
+
+            function closeZoneModal() {
+                document.getElementById('zone-modal').classList.add('hidden');
+            }
+
+            document.getElementById('zm-close').addEventListener('click', closeZoneModal);
+            document.getElementById('zm-cancel').addEventListener('click', closeZoneModal);
+            document.getElementById('btn-add-zone').addEventListener('click', () => openZoneModal());
+            document.getElementById('btn-save-all').addEventListener('click', () => persistChanges());
+
+            let resetConfirmArmed = false;
+            let resetArmTimer = null;
+            document.getElementById('btn-reset-defaults').addEventListener('click', (e) => {
+                const btn = e.currentTarget;
+                if (!resetConfirmArmed) {
+                    resetConfirmArmed = true;
+                    btn.textContent = 'Click again to confirm reset';
+                    btn.classList.add('bg-rose-600', 'text-white', 'border-rose-600');
+                    clearTimeout(resetArmTimer);
+                    resetArmTimer = setTimeout(() => {
+                        resetConfirmArmed = false;
+                        btn.textContent = 'Reset Defaults';
+                        btn.classList.remove('bg-rose-600', 'text-white', 'border-rose-600');
+                    }, 4000);
+                    return;
+                }
+                clearTimeout(resetArmTimer);
+                resetConfirmArmed = false;
+                btn.textContent = 'Reset Defaults';
+                btn.classList.remove('bg-rose-600', 'text-white', 'border-rose-600');
+                config = JSON.parse(JSON.stringify(window.HFHExpressDispatch.DEFAULT_CONFIG));
+                persistChanges('Reset to default DE LAW Field Dispatch distance zones.');
+            });
+
+            document.getElementById('zm-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const id = document.getElementById('zm-id').value.trim() || ('zone-' + Date.now());
+                const payload = {
+                    id,
+                    name: document.getElementById('zm-name').value.trim(),
+                    distanceRange: document.getElementById('zm-distance').value.trim(),
+                    minKm: Math.max(0, Number(document.getElementById('zm-min-km').value) || 0),
+                    maxKm: Math.max(0, Number(document.getElementById('zm-max-km').value) || 0),
+                    fee: Math.max(0, Number(document.getElementById('zm-fee').value) || 0),
+                    eta: document.getElementById('zm-eta').value.trim(),
+                    keywords: document.getElementById('zm-keywords').value.trim(),
+                    active: document.getElementById('zm-active').checked
+                };
+
+                const idx = config.zones.findIndex(z => z.id === id);
+                if (idx >= 0) config.zones[idx] = payload;
+                else config.zones.push(payload);
+
+                closeZoneModal();
+                persistChanges('Distance zone saved and applied to checkout.');
+            });
+
+            ['cfg-default-fee', 'cfg-free-threshold', 'cfg-pod-free', 'cfg-dispatch-enabled', 'cfg-pickup-enabled', 'cfg-default-fulfillment', 'cfg-pickup-address', 'cfg-pickup-hours', 'cfg-pickup-days', 'cfg-late-surcharge', 'cfg-pickup-policy', 'cfg-debt-bank', 'cfg-debt-acct-num', 'cfg-debt-acct-name', 'cfg-block-pickup-debt', 'cfg-block-checkout-debt', 'sim-city', 'sim-subtotal', 'sim-method', 'sim-fulfillment'].forEach(id => {
+                const el = document.getElementById(id);
+                if (el) el.addEventListener('input', updateSimulator);
+                if (el) el.addEventListener('change', updateSimulator);
+            });
+
+            // ─── Self-Pickup Orders & Debt Account Management ───
+            function populateDebtZoneSelect() {
+                const sel = document.getElementById('dm-zone');
+                if (!sel) return;
+                const zones = config.zones.filter(z => z.active !== false);
+                sel.innerHTML = `<option value="">Custom Fee / Manual</option>` + zones.map(z =>
+                    `<option value="${esc(z.id)}" data-fee="${z.fee}">${esc(z.name)} (${esc(z.distanceRange)}) — ${fmtNgn(z.fee)}</option>`
+                ).join('');
+            }
+
+            function renderPickupOrders() {
+                const tbody = document.getElementById('pickup-orders-tbody');
+                if (!tbody) return;
+                const orders = (() => {
+                    try { return JSON.parse(localStorage.getItem('kedi_orders') || '[]'); } catch (_) { return []; }
+                })();
+                const debts = window.HFHDebtAccount ? window.HFHDebtAccount.getAll() : [];
+                const pickupOrders = orders.filter(o => o.fulfillmentType === 'pickup' || o.convertedFromPickup);
+
+                if (!pickupOrders.length) {
+                    tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-stone-400">No Self-Pickup orders recorded yet.</td></tr>`;
+                    return;
+                }
+
+                tbody.innerHTML = pickupOrders.slice().reverse().map(o => {
+                    const c = o.customerDetails || {};
+                    const name = `${c.firstName || ''} ${c.lastName || ''}`.trim() || 'Customer';
+                    const existingDebt = debts.find(d => d.orderId === String(o.orderId || '').toUpperCase());
+                    const isConverted = Boolean(o.convertedFromPickup || existingDebt);
+                    return `
+                        <tr class="hover:bg-stone-50/70 transition">
+                            <td class="py-3 pr-3 font-black text-stone-900">#${esc(o.orderId)}</td>
+                            <td class="py-3 pr-3 font-semibold text-stone-800">${esc(name)}</td>
+                            <td class="py-3 pr-3 text-stone-600">${esc(c.phone || '')}${c.email ? `<div class="text-[10px] text-stone-400">${esc(c.email)}</div>` : ''}</td>
+                            <td class="py-3 pr-3 font-black text-stone-900">${fmtNgn(o.grandTotal || o.subtotal || 0)}</td>
+                            <td class="py-3 pr-3">
+                                ${isConverted
+                                    ? `<span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 text-[10px] font-black">Converted &bull; Debt ${fmtNgn(existingDebt?.amount || o.debtFeeNgn || 0)}</span>`
+                                    : `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-black">Awaiting Pickup</span>`}
+                            </td>
+                            <td class="py-3 text-right">
+                                ${isConverted
+                                    ? `<span class="text-[11px] font-bold text-stone-400">Billed to Debt</span>`
+                                    : `<button type="button" data-convert-pickup="${esc(o.orderId)}" class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-black text-[11px] transition">Convert to Dispatch &amp; Bill Debt</button>`}
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+
+                tbody.querySelectorAll('[data-convert-pickup]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const oid = btn.getAttribute('data-convert-pickup');
+                        const order = pickupOrders.find(x => x.orderId === oid);
+                        openDebtModal(order || { orderId: oid }, 'convert');
+                    });
+                });
+            }
+
+            function renderDebts() {
+                const tbody = document.getElementById('debts-tbody');
+                if (!tbody || !window.HFHDebtAccount) return;
+
+                const all = window.HFHDebtAccount.getAll();
+                const unpaidSum = all.filter(d => d.status === 'unpaid').reduce((s, d) => s + d.amount, 0);
+                const pendingSum = all.filter(d => d.status === 'pending_verification').reduce((s, d) => s + d.amount, 0);
+                const paidSum = all.filter(d => d.status === 'paid').reduce((s, d) => s + d.amount, 0);
+                const activeCount = all.filter(d => d.status === 'unpaid' || d.status === 'pending_verification').length;
+
+                document.getElementById('debt-stat-unpaid').textContent = fmtNgn(unpaidSum);
+                document.getElementById('debt-stat-pending').textContent = fmtNgn(pendingSum);
+                document.getElementById('debt-stat-paid').textContent = fmtNgn(paidSum);
+                document.getElementById('debt-stat-count').textContent = String(activeCount);
+
+                const q = (document.getElementById('debt-search')?.value || '').trim().toLowerCase();
+                const statusFilter = document.getElementById('debt-filter-status')?.value || 'all';
+
+                const filtered = all.filter(d => {
+                    if (statusFilter !== 'all' && d.status !== statusFilter) return false;
+                    if (!q) return true;
+                    return [d.id, d.orderId, d.customerName, d.customerEmail, d.customerPhone, d.cityState]
+                        .some(v => String(v || '').toLowerCase().includes(q));
+                });
+
+                if (!filtered.length) {
+                    tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-stone-400">No matching debt records found.</td></tr>`;
+                    return;
+                }
+
+                const badgeMap = {
+                    unpaid: 'bg-rose-100 text-rose-800',
+                    pending_verification: 'bg-amber-100 text-amber-800',
+                    paid: 'bg-emerald-100 text-emerald-800',
+                    waived: 'bg-stone-200 text-stone-700'
+                };
+                const labelMap = {
+                    unpaid: 'Unpaid',
+                    pending_verification: 'Pending Verify',
+                    paid: 'Paid',
+                    waived: 'Waived'
+                };
+
+                tbody.innerHTML = filtered.map(d => {
+                    const waPhone = String(d.customerPhone || '').replace(/\D+/g, '');
+                    const intlPhone = waPhone.startsWith('0') ? '234' + waPhone.slice(1) : waPhone;
+                    const portalLink = `${window.location.origin}${window.location.pathname.replace(/admin\/express-dispatch\.html.*$/, '')}debt-account.html?order=${encodeURIComponent(d.orderId || d.id)}`;
+                    const waText = encodeURIComponent(
+                        `Hello ${d.customerName}, this is DE LAW Electrical & Rewinding Engineering Services.\n` +
+                        `Your job/order ${d.orderId ? '#' + d.orderId : ''} was arranged for Field Dispatch (${d.dispatchZoneName}).\n` +
+                        `Outstanding Dispatch Fee: *${fmtNgn(d.amount)}*\n` +
+                        `Please settle via ${config.debtBankName || 'OPay'} (${config.debtAccountNumber || '08167404788'} - ${config.debtAccountName || 'DE LAW Electrical & Rewinding Engineering Services'}) and submit your reference here: ${portalLink}`
+                    );
+                    const isOpen = d.status === 'unpaid' || d.status === 'pending_verification';
+                    return `
+                        <tr class="hover:bg-stone-50/70 transition">
+                            <td class="py-3.5 pr-3">
+                                <span class="px-2.5 py-1 rounded-full text-[10px] font-black uppercase tracking-wider ${badgeMap[d.status] || 'bg-stone-100'}">${labelMap[d.status] || d.status}</span>
+                            </td>
+                            <td class="py-3.5 pr-3">
+                                <div class="font-black text-stone-900">${esc(d.customerName)}</div>
+                                <div class="text-[11px] text-stone-500">${esc(d.customerPhone || '')} ${d.customerEmail ? '• ' + esc(d.customerEmail) : ''}</div>
+                            </td>
+                            <td class="py-3.5 pr-3">
+                                <div class="font-bold text-stone-800">${d.orderId ? '#' + esc(d.orderId) : esc(d.id)}</div>
+                                <div class="text-[11px] text-stone-500">${esc(d.dispatchZoneName)} ${d.cityState ? '(' + esc(d.cityState) + ')' : ''}</div>
+                            </td>
+                            <td class="py-3.5 pr-3 font-black text-rose-700">${fmtNgn(d.amount)}</td>
+                            <td class="py-3.5 pr-3 text-stone-600 max-w-[180px] truncate" title="${esc(d.paymentReference || d.reason)}">
+                                ${d.paymentReference ? `<span class="font-bold text-stone-900">${esc(d.paymentMethod)}: ${esc(d.paymentReference)}</span>` : `<span class="text-stone-400">${esc(d.reason)}</span>`}
+                            </td>
+                            <td class="py-3.5 text-right whitespace-nowrap space-x-1">
+                                ${isOpen ? `<button type="button" data-debt-paid="${esc(d.id)}" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold">Mark Paid</button>` : ''}
+                                ${isOpen && intlPhone ? `<a href="https://wa.me/${esc(intlPhone)}?text=${waText}" target="_blank" rel="noopener" class="inline-block px-2.5 py-1.5 rounded-lg bg-[#25D366] text-white font-bold">WhatsApp</a>` : ''}
+                                ${isOpen ? `<button type="button" data-debt-waive="${esc(d.id)}" class="px-2.5 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold">Waive</button>` : ''}
+                                <button type="button" data-debt-del="${esc(d.id)}" class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold">Delete</button>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+
+                tbody.querySelectorAll('[data-debt-paid]').forEach(btn => {
+                    btn.addEventListener('click', async () => {
+                        await window.HFHDebtAccount.markPaid(btn.getAttribute('data-debt-paid'));
+                        renderDebts();
+                        renderPickupOrders();
+                        showBanner('Debt marked as Paid & Settled.');
+                    });
+                });
+                tbody.querySelectorAll('[data-debt-waive]').forEach(btn => {
+                    btn.addEventListener('click', async () => {
+                        await window.HFHDebtAccount.waiveDebt(btn.getAttribute('data-debt-waive'));
+                        renderDebts();
+                        showBanner('Debt waived.');
+                    });
+                });
+                tbody.querySelectorAll('[data-debt-del]').forEach(btn => {
+                    btn.addEventListener('click', async () => {
+                        if (btn.dataset.armed !== '1') {
+                            btn.dataset.armed = '1';
+                            btn.textContent = 'Confirm?';
+                            btn.classList.remove('bg-rose-50', 'text-rose-700');
+                            btn.classList.add('bg-rose-600', 'text-white');
+                            setTimeout(() => {
+                                if (btn.isConnected && btn.dataset.armed === '1') {
+                                    btn.dataset.armed = '0';
+                                    btn.textContent = 'Delete';
+                                    btn.classList.add('bg-rose-50', 'text-rose-700');
+                                    btn.classList.remove('bg-rose-600', 'text-white');
+                                }
+                            }, 3500);
+                            return;
+                        }
+                        await window.HFHDebtAccount.deleteDebt(btn.getAttribute('data-debt-del'));
+                        renderDebts();
+                        renderPickupOrders();
+                        showBanner('Debt record removed.');
+                    });
+                });
+            }
+
+            function openDebtModal(order = null, mode = 'manual') {
+                populateDebtZoneSelect();
+                const modal = document.getElementById('debt-modal');
+                const c = order?.customerDetails || {};
+                document.getElementById('dm-mode').value = mode;
+                document.getElementById('dm-title').textContent = mode === 'convert'
+                    ? `Convert Pickup #${order?.orderId || ''} to Dispatch & Bill Debt`
+                    : 'Add Customer Debt Charge';
+                document.getElementById('dm-order-id').value = order?.orderId || '';
+                document.getElementById('dm-name').value = order ? `${c.firstName || ''} ${c.lastName || ''}`.trim() : '';
+                document.getElementById('dm-email').value = c.email || '';
+                document.getElementById('dm-phone').value = c.phone || '';
+                document.getElementById('dm-city').value = c.cityState || '';
+                document.getElementById('dm-amount').value = config.defaultFee || 3500;
+                document.getElementById('dm-reason').value = mode === 'convert'
+                    ? 'Self-Pickup not collected — DE LAW arranged Field Dispatch'
+                    : 'Outstanding Field Dispatch fee';
+                modal.classList.remove('hidden');
+            }
+
+            function closeDebtModal() {
+                document.getElementById('debt-modal').classList.add('hidden');
+            }
+
+            document.getElementById('dm-close')?.addEventListener('click', closeDebtModal);
+            document.getElementById('dm-cancel')?.addEventListener('click', closeDebtModal);
+            document.getElementById('btn-add-debt')?.addEventListener('click', () => openDebtModal(null, 'manual'));
+            document.getElementById('btn-refresh-pickups')?.addEventListener('click', renderPickupOrders);
+            document.getElementById('debt-search')?.addEventListener('input', renderDebts);
+            document.getElementById('debt-filter-status')?.addEventListener('change', renderDebts);
+
+            document.getElementById('dm-zone')?.addEventListener('change', (e) => {
+                const opt = e.target.selectedOptions[0];
+                const fee = opt ? Number(opt.getAttribute('data-fee')) : 0;
+                const mode = document.getElementById('dm-mode').value;
+                const surcharge = mode === 'convert' ? (Number(config.latePickupSurcharge) || 0) : 0;
+                if (fee) document.getElementById('dm-amount').value = fee + surcharge;
+            });
+
+            document.getElementById('btn-export-debts')?.addEventListener('click', () => {
+                if (!window.HFHDebtAccount) return;
+                const rows = window.HFHDebtAccount.getAll();
+                const headers = ['Debt ID', 'Order ID', 'Customer Name', 'Email', 'Phone', 'City/State', 'Zone', 'Amount (NGN)', 'Status', 'Method', 'Reference', 'Reason', 'Created At'];
+                const csv = [headers.join(',')].concat(rows.map(r => [
+                    r.id, r.orderId, r.customerName, r.customerEmail, r.customerPhone, r.cityState,
+                    r.dispatchZoneName, r.amount, r.status, r.paymentMethod, r.paymentReference, r.reason, r.createdAt
+                ].map(v => `"${String(v ?? '').replace(/"/g, '""')}"`).join(','))).join('\n');
+                const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = `delaw-debt-ledger-${new Date().toISOString().slice(0, 10)}.csv`;
+                a.click();
+                URL.revokeObjectURL(url);
+            });
+
+            document.getElementById('dm-form')?.addEventListener('submit', async (e) => {
+                e.preventDefault();
+                if (!window.HFHDebtAccount) return;
+                const mode = document.getElementById('dm-mode').value;
+                const orderId = document.getElementById('dm-order-id').value.trim();
+                const zoneId = document.getElementById('dm-zone').value;
+                const amount = Math.max(0, Number(document.getElementById('dm-amount').value) || 0);
+                const cityState = document.getElementById('dm-city').value.trim();
+                const reason = document.getElementById('dm-reason').value.trim();
+
+                if (mode === 'convert' && orderId) {
+                    try {
+                        await window.HFHDebtAccount.convertPickupOrderToDispatch({
+                            orderId,
+                            zoneId,
+                            customFee: amount,
+                            cityState,
+                            reason
+                        });
+                    } catch (_) {
+                        await window.HFHDebtAccount.addDebt({
+                            orderId,
+                            customerName: document.getElementById('dm-name').value.trim(),
+                            customerEmail: document.getElementById('dm-email').value.trim(),
+                            customerPhone: document.getElementById('dm-phone').value.trim(),
+                            cityState,
+                            dispatchZoneId: zoneId,
+                            dispatchZoneName: document.getElementById('dm-zone').selectedOptions[0]?.textContent || 'Express Dispatch',
+                            amount,
+                            reason
+                        });
+                    }
+                } else {
+                    await window.HFHDebtAccount.addDebt({
+                        orderId,
+                        customerName: document.getElementById('dm-name').value.trim(),
+                        customerEmail: document.getElementById('dm-email').value.trim(),
+                        customerPhone: document.getElementById('dm-phone').value.trim(),
+                        cityState,
+                        dispatchZoneId: zoneId,
+                        dispatchZoneName: document.getElementById('dm-zone').selectedOptions[0]?.textContent || 'Express Dispatch',
+                        amount,
+                        reason
+                    });
+                }
+
+                closeDebtModal();
+                renderPickupOrders();
+                renderDebts();
+                showBanner('Debt charge recorded in Customer Debt Account.');
+            });
+
+            document.addEventListener('DOMContentLoaded', async () => {
+                const badge = document.getElementById('ed-auth-badge');
+                const gate = document.getElementById('ed-access-gate');
+                const shell = document.getElementById('ed-admin-shell');
+
+                if (window.HFHSupabase) {
+                    const res = await window.HFHSupabase.requireAdmin();
+                    if (res.ok) {
+                        badge.textContent = res.mode === 'supabase-admin' ? 'Admin Verified' : 'Local Dev Mode';
+                        badge.className = 'px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest ' +
+                            (res.mode === 'supabase-admin' ? 'bg-emerald-500/20 text-emerald-300' : 'bg-sky-500/20 text-sky-300');
+                    } else {
+                        badge.textContent = 'Access Locked';
+                        badge.className = 'px-3 py-1 rounded-full bg-rose-500/20 text-rose-300 text-[10px] font-black uppercase tracking-widest';
+                        shell.classList.add('hidden');
+                        document.getElementById('ed-gate-reason').textContent = `Access denied (${res.reason}). Sign in with an admin account.`;
+                        gate.classList.remove('hidden');
+                        return;
+                    }
+                }
+
+                config = await window.HFHExpressDispatch.syncFromSupabase();
+                if (window.HFHDebtAccount) await window.HFHDebtAccount.syncFromSupabase();
+                renderGlobalSettings();
+                renderZones();
+                updateSimulator();
+                renderPickupOrders();
+                renderDebts();
+            });
+            window.addEventListener('hfhDebtAccountUpdated', () => {
+                renderPickupOrders();
+                renderDebts();
+            });
+        })();
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

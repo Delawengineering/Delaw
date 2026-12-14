@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referral &amp; Partner Rewards | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .ref-adm-tab.active { background: #10243A; color: #F28C28; border-color: #10243A; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">REFERRAL CONSOLE</span></span>
+                </a>
+                <span id="ref-adm-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+            <nav class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Admin Hub</a>
+                <a href="../admin-orders.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Job Orders</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Media Studio</a>
+                <a href="product-importer.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white">Catalog Importer</a>
+                <a href="../shop.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black">Services</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="ref-adm-main" class="flex-1 max-w-[1440px] w-full mx-auto p-4 md:p-8 space-y-6">
+        <div class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm flex flex-wrap items-center justify-between gap-4">
+            <div>
+                <p class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Three-Level Growth &amp; Governance</p>
+                <h1 class="font-editorial text-2xl md:text-3xl font-black text-stone-950">Referral &amp; Rewards Management Console</h1>
+                <p class="text-xs text-stone-500 mt-1">Configure Tier 1, Tier 2 &amp; Tier 3 rewards, holding periods, eligibility rules, approvals, reversals, fraud flags, campaigns, and payouts.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+                <input id="flt-from" type="date" class="px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 font-semibold" title="From Date">
+                <input id="flt-to" type="date" class="px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 font-semibold" title="To Date">
+                <button id="btn-reload-admin" type="button" class="px-4 py-2 rounded-xl bg-stone-950 hover:bg-amber-600 text-white font-black transition"><i class="fas fa-sync-alt mr-1"></i>Refresh</button>
+                <button id="btn-export-report" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-black transition"><i class="fas fa-file-csv mr-1"></i>Export CSV</button>
+            </div>
+        </div>
+
+        <div id="ref-adm-gate-msg" class="hidden bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-3 shadow-sm"></div>
+
+        <div id="ref-adm-workspace" class="hidden space-y-6">
+            <!-- Tabs -->
+            <div class="flex flex-wrap gap-2">
+                <button type="button" data-adm-tab="overview" class="ref-adm-tab active px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Analytics &amp; Leaderboard</button>
+                <button type="button" data-adm-tab="settings" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Programme Settings</button>
+                <button type="button" data-adm-tab="members" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Directory &amp; 3-Level Tree</button>
+                <button type="button" data-adm-tab="rewards" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Approvals &amp; Ledger</button>
+                <button type="button" data-adm-tab="payouts" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Payout Requests</button>
+                <button type="button" data-adm-tab="campaigns" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Campaigns</button>
+                <button type="button" data-adm-tab="fraud" class="ref-adm-tab px-4 py-2 rounded-full border border-stone-300 bg-white text-xs font-black transition">Fraud Flags &amp; Audit</button>
+            </div>
+
+            <!-- TAB 1: ANALYTICS -->
+            <section data-adm-panel="overview" class="space-y-6">
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm"><div class="text-[10px] font-black uppercase text-stone-400">Registered Referrals</div><div id="kpi-reg" class="text-2xl font-black mt-1">0</div></div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm"><div class="text-[10px] font-black uppercase text-stone-400">Tier 1 / 2 / 3</div><div id="kpi-tiers" class="text-xl font-black text-amber-700 mt-1">0 / 0 / 0</div></div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm"><div class="text-[10px] font-black uppercase text-stone-400">Qualifying (Conv %)</div><div id="kpi-qual" class="text-xl font-black text-emerald-700 mt-1">0 (0%)</div></div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm"><div class="text-[10px] font-black uppercase text-stone-400">Pending Liability</div><div id="kpi-pending" class="text-xl font-black text-amber-700 mt-1">&#8358;0</div></div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm"><div class="text-[10px] font-black uppercase text-stone-400">Approved / Redeemed</div><div id="kpi-approved" class="text-base font-black text-stone-950 mt-1">&#8358;0 / &#8358;0</div></div>
+                </div>
+
+                <!-- Financial Breakdown Row -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+                        <div class="text-[10px] font-black uppercase text-stone-400">Store Credit Pool (Avail / Pend)</div>
+                        <div id="kpi-sc-pool" class="text-sm font-black text-stone-950 mt-1">&#8358;0 / &#8358;0</div>
+                        <div id="kpi-sc-used" class="text-[11px] text-stone-500 mt-0.5">Redeemed: &#8358;0 &bull; Expired: &#8358;0</div>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+                        <div class="text-[10px] font-black uppercase text-stone-400">Cash Pool (Avail / Pend)</div>
+                        <div id="kpi-cash-pool" class="text-sm font-black text-emerald-700 mt-1">&#8358;0 / &#8358;0</div>
+                        <div id="kpi-cash-paid" class="text-[11px] text-stone-500 mt-0.5">Withdrawn Paid: &#8358;0</div>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-4 shadow-sm">
+                        <div class="text-[10px] font-black uppercase text-stone-400">Bank Verification Provider</div>
+                        <div id="kpi-bank-provider" class="text-sm font-black text-stone-900 mt-1">Checking...</div>
+                        <div class="text-[11px] text-stone-500 mt-0.5">Nigerian NUBAN Resolve</div>
+                    </div>
+                    <div class="bg-rose-50/70 rounded-2xl border border-rose-200 p-4 shadow-sm">
+                        <div class="text-[10px] font-black uppercase text-rose-700">Recovery Owed (Flagged)</div>
+                        <div id="kpi-recovery-owed" class="text-sm font-black text-rose-800 mt-1">&#8358;0 (0 accounts)</div>
+                        <div class="text-[11px] text-rose-600 mt-0.5">Post-spend order reversals</div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="font-editorial text-xl font-black text-stone-950">Top Performing Referrers</h2>
+                        <span id="kpi-flagged-pill" class="px-3 py-1 rounded-full bg-rose-50 text-rose-700 text-[10px] font-black uppercase">0 Flagged</span>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs">
+                            <thead>
+                                <tr class="border-b border-stone-200 text-[10px] font-black uppercase text-stone-400">
+                                    <th class="py-2.5 pr-4">Member</th>
+                                    <th class="py-2.5 pr-4">Code</th>
+                                    <th class="py-2.5 pr-4">Tier 1</th>
+                                    <th class="py-2.5 pr-4">Tier 2</th>
+                                    <th class="py-2.5 pr-4">Tier 3</th>
+                                    <th class="py-2.5 text-right">Total Earned</th>
+                                </tr>
+                            </thead>
+                            <tbody id="top-performers-body" class="divide-y divide-stone-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: PROGRAMME SETTINGS -->
+            <section data-adm-panel="settings" class="hidden bg-white rounded-3xl border border-stone-200 p-6 md:p-8 shadow-sm space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h2 class="font-editorial text-2xl font-black text-stone-950">Three-Level Programme Rules, Store Credit &amp; Cash Withdrawals</h2>
+                        <p class="text-xs text-stone-500">Configure Store Credit &amp; Cash rates per tier, holding periods, credit expiration, redemption limits, and withdrawal verification. Paid + Delivered order qualification is strictly enforced.</p>
+                    </div>
+                    <span class="px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[10px] font-black uppercase">Paid + Delivered Required</span>
+                </div>
+                <form id="adm-settings-form" class="space-y-6 text-xs">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Programme Status</label>
+                            <select id="set-status" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 font-bold">
+                                <option value="paused">Paused</option>
+                                <option value="active">Active (Live)</option>
+                                <option value="terminated">Terminated</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Start Date (Optional)</label>
+                            <input id="set-start" type="datetime-local" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 font-semibold">
+                        </div>
+                        <div>
+                            <label class="block font-black uppercase text-[10px] text-stone-500 mb-1">End Date (Optional)</label>
+                            <input id="set-end" type="datetime-local" class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 font-semibold">
+                        </div>
+                    </div>
+
+                    <!-- Tier 1, 2, 3 Payment Methods & Rates -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 p-4 rounded-2xl bg-stone-50 border border-stone-200">
+                        <div class="space-y-2.5 bg-white p-3.5 rounded-xl border border-stone-200">
+                            <div class="font-black text-amber-800 uppercase text-[11px]">Tier 1 (Direct Referral)</div>
+                            <label class="block text-[10px] font-bold text-stone-500 uppercase">Reward Payment Method</label>
+                            <select id="set-t1-method" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 font-bold">
+                                <option value="store_credit">Store Credit Only</option>
+                                <option value="cash">Cash Withdrawal Only</option>
+                                <option value="both">Both Store Credit &amp; Cash</option>
+                            </select>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-stone-500 uppercase">Store Credit Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t1-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t1-val" type="number" min="0" step="0.01" placeholder="Value" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-emerald-700 uppercase">Cash Reward Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t1-cash-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t1-cash-val" type="number" min="0" step="0.01" placeholder="Cash Val" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2.5 bg-white p-3.5 rounded-xl border border-stone-200">
+                            <div class="font-black text-amber-800 uppercase text-[11px]">Tier 2 (Second Level)</div>
+                            <label class="block text-[10px] font-bold text-stone-500 uppercase">Reward Payment Method</label>
+                            <select id="set-t2-method" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 font-bold">
+                                <option value="store_credit">Store Credit Only</option>
+                                <option value="cash">Cash Withdrawal Only</option>
+                                <option value="both">Both Store Credit &amp; Cash</option>
+                            </select>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-stone-500 uppercase">Store Credit Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t2-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t2-val" type="number" min="0" step="0.01" placeholder="Value" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-emerald-700 uppercase">Cash Reward Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t2-cash-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t2-cash-val" type="number" min="0" step="0.01" placeholder="Cash Val" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="space-y-2.5 bg-white p-3.5 rounded-xl border border-stone-200">
+                            <div class="font-black text-amber-800 uppercase text-[11px]">Tier 3 (Third Level)</div>
+                            <label class="block text-[10px] font-bold text-stone-500 uppercase">Reward Payment Method</label>
+                            <select id="set-t3-method" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-stone-50 font-bold">
+                                <option value="store_credit">Store Credit Only</option>
+                                <option value="cash">Cash Withdrawal Only</option>
+                                <option value="both">Both Store Credit &amp; Cash</option>
+                            </select>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-stone-500 uppercase">Store Credit Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t3-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t3-val" type="number" min="0" step="0.01" placeholder="Value" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                            <div class="pt-1 space-y-1.5">
+                                <label class="block text-[10px] font-bold text-emerald-700 uppercase">Cash Reward Rate</label>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <select id="set-t3-cash-mode" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                        <option value="percent">% of Order</option>
+                                        <option value="fixed">Fixed (&#8358;)</option>
+                                    </select>
+                                    <input id="set-t3-cash-val" type="number" min="0" step="0.01" placeholder="Cash Val" class="px-2.5 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Store Credit & Cash Limits -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Min Order Value (&#8358;)</label><input id="set-min-order" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Min Qualifying Subtotal (&#8358;)</label><input id="set-min-qual" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Holding Period (Days)</label><input id="set-hold-days" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Max Signups / IP / Day</label><input id="set-ip-limit" type="number" min="1" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+
+                        <div><label class="block font-black uppercase text-[10px] text-emerald-700 mb-1">Min Cash Withdrawal (&#8358;)</label><input id="set-min-payout" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-emerald-700 mb-1">Max Withdrawal (0=Unlimited)</label><input id="set-max-payout" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-amber-700 mb-1">Store Credit Expiry (Days, 0=Never)</label><input id="set-sc-expiry-days" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-amber-700 mb-1">Min Order to Use Credit (&#8358;)</label><input id="set-sc-min-order" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+
+                        <div><label class="block font-black uppercase text-[10px] text-amber-700 mb-1">Max Credit % Per Order</label><input id="set-sc-max-pct" type="number" min="0" max="100" step="1" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-amber-700 mb-1">Max Credit Cap / Order (&#8358;, 0=None)</label><input id="set-sc-max-cap" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Max Reward / User (0=Unlimited)</label><input id="set-user-cap" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Max Campaign Cap (0=Unlimited)</label><input id="set-camp-cap" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                        <div class="col-span-2 md:col-span-4"><label class="block font-black uppercase text-[10px] text-stone-500 mb-1">Eligible Product IDs (CSV, leave blank for all products)</label><input id="set-elig-prods" type="text" placeholder="Leave blank for all" class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-2">
+                            <div class="font-black uppercase text-[10px] text-stone-500">Qualification &amp; Governance Controls</div>
+                            <label class="flex items-center gap-2 font-bold"><input id="q-reg" type="checkbox" class="accent-amber-600"><span>Require Account Registration</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="q-verified" type="checkbox" class="accent-amber-600"><span>Require Verified Email / Account</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="q-first-order" type="checkbox" class="accent-amber-600"><span>First Qualifying Purchase Only</span></label>
+                            <label class="flex items-center gap-2 font-bold text-emerald-800"><input id="q-paid" type="checkbox" checked disabled class="accent-emerald-600"><span>Require Confirmed Payment (Enforced by Policy)</span></label>
+                            <label class="flex items-center gap-2 font-bold text-emerald-800"><input id="q-delivered" type="checkbox" checked disabled class="accent-emerald-600"><span>Require Order Delivered (Enforced by Policy)</span></label>
+                            <label class="flex items-center gap-2 font-bold text-emerald-800"><input id="q-no-refund" type="checkbox" checked disabled class="accent-emerald-600"><span>Exclude Cancelled or Refunded Orders (Enforced)</span></label>
+                            <label class="flex items-center gap-2 font-bold pt-2 border-t border-stone-200"><input id="set-allow-credit" type="checkbox" class="accent-emerald-600"><span>Allow Store Credit Checkout Redemption &amp; Conversion</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-allow-payout" type="checkbox" class="accent-emerald-600"><span>Allow Cash Withdrawal Requests</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-req-reward-approval" type="checkbox" class="accent-amber-600"><span>Require Admin Approval Before Reward Release</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-req-withdraw-approval" type="checkbox" class="accent-amber-600"><span>Require Admin Approval for Cash Withdrawals</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-req-bank-verify" type="checkbox" class="accent-sky-600"><span>Require Verified Nigerian Bank Account (Paystack NUBAN)</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-auto-approve" type="checkbox" class="accent-sky-600"><span>Auto-Release Pending Rewards After Holding Period (if approval disabled)</span></label>
+                            <label class="flex items-center gap-2 font-bold"><input id="set-auto-reverse" type="checkbox" class="accent-rose-600"><span>Auto-Reverse Rewards &amp; Flag Recovery on Cancel / Refund</span></label>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-2">
+                            <div class="font-black uppercase text-[10px] text-stone-500">Eligible Product Categories (Unchecked = All Categories)</div>
+                            <div id="set-elig-cats" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-72 overflow-y-auto"></div>
+                        </div>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-3">
+                        <span id="set-save-msg" class="text-xs font-bold text-emerald-700"></span>
+                        <button type="submit" class="px-6 py-3 rounded-xl bg-stone-950 hover:bg-amber-600 text-white text-xs font-black uppercase tracking-wider transition">Save Programme Rules</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- TAB 3: MEMBERS & 3-LEVEL TREE -->
+            <section data-adm-panel="members" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-7 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h2 class="font-editorial text-xl font-black text-stone-950">Referral Directory</h2>
+                        <input id="mem-search" type="search" placeholder="Search name, email, or code..." class="px-3.5 py-2 rounded-xl border border-stone-200 text-xs w-64">
+                    </div>
+                    <div id="mem-table-wrap" class="space-y-2"></div>
+                    <div class="flex items-center justify-between text-xs pt-2">
+                        <button id="mem-prev" type="button" class="px-3 py-1.5 rounded-lg border border-stone-200 font-bold">Prev</button>
+                        <span id="mem-page-lbl" class="text-stone-500 font-semibold">Page 1</span>
+                        <button id="mem-next" type="button" class="px-3 py-1.5 rounded-lg border border-stone-200 font-bold">Next</button>
+                    </div>
+                </div>
+                <div class="lg:col-span-5 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-5">
+                    <div>
+                        <h3 class="font-editorial text-xl font-black text-stone-950">3-Level Tree &amp; Manual Adjustment</h3>
+                        <p id="tree-selected-label" class="text-xs text-stone-500">Select a member from the directory to inspect Tier 1/2/3 referrals or adjust wallet balance.</p>
+                    </div>
+                    <div id="adm-tree-preview" class="space-y-2 max-h-64 overflow-y-auto"></div>
+                    <form id="adm-adjust-form" class="hidden p-4 rounded-2xl bg-stone-50 border border-stone-200 space-y-2.5 text-xs">
+                        <div class="font-black uppercase text-[10px] text-stone-600">Manual Wallet Adjustment (Audited)</div>
+                        <input type="hidden" id="adj-user-id">
+                        <select id="adj-bucket" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                            <option value="cash">Cash Balance (&#8358;)</option>
+                            <option value="store_credit">Store Credit Balance (&#8358;)</option>
+                        </select>
+                        <input id="adj-amount" type="number" step="0.01" required placeholder="Amount (+credit or -debit in ₦)" class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white font-bold">
+                        <input id="adj-reason" type="text" required placeholder="Mandatory audit reason..." class="w-full px-3 py-2 rounded-xl border border-stone-200 bg-white">
+                        <button type="submit" class="w-full py-2.5 rounded-xl bg-stone-950 hover:bg-amber-600 text-white font-black uppercase">Apply Wallet Adjustment</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- TAB 4: REWARDS APPROVALS & LEDGER -->
+            <section data-adm-panel="rewards" class="hidden bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Referral Rewards &amp; Approvals</h2>
+                    <select id="rew-status-filter" class="px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                        <option value="all">All Statuses</option>
+                        <option value="pending">Pending Approval</option>
+                        <option value="available">Available</option>
+                        <option value="expired">Expired</option>
+                        <option value="reversed">Reversed</option>
+                        <option value="rejected">Rejected</option>
+                    </select>
+                </div>
+                <div id="rew-list" class="space-y-2.5"></div>
+            </section>
+
+            <!-- TAB 5: PAYOUT REQUESTS -->
+            <section data-adm-panel="payouts" class="hidden bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                    <div>
+                        <h2 class="font-editorial text-xl font-black text-stone-950">Cash Withdrawal Requests (Nigerian Banking)</h2>
+                        <p class="text-xs text-stone-500">Review NUBAN verification status, move through Under Review / Approved / Processing / Paid, or reject with a reason.</p>
+                    </div>
+                </div>
+                <div id="pay-list" class="space-y-2.5"></div>
+            </section>
+
+            <!-- TAB 6: CAMPAIGNS -->
+            <section data-adm-panel="campaigns" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <div class="lg:col-span-5 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Create / Update Campaign</h2>
+                    <form id="adm-campaign-form" class="space-y-2.5 text-xs">
+                        <input id="cmp-slug" required placeholder="Slug (e.g. solar-partner-2026)" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-mono">
+                        <input id="cmp-name" required placeholder="Campaign Name" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                        <textarea id="cmp-desc" rows="2" placeholder="Description" class="w-full px-3 py-2 rounded-xl border border-stone-200"></textarea>
+                        <select id="cmp-status" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                            <option value="draft">Draft</option>
+                            <option value="active">Active</option>
+                            <option value="paused">Paused</option>
+                            <option value="ended">Ended</option>
+                        </select>
+                        <div class="grid grid-cols-3 gap-2">
+                            <input id="cmp-t1" type="number" min="0" step="0.01" placeholder="Tier 1 %" class="px-2.5 py-2 rounded-xl border border-stone-200">
+                            <input id="cmp-t2" type="number" min="0" step="0.01" placeholder="Tier 2 %" class="px-2.5 py-2 rounded-xl border border-stone-200">
+                            <input id="cmp-t3" type="number" min="0" step="0.01" placeholder="Tier 3 %" class="px-2.5 py-2 rounded-xl border border-stone-200">
+                        </div>
+                        <button type="submit" class="w-full py-2.5 rounded-xl bg-stone-950 hover:bg-amber-600 text-white font-black uppercase">Save Campaign</button>
+                    </form>
+                </div>
+                <div class="lg:col-span-7 bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Saved Campaigns</h2>
+                    <div id="cmp-list" class="space-y-2.5"></div>
+                </div>
+            </section>
+
+            <!-- TAB 7: FRAUD, RECOVERY & AUDIT -->
+            <section data-adm-panel="fraud" class="hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Suspicious Referral Flags</h2>
+                    <div id="fraud-list" class="space-y-2.5"></div>
+                </div>
+                <div class="bg-white rounded-3xl border border-rose-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-xl font-black text-rose-900">Over-Spent Recovery Flags</h2>
+                    <p class="text-[11px] text-stone-500">Accounts flagged because a qualifying order was refunded/cancelled after rewards were already redeemed or withdrawn.</p>
+                    <div id="recovery-list" class="space-y-2.5"></div>
+                </div>
+                <div class="bg-white rounded-3xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Referral Audit Trail</h2>
+                    <div id="audit-list" class="space-y-2 max-h-[500px] overflow-y-auto"></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <div id="ref-adm-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/admin-referrals.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

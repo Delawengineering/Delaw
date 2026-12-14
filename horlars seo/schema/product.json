@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Casa Blanca Crest Heavyweight Tee & Baggy Set",
+  "sku": "HF-TS1",
+  "image": "https://horllarxfashionhome.netlify.app/assets/img/gallery/T-shirt and baggy trouser - 18k.jpg",
+  "description": "300gsm drop-shoulder obsidian cotton tee with embroidered crest paired with contrast-panel baggy trousers.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "NGN",
+    "price": "18000",
+    "availability": "https://schema.org/InStock",
+    "url": "https://horllarxfashionhome.netlify.app/shop-single.html?id=hf-ts1",
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "0",
+        "currency": "NGN"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "NG"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 0,
+          "maxValue": 1,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "maxValue": 3,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "NG",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 7,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "refundType": "https://schema.org/FullRefund"
+    }
+  }
+}

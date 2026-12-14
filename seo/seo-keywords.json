@@ -1,0 +1,119 @@
+[
+  {
+    "type": "category",
+    "id": "motor-rewinding",
+    "name": "Motor Rewinding & Coil Repairs",
+    "slug": "motor-rewinding",
+    "primaryKeyword": "Electric Motor Rewinding Sango Ota Ogun State",
+    "secondaryKeywords": [
+      "3-Phase Motor Coil Rewinding Lagos Nigeria",
+      "Single-Phase Stator Rewinding DE LAW"
+    ],
+    "synonyms": ["motor rewinding", "coil rewinding", "stator rewinding"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "electrical-installations",
+    "name": "Electrical Installations & Wiring",
+    "slug": "electrical-installations",
+    "primaryKeyword": "Electrical Wiring Sango Ota Ogun Lagos Ekiti",
+    "secondaryKeywords": [
+      "Conduit and Surface Electrical Installations",
+      "Distribution Board Changeover Installation"
+    ],
+    "synonyms": ["electrical wiring", "building wiring", "conduit wiring"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "architectural-pop-lighting",
+    "name": "Architectural & POP LED Lighting",
+    "slug": "architectural-pop-lighting",
+    "primaryKeyword": "POP Ceiling Linear LED Lighting Sango Ota Lagos",
+    "secondaryKeywords": [
+      "Architectural Cove Strip and Chandelier Wiring Nigeria",
+      "Backlit TV Wall and Under-Cabinet LED Installation"
+    ],
+    "synonyms": ["pop lighting", "linear led profile", "cove lighting", "chandelier installation"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "industrial-engineering",
+    "name": "Industrial Electrical Engineering",
+    "slug": "industrial-engineering",
+    "primaryKeyword": "Industrial Control Panel Engineer Ogun State",
+    "secondaryKeywords": [
+      "Star-Delta Contactor Panel Maintenance",
+      "Voltage Stabilizer Repair Nigeria"
+    ],
+    "synonyms": ["industrial electrical engineering", "control panels", "stabilizer repair"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "solar-inverter-systems",
+    "name": "Solar & Inverter Systems",
+    "slug": "solar-inverter-systems",
+    "primaryKeyword": "DELAW Solar Inverter Installation Sango Ota",
+    "secondaryKeywords": [
+      "Hybrid Inverter and LiFePO4 Battery Setup Nigeria",
+      "Solar Panel Installation Lagos Ogun Ekiti"
+    ],
+    "synonyms": ["solar installation", "inverter engineering", "lithium battery setup"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "water-pumps-motors",
+    "name": "Water Pumps & Pressure Systems",
+    "slug": "water-pumps-motors",
+    "primaryKeyword": "Water Pumping Machine Repair Sango Ota",
+    "secondaryKeywords": [
+      "Surface and Submersible Pump Rewinding",
+      "Air Compressor Motor Repair Ogun State"
+    ],
+    "synonyms": ["water pump repair", "pumping machine", "air compressor"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "generator-servicing",
+    "name": "Generator Repair & Servicing",
+    "slug": "generator-servicing",
+    "primaryKeyword": "Generator Alternator Rewinding Sango Ota",
+    "secondaryKeywords": [
+      "Gas and Petrol Generator Repair Ogun State",
+      "Generator AVR Voltage Fault Repair"
+    ],
+    "synonyms": ["generator servicing", "alternator rewinding", "avr repair"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "appliance-heating-repairs",
+    "name": "Appliance & Heating Repairs",
+    "slug": "appliance-heating-repairs",
+    "primaryKeyword": "Microwave Electric Cooker Oven Repair Sango Ota",
+    "secondaryKeywords": [
+      "Air Fryer Induction Cooker Toaster Repair",
+      "Ceiling Fan Standing Fan Iron Repair"
+    ],
+    "synonyms": ["cooker repair", "microwave repair", "fan repair", "electric iron repair"],
+    "source": "delaw-engineering-catalog"
+  },
+  {
+    "type": "category",
+    "id": "washing-machine-service",
+    "name": "Washing Machine Maintenance",
+    "slug": "washing-machine-service",
+    "primaryKeyword": "Washing Machine Repair Technician Sango Ota Lagos",
+    "secondaryKeywords": [
+      "Front Load and Top Load Washer Service",
+      "Commercial Laundry Machine Maintenance"
+    ],
+    "synonyms": ["washing machine repair", "washer maintenance"],
+    "source": "delaw-engineering-catalog"
+  }
+]

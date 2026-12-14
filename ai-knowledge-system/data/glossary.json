@@ -1,0 +1,22 @@
+[
+  {
+    "term": "Stator Rewinding",
+    "definition": "Stripping damaged motor windings and installing fresh Class-F enamelled copper coils with slot insulation, varnish baking, and Megger testing."
+  },
+  {
+    "term": "MPPT Hybrid Inverter",
+    "definition": "Maximum Power Point Tracking solar inverter capable of managing rooftop PV panels, lithium/gel batteries, and grid/generator changeover."
+  },
+  {
+    "term": "AVR (Automatic Voltage Regulator)",
+    "definition": "Electronic module inside a generator alternator that stabilizes output voltage under changing electrical loads."
+  },
+  {
+    "term": "Distribution Board (DB)",
+    "definition": "Central electrical panel housing MCB breakers, RCCB earth-leakage protection, surge guards, and busbars for a building."
+  },
+  {
+    "term": "Megger Insulation Test",
+    "definition": "High-voltage insulation resistance test performed after motor rewinding or cable installation to verify zero winding-to-earth leakage."
+  }
+]

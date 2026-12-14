@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "3-Phase Industrial Electric Motor Rewinding & Load Testing",
+  "sku": "DL-RW-01",
+  "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg",
+  "description": "Full stripping, Class-F enamelled copper wire rewinding, insulating varnish curing, bearing replacement, and Megger insulation testing for 3-phase industrial motors.",
+  "offers": {
+    "@type": "Offer",
+    "priceCurrency": "NGN",
+    "price": "85000",
+    "availability": "https://schema.org/InStock",
+    "url": "https://delawengineering.netlify.app/shop-single.html?id=dl-rw-01"
+  }
+}

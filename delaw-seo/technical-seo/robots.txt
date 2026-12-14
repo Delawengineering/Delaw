@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delawengineering.netlify.app/sitemap.xml
+Sitemap: https://delawengineering.netlify.app/sitemap-index.xml
+
+# AI Discovery
+LLMs-TXT: https://delawengineering.netlify.app/llms.txt

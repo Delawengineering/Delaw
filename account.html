@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Client Portal, Service History &amp; Receipts | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Manage your DE LAW Electrical &amp; Rewinding Engineering Services account, facility address, saved motor and inverter specs, service jobs, and downloadable invoices/receipts.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/currency-switch-btn.css">
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="stylesheet" href="assets/css/site-directory.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; overflow-x: hidden; }
+        .active-currency { background: #ffffff !important; color: #10243A !important; box-shadow: 0 1px 4px rgba(16,36,58,0.16); font-weight: 800 !important; }
+        .acc-tab.active { background: #10243A; color: #F28C28; border-color: #10243A; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Top Bar -->
+    <div class="bg-[#0B1827] text-slate-300 text-[11px] font-semibold border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="text-[#F28C28]"><i class="fas fa-bolt mr-1"></i>DE LAW Client &amp; Facility Portal</span>
+                <a href="tel:+2348167404788" class="hover:text-[#F28C28] text-white tabular-nums">08167404788</a>
+                <a href="mailto:delawjoseph0@gmail.com" class="hidden sm:inline hover:text-[#F28C28] text-slate-200">delawjoseph0@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-1 bg-white/10 p-0.5 rounded-full border border-white/10">
+                <button type="button" data-currency-set="NGN" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold">&#8358;</button>
+                <button type="button" data-currency-set="USD" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold">$</button>
+                <button type="button" data-currency-set="PI" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold">&#960;</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3 flex items-center justify-between gap-4">
+            <a href="index.html" class="flex items-center gap-3 no-underline">
+                <div class="delaw-logo-frame h-11 w-14">
+                    <img src="public/assets/aistudio/logo_4fbc1c26.jpg" data-delaw-slot="logo-light" alt="DE LAW Electrical &amp; Rewinding Engineering Services" class="delaw-logo-img">
+                </div>
+                <div class="leading-tight">
+                    <div class="font-display text-base md:text-lg font-extrabold text-[#10243A]">DE LAW</div>
+                    <div class="text-[9px] font-bold uppercase tracking-[0.18em] text-[#697586]">Electrical &amp; Rewinding Eng.</div>
+                </div>
+            </a>
+            <nav class="hidden lg:flex items-center gap-6 text-[11px] font-bold uppercase tracking-[0.12em] text-slate-600">
+                <a href="index.html" class="hover:text-[#F28C28]">Home</a>
+                <a href="shop.html" class="hover:text-[#F28C28]">Services</a>
+                    <a href="home-2.html" class="hover:text-[#F28C28] transition">Showcases</a>
+                <a href="order-tracking.html" class="hover:text-[#F28C28]">Track Job</a>
+                <a href="cart.html" class="hover:text-[#F28C28]">Quote Cart</a>
+                <a href="Ai-Ask.html" class="hover:text-[#F28C28]">Fault Assistant</a>
+                <a href="contact.html" class="hover:text-[#F28C28]">Contact</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <a href="shop.html" class="px-4 py-2 rounded-xl bg-[#10243A] text-white text-[10px] font-extrabold uppercase tracking-wider hover:bg-[#F28C28] transition">Book Service</a>
+                <button type="button" id="signout-btn" class="px-4 py-2 rounded-xl bg-rose-50 text-rose-700 text-[10px] font-extrabold uppercase tracking-wider hover:bg-rose-100 transition">Sign Out</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl w-full mx-auto px-4 md:px-8 py-8 md:py-12 flex-1 space-y-8">
+        <!-- Welcome Hero -->
+        <section class="bg-[#10243A] text-white rounded-2xl p-7 md:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6 border border-[#F28C28]/25 shadow-xl">
+            <div class="flex items-center gap-4">
+                <div id="user-avatar" class="w-16 h-16 rounded-2xl bg-[#F28C28]/20 border border-[#F28C28]/40 flex items-center justify-center font-display text-2xl font-extrabold text-[#F28C28] shrink-0">DL</div>
+                <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="text-[10px] font-extrabold uppercase tracking-[0.22em] text-[#F28C28]">Client &amp; Facility Account</span>
+                        <span id="user-role-badge" class="px-2.5 py-0.5 rounded-lg bg-white/10 text-slate-200 text-[10px] font-bold">Client Member</span>
+                    </div>
+                    <h1 class="font-display text-2xl md:text-4xl font-extrabold mt-1">Welcome, <span id="user-display-name" class="text-[#F28C28]">Engineering Client</span></h1>
+                    <p id="user-display-email" class="text-xs text-slate-300 mt-1">Manage your service bookings, printable invoices &amp; receipts, saved services, facility address, and equipment specs.</p>
+                </div>
+            </div>
+            <div class="grid grid-cols-3 gap-3 text-center">
+                <div class="bg-white/5 rounded-xl px-4 py-3 border border-white/10">
+                    <div id="stat-orders" class="text-xl font-black text-[#F28C28] tabular-nums">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Jobs</div>
+                </div>
+                <div class="bg-white/5 rounded-xl px-4 py-3 border border-white/10">
+                    <div id="stat-wishlist" class="text-xl font-black text-white tabular-nums">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">Saved</div>
+                </div>
+                <div class="bg-white/5 rounded-xl px-4 py-3 border border-white/10">
+                    <div id="stat-bag" class="text-xl font-black text-emerald-400 tabular-nums">0</div>
+                    <div class="text-[10px] uppercase tracking-wider text-slate-400 font-bold">In Quote</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Account Navigation Tabs -->
+        <div class="flex flex-wrap gap-2">
+            <button type="button" data-tab="all" class="acc-tab active px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">All Sections</button>
+            <button type="button" data-tab="orders" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Service Jobs &amp; Receipts</button>
+            <button type="button" data-tab="debt" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Service Balances</button>
+            <button type="button" data-tab="wishlist" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Saved Services</button>
+            <button type="button" data-tab="profile" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Facility &amp; Contact</button>
+            <button type="button" data-tab="measurements" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Equipment Specs</button>
+            <button type="button" data-tab="referrals" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Partner Rewards</button>
+            <button type="button" data-tab="settings" class="acc-tab px-4 py-2 rounded-xl border border-slate-300 bg-white text-xs font-extrabold transition">Settings &amp; Security</button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Left Column: Jobs, Balances, Referrals & Saved Services -->
+            <div class="lg:col-span-7 space-y-6">
+                <section data-section="orders" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Service Jobs, Invoices &amp; Receipts</h2>
+                        <div class="flex items-center gap-3">
+                            <button id="btn-reset-orders" type="button" class="text-[11px] font-bold text-rose-700 hover:underline">Reset Local History</button>
+                            <a href="order-tracking.html" class="text-xs font-extrabold uppercase tracking-wider text-slate-700 hover:text-[#F28C28] hover:underline">Track Job</a>
+                            <a href="shop.html" class="text-xs font-extrabold uppercase tracking-wider text-[#F28C28] hover:underline">+ Book Service</a>
+                        </div>
+                    </div>
+                    <div id="account-orders-list" class="space-y-3"></div>
+                    <div id="account-status-notifs" class="pt-3 border-t border-slate-100 space-y-2 hidden"></div>
+                </section>
+
+                <section data-section="debt" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between flex-wrap gap-2">
+                        <div>
+                            <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Dispatch &amp; Service Balance</h2>
+                            <p class="text-xs text-slate-500">Outstanding mobilisation or post-inspection fees on your facility account.</p>
+                        </div>
+                        <a href="debt-account.html" class="px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-extrabold transition">Open Balance Portal &rarr;</a>
+                    </div>
+                    <div id="account-debt-list" class="space-y-3"></div>
+                </section>
+
+                <section data-section="wishlist" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Saved Engineering Services</h2>
+                        <a href="shop.html" class="text-xs font-extrabold uppercase tracking-wider text-[#F28C28] hover:underline">Browse More</a>
+                    </div>
+                    <div id="account-wishlist-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                </section>
+
+                <section data-section="referrals" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Partner &amp; Referral Rewards Wallet</h2>
+                            <p class="text-xs text-slate-500">Contractor referral network, shareable QR code, service credit, and payout requests.</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span id="ref-prog-status" class="px-3 py-1 rounded-lg bg-slate-100 text-slate-700 text-[10px] font-extrabold uppercase tracking-wider">Checking</span>
+                            <button id="ref-refresh-btn" type="button" class="px-3 py-1.5 rounded-xl border border-slate-300 text-[11px] font-extrabold hover:bg-slate-100 transition"><i class="fas fa-sync-alt mr-1"></i>Refresh</button>
+                        </div>
+                    </div>
+
+                    <div id="ref-auth-prompt" class="p-4 rounded-xl bg-orange-50 border border-orange-200 text-xs text-slate-900 flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <strong class="block text-sm">Sign in online to activate your Partner Referral ID &amp; Wallet</strong>
+                            <span>Sign in to your Supabase client account to sync contractor referrals, service credit, and payouts securely.</span>
+                        </div>
+                        <a href="auth.html?mode=signup" class="px-4 py-2 rounded-xl bg-[#10243A] text-white text-[11px] font-extrabold uppercase tracking-wider">Sign In / Join</a>
+                    </div>
+
+                    <div id="ref-dashboard-body" class="hidden space-y-5">
+                        <!-- Personal Referral Link & QR Card -->
+                        <div class="bg-[#10243A] text-white rounded-2xl p-5 border border-[#F28C28]/25 grid grid-cols-1 sm:grid-cols-12 gap-4 items-center">
+                            <div class="sm:col-span-8 space-y-3">
+                                <div class="flex flex-wrap items-center gap-3">
+                                    <div>
+                                        <span class="block text-[10px] font-extrabold uppercase tracking-widest text-[#F28C28]">Personal Referral Code</span>
+                                        <span id="ref-my-code" class="text-xl font-black tracking-wider text-white">—</span>
+                                    </div>
+                                    <button id="ref-copy-code-btn" type="button" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-[#F28C28] text-[11px] font-extrabold transition"><i class="far fa-copy mr-1"></i>Copy Code</button>
+                                </div>
+                                <div class="text-[11px] text-slate-300">Referral ID: <span id="ref-my-id" class="font-mono text-white">—</span></div>
+                                <div class="flex flex-wrap gap-2">
+                                    <input id="ref-my-link" type="text" readonly class="flex-1 min-w-[180px] bg-white/10 border border-white/15 rounded-xl px-3 py-2 text-xs text-slate-100 font-semibold">
+                                    <button id="ref-copy-link-btn" type="button" class="px-3.5 py-2 rounded-xl bg-[#F28C28] hover:bg-[#D97415] text-white text-xs font-extrabold transition">Copy Link</button>
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <button id="ref-share-btn" type="button" class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold"><i class="fas fa-share-alt mr-1"></i>Share Link</button>
+                                    <a id="ref-wa-share-btn" href="#" target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-xl bg-[#1E7E48] hover:bg-[#18683b] text-white text-[11px] font-bold"><i class="fab fa-whatsapp mr-1"></i>WhatsApp Share</a>
+                                    <button id="ref-qr-download-btn" type="button" class="px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-[11px] font-bold"><i class="fas fa-qrcode mr-1"></i>Download QR</button>
+                                </div>
+                            </div>
+                            <div class="sm:col-span-4 flex flex-col items-center justify-center">
+                                <div id="ref-qr-box" class="w-28 h-28 bg-white rounded-xl p-1.5 flex items-center justify-center overflow-hidden shadow"></div>
+                                <span class="text-[10px] text-slate-300 mt-1.5 font-semibold">Scan to Register</span>
+                            </div>
+                        </div>
+
+                        <div id="ref-rates-strip" class="rounded-xl bg-orange-50/70 border border-orange-200 p-3.5 text-xs text-slate-800 flex flex-wrap items-center justify-between gap-2"></div>
+
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+                            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <div id="ref-stat-t1" class="text-lg font-black text-[#10243A]">0</div>
+                                <div class="text-[10px] font-bold uppercase text-slate-500">Tier 1 (Direct)</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <div id="ref-stat-t2" class="text-lg font-black text-[#10243A]">0</div>
+                                <div class="text-[10px] font-bold uppercase text-slate-500">Tier 2 Network</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                                <div id="ref-stat-t3" class="text-lg font-black text-[#10243A]">0</div>
+                                <div class="text-[10px] font-bold uppercase text-slate-500">Tier 3 Extended</div>
+                            </div>
+                            <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200">
+                                <div id="ref-stat-qual" class="text-lg font-black text-emerald-700">0</div>
+                                <div class="text-[10px] font-bold uppercase text-emerald-700">Qualifying</div>
+                            </div>
+                        </div>
+
+                        <div id="ref-recovery-banner" class="hidden rounded-xl bg-rose-50 border border-rose-300 p-4 text-xs text-rose-900 space-y-1">
+                            <div class="font-extrabold uppercase tracking-wider text-rose-800"><i class="fas fa-exclamation-triangle mr-1"></i>Recovery Balance Notice</div>
+                            <p id="ref-recovery-text" class="leading-relaxed"></p>
+                        </div>
+
+                        <div class="space-y-2.5">
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <div class="p-3.5 rounded-xl bg-orange-50/80 border border-orange-200">
+                                    <div class="text-[10px] font-extrabold uppercase text-[#C26A12]">Pending Service Credit</div>
+                                    <div id="wal-sc-pending" class="text-base font-black text-[#10243A] mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-[#10243A] text-white border border-slate-800">
+                                    <div class="text-[10px] font-extrabold uppercase text-[#F28C28]">Available Service Credit</div>
+                                    <div id="wal-sc-avail" class="text-base font-black text-white mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                    <div class="text-[10px] font-extrabold uppercase text-slate-500">Redeemed Service Credit</div>
+                                    <div id="wal-sc-redeemed" class="text-base font-black text-slate-900 mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <div class="p-3.5 rounded-xl bg-orange-50/50 border border-orange-200">
+                                    <div class="text-[10px] font-extrabold uppercase text-[#C26A12]">Pending Cash</div>
+                                    <div id="wal-cash-pending" class="text-base font-black text-[#10243A] mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
+                                    <div class="text-[10px] font-extrabold uppercase text-emerald-800">Available Cash</div>
+                                    <div id="wal-cash-avail" class="text-base font-black text-emerald-700 mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                    <div class="text-[10px] font-extrabold uppercase text-slate-500">Withdrawn Cash</div>
+                                    <div id="wal-cash-withdrawn" class="text-base font-black text-slate-900 mt-0.5 tabular-nums">&#8358;0</div>
+                                </div>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-between gap-2 px-1 text-[11px] text-slate-500">
+                                <span>Total Qualified Earned: <strong id="wal-earned" class="text-slate-900">&#8358;0</strong></span>
+                                <span>Expired Credit: <strong id="wal-sc-expired" class="text-slate-700">&#8358;0</strong> &bull; Reversed: <strong id="wal-reversed" class="text-rose-700">&#8358;0</strong></span>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <form id="ref-redeem-credit-form" class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5 flex flex-col justify-between">
+                                <div class="space-y-1.5">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <span class="text-xs font-extrabold text-[#10243A] uppercase tracking-wider">Service Credit Conversion</span>
+                                        <a href="shop.html" class="text-[10px] font-extrabold uppercase text-[#F28C28] hover:underline">Apply at Booking &rarr;</a>
+                                    </div>
+                                    <p class="text-[11px] text-slate-500">Convert Available Cash to Service Credit for DE LAW engineering bookings.</p>
+                                    <p id="ref-credit-rules-hint" class="text-[10px] font-bold text-slate-600"></p>
+                                </div>
+                                <div class="flex gap-2 pt-1">
+                                    <input id="ref-credit-amount" type="number" min="1" step="1" placeholder="Cash to Convert (₦)" class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold">
+                                    <button id="ref-credit-btn" type="submit" class="px-4 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-[11px] font-extrabold transition disabled:opacity-40">Convert</button>
+                                </div>
+                            </form>
+
+                            <form id="ref-payout-form" class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2.5">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-xs font-extrabold text-[#10243A] uppercase tracking-wider">Cash Withdrawal (NGN)</span>
+                                    <span id="ref-bank-verify-badge" class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600">Unverified</span>
+                                </div>
+                                <p id="ref-payout-limits-hint" class="text-[10px] font-bold text-slate-600"></p>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <input id="ref-pay-amount" type="number" min="1" step="1" placeholder="Amount (₦)" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold">
+                                    <select id="ref-pay-bank-select" required class="bg-white border border-slate-200 rounded-xl px-2.5 py-2 text-xs font-bold">
+                                        <option value="">Select Nigerian Bank...</option>
+                                    </select>
+                                    <div class="col-span-2 flex gap-2">
+                                        <input id="ref-pay-acct-no" type="text" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" required placeholder="10-Digit NUBAN Account No." class="flex-1 bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold">
+                                        <button id="ref-verify-bank-btn" type="button" class="px-3 py-2 rounded-xl bg-[#10243A] hover:bg-slate-800 text-white text-[10px] font-extrabold uppercase tracking-wider shrink-0">Verify Bank</button>
+                                    </div>
+                                    <input id="ref-pay-acct-name" type="text" required placeholder="Account Holder Full Name" class="col-span-2 bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold">
+                                </div>
+                                <button id="ref-payout-btn" type="submit" class="w-full py-2 rounded-xl bg-[#F28C28] hover:bg-[#D97415] text-white text-[11px] font-extrabold transition disabled:opacity-40">Submit Cash Withdrawal</button>
+                            </form>
+                        </div>
+                        <p id="ref-action-msg" class="hidden text-xs font-bold rounded-xl px-3.5 py-2.5"></p>
+
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h3 class="font-display text-lg font-extrabold text-[#10243A]">Referred Members (3 Tiers)</h3>
+                                <div class="flex gap-1.5 text-[10px] font-extrabold">
+                                    <button type="button" data-ref-tier="all" class="ref-tier-btn px-2.5 py-1 rounded-lg bg-[#10243A] text-[#F28C28]">All</button>
+                                    <button type="button" data-ref-tier="1" class="ref-tier-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Tier 1</button>
+                                    <button type="button" data-ref-tier="2" class="ref-tier-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Tier 2</button>
+                                    <button type="button" data-ref-tier="3" class="ref-tier-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Tier 3</button>
+                                </div>
+                            </div>
+                            <div id="ref-tree-list" class="space-y-2 max-h-64 overflow-y-auto pr-1"></div>
+                        </div>
+
+                        <div class="space-y-3">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <h3 class="font-display text-lg font-extrabold text-[#10243A]">Rewards, Withdrawals &amp; Ledger</h3>
+                                <div class="flex flex-wrap gap-1.5 text-[10px] font-extrabold">
+                                    <button type="button" data-ledger-tab="all" class="ref-ledger-btn px-2.5 py-1 rounded-lg bg-[#10243A] text-[#F28C28]">All Activity</button>
+                                    <button type="button" data-ledger-tab="payouts" class="ref-ledger-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Withdrawals</button>
+                                    <button type="button" data-ledger-tab="rewards" class="ref-ledger-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Job Rewards</button>
+                                    <button type="button" data-ledger-tab="txs" class="ref-ledger-btn px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700">Wallet Ledger</button>
+                                </div>
+                            </div>
+                            <div id="ref-tx-list" class="space-y-2 max-h-72 overflow-y-auto pr-1"></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Facility Profile, Equipment Specs, Settings & Dispatch -->
+            <div class="lg:col-span-5 space-y-6">
+                <!-- Facility Profile & Site Address -->
+                <section data-section="profile" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <div class="flex items-center justify-between">
+                        <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Facility &amp; Site Address</h2>
+                        <span id="profile-sync-badge" class="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600">Local</span>
+                    </div>
+                    <form id="profile-form" class="space-y-3">
+                        <div class="grid grid-cols-2 gap-3">
+                            <div>
+                                <label class="text-[10px] font-extrabold uppercase text-slate-400">Client / Contact Name</label>
+                                <input id="p-name" type="text" placeholder="Your full name" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                            </div>
+                            <div>
+                                <label class="text-[10px] font-extrabold uppercase text-slate-400">Phone / WhatsApp</label>
+                                <input id="p-phone" type="tel" placeholder="e.g. 08167404788" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Site / Workshop Street Address</label>
+                            <input id="p-address" type="text" placeholder="Facility or residential street address" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">City &amp; State</label>
+                            <input id="p-city" type="text" placeholder="e.g. Sango Ota, Ogun State" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <button type="submit" class="w-full py-3 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-extrabold uppercase tracking-widest transition">Save Facility Profile</button>
+                    </form>
+                    <p id="p-saved-msg" class="hidden text-xs font-bold text-emerald-700">Facility profile details updated.</p>
+                </section>
+
+                <!-- Saved Equipment & Site Specifications -->
+                <section data-section="measurements" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Equipment &amp; Load Specifications</h2>
+                    <p class="text-xs text-slate-500">Save your motor HP, phase rating, solar inverter capacity, or pump specs for faster engineering diagnostics.</p>
+                    <form id="measurements-form" class="grid grid-cols-2 gap-3">
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Motor Rating (HP / kW)</label>
+                            <input id="m-chest" type="text" placeholder="e.g. 5HP / 3.7kW" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Phase &amp; Voltage</label>
+                            <input id="m-shoulder" type="text" placeholder="e.g. 3-Phase / 415V" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Inverter / Solar kVA</label>
+                            <input id="m-toplen" type="text" placeholder="e.g. 5kVA MPPT" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Pump / Gen Model</label>
+                            <input id="m-waist" type="text" placeholder="e.g. 1.5HP Borehole" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Service Region</label>
+                            <input id="m-sleeve" type="text" placeholder="e.g. Ogun / Lagos / Ekiti" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <div>
+                            <label class="text-[10px] font-extrabold uppercase text-slate-400">Primary Load Notes</label>
+                            <input id="m-neck" type="text" placeholder="e.g. Factory / Residence" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 text-sm font-bold">
+                        </div>
+                        <button type="submit" class="col-span-2 py-3 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-extrabold uppercase tracking-widest transition">Save Equipment Specs</button>
+                    </form>
+                    <p id="m-saved-msg" class="hidden text-xs font-bold text-emerald-700">Equipment specifications saved to your profile.</p>
+                </section>
+
+                <!-- Account Settings & Security -->
+                <section data-section="settings" class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+                    <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Settings &amp; Security</h2>
+                    <div class="space-y-3 text-xs">
+                        <div>
+                            <label class="block text-[10px] font-extrabold uppercase text-slate-400 mb-1">Preferred Display Currency</label>
+                            <select id="s-currency" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2.5 font-bold">
+                                <option value="NGN">Nigerian Naira (₦ NGN)</option>
+                                <option value="USD">US Dollar ($ USD)</option>
+                                <option value="PI">Pi Network (π PI)</option>
+                            </select>
+                        </div>
+                        <label class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+                            <span class="font-bold text-slate-800">Job Status &amp; WhatsApp Alerts</span>
+                            <input id="s-notif-orders" type="checkbox" checked class="w-4 h-4 accent-[#F28C28]">
+                        </label>
+                        <label class="flex items-center justify-between p-3 rounded-xl bg-slate-50 border border-slate-200 cursor-pointer">
+                            <span class="font-bold text-slate-800">Preventive Maintenance Reminders</span>
+                            <input id="s-notif-drops" type="checkbox" class="w-4 h-4 accent-[#F28C28]">
+                        </label>
+                        <div class="pt-2 flex flex-wrap gap-2">
+                            <button id="btn-reset-pw" type="button" class="flex-1 py-2.5 px-3 rounded-xl border border-slate-300 font-extrabold hover:bg-slate-100 transition">Send Password Reset</button>
+                            <button id="btn-clear-local" type="button" class="py-2.5 px-3 rounded-xl bg-rose-50 text-rose-700 font-bold hover:bg-rose-100 transition">Clear Local Cache</button>
+                        </div>
+                        <p id="s-msg" class="hidden text-xs font-bold text-emerald-700"></p>
+                    </div>
+                </section>
+
+                <!-- Engineering Dispatch Desk -->
+                <section class="bg-[#10243A] text-white rounded-2xl p-6 border border-[#F28C28]/25 space-y-3">
+                    <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#F28C28]">Engineering Dispatch Desk</div>
+                    <p class="text-xs text-slate-300">Need an urgent motor inspection, inverter check, or printed workshop quotation?</p>
+                    <div class="flex flex-wrap gap-2 text-xs font-bold">
+                        <a href="tel:+2348167404788" class="px-4 py-2 rounded-xl bg-[#F28C28] text-white tabular-nums">08167404788</a>
+                        <a href="mailto:delawjoseph0@gmail.com" class="px-4 py-2 rounded-xl bg-white/10 text-white">delawjoseph0@gmail.com</a>
+                        <a href="https://wa.me/2348167404788" target="_blank" rel="noopener" class="px-4 py-2 rounded-xl bg-[#1E7E48] text-white">WhatsApp Dispatch</a>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <!-- ======= SITE DIRECTORY ======= -->
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html">Track Service Job</a></li>
+                        <li><a href="auth.html">Client Sign In / Register</a></li>
+                        <li><a href="account.html" aria-current="page">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <footer class="bg-[#08121E] text-slate-400 py-8 px-4 md:px-8 border-t border-white/10 text-center text-xs">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="delaw-logo-frame-dark h-9 w-12">
+                    <img src="public/assets/aistudio/de-logo_18245a87.jpg" data-delaw-slot="logo-dark" alt="DE LAW Official Logo" class="delaw-logo-img">
+                </div>
+                <span>&copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services</span>
+            </div>
+            <div>
+                <a href="tel:+2348167404788" class="text-[#F28C28] font-bold">08167404788</a> &bull;
+                <a href="mailto:delawjoseph0@gmail.com" class="text-slate-300">delawjoseph0@gmail.com</a> &bull;
+                <span>Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State</span>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/delaw-media.js"></script>
+    <script defer src="assets/js/delaw-documents.js"></script>
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/kedi-notify.js"></script>
+    <script defer src="assets/js/order-tracking-engine.js"></script>
+    <script defer src="assets/js/debt-account-engine.js"></script>
+    <script defer src="assets/js/cookie-consent.js"></script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script defer src="assets/js/referral-client.js"></script>
+    <script>
+        (function () {
+            let _refDashboardData = null;
+            let _refTierFilter = 'all';
+            let _mergedOrdersMap = {};
+
+            function esc(v) {
+                return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            }
+            function fmt(n) {
+                return window.CurrencyManager ? window.CurrencyManager.format(n) : '\u20A6' + Math.round(Number(n) || 0).toLocaleString();
+            }
+
+            window.openAccountOrderDoc = function (orderId, docType) {
+                const o = _mergedOrdersMap[orderId];
+                if (!o || !window.DelawDocuments) return;
+                const c = o.customerDetails || {};
+                window.DelawDocuments.openPrintModal({
+                    type: docType || 'receipt',
+                    docNumber: o.orderId,
+                    date: o.date || o.createdAt ? new Date(o.date || o.createdAt).toLocaleDateString('en-NG') : undefined,
+                    customer: {
+                        name: [c.firstName, c.lastName].filter(Boolean).join(' ') || document.getElementById('p-name')?.value || 'Client',
+                        email: c.email || document.getElementById('user-display-email')?.textContent || '',
+                        phone: c.phone || document.getElementById('p-phone')?.value || '',
+                        address: c.address || document.getElementById('p-address')?.value || '',
+                        state: c.cityState || document.getElementById('p-city')?.value || ''
+                    },
+                    serviceMode: o.dispatchZoneName || (o.fulfillmentType === 'pickup' ? 'Workshop Drop-Off / Pickup' : 'Field Dispatch'),
+                    equipmentSpecs: c.fitNotes || '',
+                    paymentMethod: o.paymentMethod || 'Confirmed',
+                    paymentStatus: o.status || 'Confirmed',
+                    items: (o.items || []).map(it => ({
+                        name: it.name,
+                        category: [it.size, it.color].filter(Boolean).join(' · '),
+                        qty: Number(it.qty || it.quantity || 1),
+                        unitPrice: Number(it.price || 0)
+                    })),
+                    subtotal: Number(o.subtotal || 0),
+                    dispatchFee: Number(o.logistics || 0),
+                    total: Number(o.grandTotal || o.subtotal || 0)
+                });
+            };
+
+            function renderReferralTree() {
+                const listEl = document.getElementById('ref-tree-list');
+                if (!listEl || !_refDashboardData) return;
+                const rows = (_refDashboardData.tree || []).filter(item =>
+                    _refTierFilter === 'all' || String(item.tierLevel) === String(_refTierFilter)
+                );
+                if (!rows.length) {
+                    listEl.innerHTML = '<div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-500">No referred partners in this tier yet. Share your link or QR code above to earn credits.</div>';
+                    return;
+                }
+                listEl.innerHTML = rows.map(r => `
+                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <div>
+                            <span class="px-2 py-0.5 rounded bg-[#10243A] text-[#F28C28] text-[10px] font-black mr-1.5">Tier ${esc(r.tierLevel)}</span>
+                            <strong class="text-[#10243A]">${esc(r.descendantLabel)}</strong>
+                            <span class="text-slate-500 ml-1">${esc(r.maskedEmail || '')}</span>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Joined ${r.joinedAt ? new Date(r.joinedAt).toLocaleDateString() : '—'}</div>
+                        </div>
+                        <div class="text-right">
+                            <span class="inline-block px-2 py-0.5 rounded-full text-[10px] font-bold ${r.qualificationStatus === 'Qualified' ? 'bg-emerald-100 text-emerald-800' : (r.qualificationStatus === 'Under Review' ? 'bg-rose-100 text-rose-700' : 'bg-slate-200 text-slate-700')}">${esc(r.qualificationStatus)}</span>
+                            <div class="font-black text-[#10243A] mt-0.5 tabular-nums">${fmt(r.rewardEarnedNGN || 0)}</div>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            let _refLedgerTab = 'all';
+
+            function renderReferralLedger() {
+                const txEl = document.getElementById('ref-tx-list');
+                if (!txEl || !_refDashboardData) return;
+                const txs = _refDashboardData.transactions || [];
+                const payouts = _refDashboardData.payoutRequests || [];
+                const rewards = _refDashboardData.rewards || [];
+
+                const statusBadge = (status) => {
+                    const s = String(status || '').toLowerCase();
+                    if (s === 'paid' || s === 'available' || s === 'approved' || s === 'completed') return 'bg-emerald-100 text-emerald-800';
+                    if (s === 'pending' || s === 'under_review' || s === 'processing') return 'bg-orange-100 text-[#C26A12]';
+                    if (s === 'rejected' || s === 'reversed' || s === 'cancelled' || s === 'expired') return 'bg-rose-100 text-rose-700';
+                    return 'bg-slate-200 text-slate-700';
+                };
+
+                const payoutHtml = (_refLedgerTab === 'all' || _refLedgerTab === 'payouts') ? payouts.map(p => {
+                    const verStatus = p.bank_verification_status || 'unverified';
+                    const verCls = verStatus === 'verified' ? 'bg-emerald-100 text-emerald-800' : (verStatus === 'failed' ? 'bg-rose-100 text-rose-700' : 'bg-slate-200 text-slate-700');
+                    const canCancel = p.status === 'pending';
+                    return `
+                        <div class="p-3 rounded-xl bg-orange-50/50 border border-orange-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+                            <div class="min-w-0 flex-1 space-y-0.5">
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <strong>Withdrawal ${esc(p.request_code)}</strong>
+                                    <span class="px-2 py-0.5 rounded-full text-[9px] font-black uppercase ${statusBadge(p.status)}">${esc(String(p.status || '').replace('_', ' '))}</span>
+                                    <span class="px-2 py-0.5 rounded-full text-[9px] font-bold uppercase ${verCls}">Bank: ${esc(verStatus)}</span>
+                                </div>
+                                <div class="text-[10px] text-slate-600">${esc(p.bank_name)} &bull; ${esc(p.account_number)} &bull; ${esc(p.account_name)}</div>
+                                <div class="text-[10px] text-slate-400">${p.created_at ? new Date(p.created_at).toLocaleString() : ''}</div>
+                                ${p.rejection_reason ? `<div class="text-[10px] font-bold text-rose-700">Reason: ${esc(p.rejection_reason)}</div>` : ''}
+                            </div>
+                            <div class="text-right space-y-1 shrink-0">
+                                <div class="font-black text-[#10243A] tabular-nums">${fmt(p.amount_ngn)}</div>
+                                ${canCancel ? `<button type="button" data-cancel-payout="${esc(p.id)}" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-[10px] font-black">Cancel</button>` : ''}
+                            </div>
+                        </div>
+                    `;
+                }).join('') : '';
+
+                const rewardHtml = (_refLedgerTab === 'all' || _refLedgerTab === 'rewards') ? rewards.map(rw => `
+                    <div class="p-3 rounded-xl bg-white border border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs">
+                        <div class="min-w-0 flex-1 space-y-0.5">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <span class="px-1.5 py-0.5 rounded bg-[#10243A] text-[#F28C28] text-[9px] font-black">Tier ${esc(rw.tier_level)}</span>
+                                <span class="font-bold text-[#10243A]">${rw.payout_method === 'store_credit' ? 'Service Credit' : 'Cash Reward'}</span>
+                                <span class="px-2 py-0.5 rounded-full text-[9px] font-black uppercase ${statusBadge(rw.status)}">${esc(rw.status)}</span>
+                            </div>
+                            <div class="text-[10px] text-slate-600">Job <strong>#${esc(rw.order_code || '—')}</strong> &bull; ${esc(rw.referred_label || 'Client')}</div>
+                            <div class="text-[10px] text-slate-400">
+                                Qualified: ${rw.qualified_at ? new Date(rw.qualified_at).toLocaleDateString() : '—'}
+                                ${rw.approved_at ? ' &bull; Released: ' + new Date(rw.approved_at).toLocaleDateString() : ''}
+                                ${rw.expires_at ? ' &bull; Expires: ' + new Date(rw.expires_at).toLocaleDateString() : ''}
+                            </div>
+                            ${rw.reversal_reference ? `<div class="text-[10px] font-bold text-rose-700">Reversed (${esc(rw.reversal_reference)})${rw.reversal_reason ? ': ' + esc(rw.reversal_reason) : ''}</div>` : ''}
+                        </div>
+                        <span class="font-black ${rw.status === 'reversed' ? 'text-rose-700 line-through' : 'text-emerald-700'} tabular-nums">${fmt(rw.reward_amount_ngn || 0)}</span>
+                    </div>
+                `).join('') : '';
+
+                const txHtml = (_refLedgerTab === 'all' || _refLedgerTab === 'txs') ? txs.map(t => {
+                    const amt = Number(t.amount_ngn) || 0;
+                    return `
+                        <div class="p-3 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-between gap-2 text-xs">
+                            <div class="min-w-0 flex-1">
+                                <div class="flex flex-wrap items-center gap-1.5">
+                                    <span class="font-bold text-[#10243A]">${esc(t.note || t.tx_type)}</span>
+                                    <span class="px-1.5 py-0.5 rounded bg-slate-200 text-slate-700 text-[9px] font-bold uppercase">${esc(t.reward_type || t.balance_bucket || 'ledger')}</span>
+                                </div>
+                                <div class="text-[10px] text-slate-400">${esc(t.tx_reference)} &bull; ${esc(t.tx_status || 'completed')} &bull; ${t.created_at ? new Date(t.created_at).toLocaleString() : ''}</div>
+                            </div>
+                            <span class="font-black ${amt >= 0 ? 'text-emerald-700' : 'text-rose-700'} shrink-0 tabular-nums">${amt >= 0 ? '+' : ''}${fmt(amt)}</span>
+                        </div>
+                    `;
+                }).join('') : '';
+
+                const combined = payoutHtml + rewardHtml + txHtml;
+                txEl.innerHTML = combined || '<div class="p-4 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-500">No entries recorded for this view yet.</div>';
+
+                txEl.querySelectorAll('[data-cancel-payout]').forEach(btn => {
+                    btn.addEventListener('click', async () => {
+                        const payoutId = btn.getAttribute('data-cancel-payout');
+                        btn.disabled = true;
+                        try {
+                            await window.HFHReferral.cancelPayout(payoutId);
+                            const msgEl = document.getElementById('ref-action-msg');
+                            if (msgEl) {
+                                msgEl.textContent = 'Withdrawal request cancelled and balance restored to Available Cash.';
+                                msgEl.className = 'text-xs font-bold rounded-xl px-3.5 py-2.5 bg-emerald-50 text-emerald-700 border border-emerald-200';
+                                msgEl.classList.remove('hidden');
+                            }
+                            await hydrateReferralDashboard();
+                        } catch (err) {
+                            const msgEl = document.getElementById('ref-action-msg');
+                            if (msgEl) {
+                                msgEl.textContent = err.message || 'Could not cancel withdrawal request.';
+                                msgEl.className = 'text-xs font-bold rounded-xl px-3.5 py-2.5 bg-rose-50 text-rose-700 border border-rose-200';
+                                msgEl.classList.remove('hidden');
+                            }
+                            btn.disabled = false;
+                        }
+                    });
+                });
+            }
+
+            function renderReferralDashboard(data) {
+                _refDashboardData = data;
+                const authPrompt = document.getElementById('ref-auth-prompt');
+                const body = document.getElementById('ref-dashboard-body');
+                const statusBadge = document.getElementById('ref-prog-status');
+                if (!data || !data.profile) {
+                    if (authPrompt) authPrompt.classList.remove('hidden');
+                    if (body) body.classList.add('hidden');
+                    if (statusBadge) { statusBadge.textContent = 'Sign In Required'; statusBadge.className = 'px-3 py-1 rounded-lg bg-orange-100 text-[#C26A12] text-[10px] font-black uppercase'; }
+                    return;
+                }
+                if (authPrompt) authPrompt.classList.add('hidden');
+                if (body) body.classList.remove('hidden');
+
+                const prog = data.program || {};
+                const progState = String(prog.status || 'paused').toUpperCase();
+                if (statusBadge) {
+                    statusBadge.textContent = prog.isActive ? 'Active Programme' : progState;
+                    statusBadge.className = `px-3 py-1 rounded-lg text-[10px] font-black uppercase tracking-wider ${prog.isActive ? 'bg-emerald-100 text-emerald-800' : 'bg-orange-100 text-[#C26A12]'}`;
+                }
+
+                const personalUrl = window.HFHReferral.buildPersonalReferralUrl(data.profile.referralCode);
+                document.getElementById('ref-my-code').textContent = data.profile.referralCode || '—';
+                document.getElementById('ref-my-id').textContent = data.profile.referralId || '—';
+                document.getElementById('ref-my-link').value = personalUrl;
+                const waBtn = document.getElementById('ref-wa-share-btn');
+                if (waBtn) {
+                    waBtn.href = `https://wa.me/?text=${encodeURIComponent(`Book trusted motor rewinding, electrical installation, solar inverters, and pump engineering with DE LAW Electrical & Rewinding Services using my referral link: ${personalUrl} (Code: ${data.profile.referralCode})`)}`;
+                }
+                window.HFHReferral.renderQrInto(document.getElementById('ref-qr-box'), personalUrl);
+
+                const describeTier = (method, scMode, scVal, cMode, cVal, legacyType, legacyVal) => {
+                    const m = method || 'store_credit';
+                    const sc = Number(scVal ?? legacyVal) || 0;
+                    const cash = Number(cVal ?? legacyVal) || 0;
+                    const parts = [];
+                    if (m === 'store_credit' || m === 'both') {
+                        parts.push(sc > 0 ? `${(scMode || legacyType) === 'percent' ? sc + '%' : fmt(sc)} Credit` : 'Credit Unset');
+                    }
+                    if (m === 'cash' || m === 'both') {
+                        parts.push(cash > 0 ? `${(cMode || legacyType) === 'percent' ? cash + '%' : fmt(cash)} Cash` : 'Cash Unset');
+                    }
+                    return parts.join(' + ') || 'Unset';
+                };
+                document.getElementById('ref-rates-strip').innerHTML = `
+                    <span><strong>Settled Job Rewards:</strong> T1: <strong>${esc(describeTier(prog.tier1Method, prog.tier1CalcMode, prog.tier1Value, prog.tier1CashCalcMode, prog.tier1CashValue, prog.tier1Type, prog.tier1Value))}</strong> &bull; T2: <strong>${esc(describeTier(prog.tier2Method, prog.tier2CalcMode, prog.tier2Value, prog.tier2CashCalcMode, prog.tier2CashValue, prog.tier2Type, prog.tier2Value))}</strong> &bull; T3: <strong>${esc(describeTier(prog.tier3Method, prog.tier3CalcMode, prog.tier3Value, prog.tier3CashCalcMode, prog.tier3CashValue, prog.tier3Type, prog.tier3Value))}</strong></span>
+                    <span class="text-[11px] text-slate-600">Hold: ${Number(prog.holdingDays) || 0}d${Number(prog.minOrderNGN) > 0 ? ' • Min Job: ' + esc(fmt(prog.minOrderNGN)) : ''}</span>
+                `;
+
+                const stats = data.stats || {};
+                document.getElementById('ref-stat-t1').textContent = stats.tier1Count || 0;
+                document.getElementById('ref-stat-t2').textContent = stats.tier2Count || 0;
+                document.getElementById('ref-stat-t3').textContent = stats.tier3Count || 0;
+                document.getElementById('ref-stat-qual').textContent = stats.qualifyingReferrals || 0;
+
+                const w = data.wallet || {};
+                const recOwed = Number(w.recovery_owed_ngn || data.profile.recoveryOwedNGN || 0);
+                const isFlagged = Boolean(data.profile.isReferralFlagged || w.is_account_flagged || recOwed > 0);
+                const recBanner = document.getElementById('ref-recovery-banner');
+                const recText = document.getElementById('ref-recovery-text');
+                if (recBanner && recText) {
+                    if (isFlagged && recOwed > 0) {
+                        recBanner.classList.remove('hidden');
+                        recText.textContent = `A previously rewarded job was cancelled or refunded after ${fmt(recOwed)} had already been redeemed or withdrawn. Withdrawals and credit usage are paused until ${fmt(recOwed)} is balanced.`;
+                    } else if (isFlagged) {
+                        recBanner.classList.remove('hidden');
+                        recText.textContent = data.profile.referralFlagReason || 'Your rewards wallet is temporarily under Admin compliance review.';
+                    } else {
+                        recBanner.classList.add('hidden');
+                    }
+                }
+
+                document.getElementById('wal-sc-pending').textContent = fmt(w.pending_store_credit_ngn ?? 0);
+                document.getElementById('wal-sc-avail').textContent = fmt(w.available_store_credit_ngn ?? w.store_credit_ngn ?? 0);
+                document.getElementById('wal-sc-redeemed').textContent = fmt(w.redeemed_store_credit_ngn ?? 0);
+                document.getElementById('wal-cash-pending').textContent = fmt(w.pending_cash_ngn ?? 0);
+                document.getElementById('wal-cash-avail').textContent = fmt(w.available_cash_ngn ?? w.available_ngn ?? 0);
+                document.getElementById('wal-cash-withdrawn').textContent = fmt(w.withdrawn_cash_ngn ?? 0);
+                document.getElementById('wal-earned').textContent = fmt(w.total_earned_ngn || 0);
+                document.getElementById('wal-sc-expired').textContent = fmt(w.expired_store_credit_ngn || 0);
+                document.getElementById('wal-reversed').textContent = fmt(w.reversed_ngn || 0);
+
+                const creditRulesHint = document.getElementById('ref-credit-rules-hint');
+                if (creditRulesHint) {
+                    const ruleBits = [];
+                    if (Number(prog.minOrderForCreditNGN) > 0) ruleBits.push(`Min booking: ${fmt(prog.minOrderForCreditNGN)}`);
+                    if (Number(prog.maxCreditRedemptionPct) > 0 && Number(prog.maxCreditRedemptionPct) < 100) ruleBits.push(`Max ${prog.maxCreditRedemptionPct}% per job`);
+                    if (Number(prog.maxCreditPerOrderNGN) > 0) ruleBits.push(`Cap ${fmt(prog.maxCreditPerOrderNGN)}/job`);
+                    if (Number(prog.storeCreditExpiryDays) > 0) ruleBits.push(`Expires in ${prog.storeCreditExpiryDays}d`);
+                    creditRulesHint.textContent = ruleBits.length ? ruleBits.join(' • ') : 'No booking minimum or expiration set.';
+                }
+
+                const payoutHint = document.getElementById('ref-payout-limits-hint');
+                if (payoutHint) {
+                    const minP = Number(prog.minPayoutNGN) || 0;
+                    const maxP = Number(prog.maxPayoutNGN) || 0;
+                    const verNote = prog.requireBankVerification ? 'Verified NUBAN required' : (prog.liveBankVerificationEnabled ? 'Live verification available' : 'Admin bank review');
+                    payoutHint.textContent = `Cash only • Min: ${fmt(minP)}${maxP > 0 ? ' • Max: ' + fmt(maxP) : ''} • ${verNote}`;
+                }
+
+                const bankSel = document.getElementById('ref-pay-bank-select');
+                if (bankSel && Array.isArray(data.banks)) {
+                    const prevVal = bankSel.value;
+                    bankSel.innerHTML = '<option value="">Select Nigerian Bank...</option>' +
+                        data.banks.map(b => `<option value="${esc(b.code)}" data-bank-name="${esc(b.name)}">${esc(b.name)}</option>`).join('');
+                    if (prevVal) bankSel.value = prevVal;
+                }
+
+                const availCash = Number(w.available_cash_ngn ?? w.available_ngn ?? 0);
+                const creditBtn = document.getElementById('ref-credit-btn');
+                const payoutBtn = document.getElementById('ref-payout-btn');
+                if (creditBtn) creditBtn.disabled = !prog.allowStoreCreditRedemption || isFlagged || availCash <= 0;
+                if (payoutBtn) payoutBtn.disabled = !prog.allowPayoutRequests || isFlagged || availCash <= 0;
+
+                renderReferralTree();
+                renderReferralLedger();
+            }
+
+            async function hydrateReferralDashboard() {
+                if (!window.HFHReferral) return;
+                try {
+                    await window.HFHReferral.syncPendingAttribution('', 'link');
+                    const data = await window.HFHReferral.fetchWalletDashboard();
+                    renderReferralDashboard(data);
+                } catch (_) {
+                    renderReferralDashboard(null);
+                }
+            }
+
+            async function hydrateSupabaseProfile() {
+                if (!window.HFHSupabase || !window.HFHSupabase.isConfigured()) return;
+                try {
+                    const user = await window.HFHSupabase.getUser();
+                    if (!user) return;
+                    const profile = await window.HFHSupabase.getProfile();
+                    const badge = document.getElementById('profile-sync-badge');
+                    if (badge) { badge.textContent = 'Supabase Synced'; badge.className = 'text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700'; }
+                    const displayName = (profile && profile.full_name) || user.email.split('@')[0];
+                    document.getElementById('user-display-name').textContent = displayName;
+                    document.getElementById('user-display-email').textContent = user.email;
+                    document.getElementById('user-avatar').textContent = displayName.slice(0, 2).toUpperCase();
+                    if (profile && profile.role === 'admin') {
+                        const rb = document.getElementById('user-role-badge');
+                        rb.textContent = 'Lead Engineer / Admin';
+                        rb.className = 'px-2.5 py-0.5 rounded-lg bg-[#F28C28] text-white text-[10px] font-black';
+                    }
+                    if (profile) {
+                        if (profile.full_name) document.getElementById('p-name').value = profile.full_name;
+                        if (profile.phone) document.getElementById('p-phone').value = profile.phone;
+                        if (profile.address) document.getElementById('p-address').value = profile.address;
+                        if (profile.city_state) document.getElementById('p-city').value = profile.city_state;
+                    }
+                } catch (_) {}
+            }
+
+            function renderAccount() {
+                const user = window.AuraAuth ? window.AuraAuth.getSession() : null;
+                if (user) {
+                    const nm = user.name || user.displayName || user.email.split('@')[0];
+                    document.getElementById('user-display-name').textContent = nm;
+                    document.getElementById('user-display-email').textContent = user.email;
+                    document.getElementById('user-avatar').textContent = nm.slice(0, 2).toUpperCase();
+                }
+
+                const orders = (() => { try { return JSON.parse(localStorage.getItem('kedi_orders') || '[]'); } catch (_) { return []; } })();
+                const trackedOrders = window.HorllarxOrders ? window.HorllarxOrders.getAll() : [];
+                const mergedOrders = orders.map(o => {
+                    const match = trackedOrders.find(t => t.orderId === o.orderId);
+                    return match ? { ...o, ...match } : o;
+                });
+                _mergedOrdersMap = {};
+                mergedOrders.forEach(o => { if (o.orderId) _mergedOrdersMap[o.orderId] = o; });
+
+                const wishlist = window.HorllarxCart ? window.HorllarxCart.getWishlist() : [];
+                const cart = window.HorllarxCart ? window.HorllarxCart.getCart() : [];
+
+                document.getElementById('stat-orders').textContent = mergedOrders.length;
+                document.getElementById('stat-wishlist').textContent = wishlist.length;
+                document.getElementById('stat-bag').textContent = cart.reduce((a, i) => a + (parseInt(i.quantity || i.qty, 10) || 1), 0);
+
+                const debtEl = document.getElementById('account-debt-list');
+                if (debtEl && window.HFHDebtAccount) {
+                    const userEmail = user?.email || '';
+                    const savedPhone = (() => { try { return JSON.parse(localStorage.getItem('hfh_profile_local') || '{}').phone || ''; } catch (_) { return ''; } })();
+                    const myOrderIds = mergedOrders.map(o => o.orderId).filter(Boolean);
+                    const allDebts = window.HFHDebtAccount.getAll().filter(d =>
+                        (userEmail && d.customerEmail === userEmail.toLowerCase()) ||
+                        (savedPhone && d.customerPhone && d.customerPhone.includes(savedPhone.slice(-8))) ||
+                        myOrderIds.includes(d.orderId)
+                    );
+                    if (!allDebts.length) {
+                        debtEl.innerHTML = '<div class="p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs font-bold text-emerald-900">No outstanding dispatch or service balances on your account (&#8358;0).</div>';
+                    } else {
+                        debtEl.innerHTML = allDebts.map(d => {
+                            const isOpen = d.status === 'unpaid' || d.status === 'pending_verification';
+                            return `
+                                <div class="p-4 rounded-xl ${isOpen ? 'bg-rose-50 border-rose-200' : 'bg-slate-50 border-slate-200'} border flex flex-wrap items-center justify-between gap-3">
+                                    <div class="space-y-1">
+                                        <div class="text-xs font-extrabold text-[#10243A]">${d.orderId ? '#' + esc(d.orderId) : esc(d.id)} &bull; <span class="${isOpen ? 'text-rose-700' : 'text-emerald-700'} uppercase">${esc(d.status.replace('_', ' '))}</span></div>
+                                        <div class="text-[11px] text-slate-600">${esc(d.reason)}</div>
+                                    </div>
+                                    <div class="text-right space-y-1.5">
+                                        <div class="text-sm font-black text-rose-700 tabular-nums">${fmt(d.amount)}</div>
+                                        ${isOpen ? `<a href="debt-account.html?order=${encodeURIComponent(d.orderId || d.id)}" class="inline-block px-3 py-1 rounded-lg bg-[#10243A] hover:bg-[#F28C28] text-white text-[10px] font-extrabold uppercase tracking-wider transition">Settle Balance &rarr;</a>` : ''}
+                                    </div>
+                                </div>
+                            `;
+                        }).join('');
+                    }
+                }
+
+                const ordersEl = document.getElementById('account-orders-list');
+                if (!mergedOrders.length) {
+                    ordersEl.innerHTML = '<p class="text-sm text-slate-500 py-4">No engineering service jobs logged yet. Explore our electrical, rewinding, solar, pump, and generator divisions.</p>';
+                } else {
+                    ordersEl.innerHTML = mergedOrders.slice().reverse().map(o => `
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap items-center justify-between gap-3">
+                            <div class="space-y-1 min-w-0 flex-1">
+                                <div class="text-xs font-extrabold text-[#10243A]">#${esc(o.orderId)} &bull; <span class="text-[#F28C28]">${esc(o.status || 'Confirmed')}</span></div>
+                                <div class="text-[11px] text-slate-500">${(o.items || []).map(i => `${esc(i.name)} ×${i.qty || 1}`).join(', ')}</div>
+                                ${o.latestNote ? `<div class="text-[11px] text-slate-700 bg-white border border-slate-200 rounded-lg px-2.5 py-1 mt-1"><i class="far fa-sticky-note text-[#F28C28] mr-1"></i>${esc(o.latestNote)}</div>` : ''}
+                            </div>
+                            <div class="text-right space-y-1.5 shrink-0">
+                                <div class="text-sm font-black text-[#10243A] tabular-nums">${fmt(o.grandTotal || o.subtotal || 0)}</div>
+                                <div class="flex flex-wrap justify-end gap-1.5">
+                                    <button type="button" onclick="openAccountOrderDoc('${esc(o.orderId)}', 'invoice')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:border-[#F28C28] text-[#10243A] text-[10px] font-bold transition">Invoice</button>
+                                    <button type="button" onclick="openAccountOrderDoc('${esc(o.orderId)}', 'receipt')" class="px-2.5 py-1 rounded-lg bg-white border border-slate-300 hover:border-[#F28C28] text-[#10243A] text-[10px] font-bold transition">Receipt</button>
+                                    <a href="order-tracking.html?order=${encodeURIComponent(o.orderId)}" class="inline-block px-3 py-1 rounded-lg bg-[#10243A] hover:bg-[#F28C28] text-white text-[10px] font-extrabold uppercase tracking-wider transition">Track &rarr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    `).join('');
+                }
+
+                const notifHost = document.getElementById('account-status-notifs');
+                if (notifHost && window.HorllarxOrders) {
+                    const myIds = new Set(mergedOrders.map(o => o.orderId));
+                    const myNotifs = window.HorllarxOrders.getOrderNotifications().filter(n => myIds.has(n.orderId));
+                    if (myNotifs.length) {
+                        notifHost.classList.remove('hidden');
+                        notifHost.innerHTML = `
+                            <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#F28C28]"><i class="fas fa-bell mr-1"></i>Recent Service Job Alerts</div>
+                            ${myNotifs.slice(0, 4).map(n => `
+                                <div class="p-3 rounded-xl bg-orange-50/70 border border-orange-200 text-xs flex items-center justify-between gap-2">
+                                    <div><strong class="text-[#10243A]">#${esc(n.orderId)}</strong>: <span class="text-slate-700">${esc(n.message)}</span></div>
+                                    <a href="order-tracking.html?order=${encodeURIComponent(n.orderId)}" class="text-[10px] font-extrabold uppercase text-[#C26A12] underline shrink-0">View</a>
+                                </div>
+                            `).join('')}
+                        `;
+                    } else {
+                        notifHost.classList.add('hidden');
+                    }
+                }
+
+                const wishEl = document.getElementById('account-wishlist-grid');
+                if (!wishlist.length) {
+                    wishEl.innerHTML = '<p class="col-span-full text-sm text-slate-500 py-4">No saved services yet.</p>';
+                } else {
+                    wishEl.innerHTML = wishlist.map(w => `
+                        <div class="flex flex-col gap-2 p-3 rounded-xl border border-slate-200">
+                            <div class="flex items-center gap-3">
+                                <img src="${esc(w.img || 'public/assets/aistudio/inverter__4__1f0b6220.jpg')}" alt="${esc(w.name)}" class="w-14 h-12 rounded-lg object-cover">
+                                <div class="min-w-0 flex-1">
+                                    <a href="shop-single.html?id=${encodeURIComponent(w.id)}" class="block text-xs font-extrabold text-[#10243A] truncate hover:text-[#F28C28]">${esc(w.name)}</a>
+                                    <div class="text-xs font-bold text-[#F28C28] tabular-nums">${fmt(w.price)}</div>
+                                </div>
+                            </div>
+                            <div class="flex gap-2">
+                                <button type="button" data-wish-bag="${esc(w.id)}" class="flex-1 py-1.5 rounded-lg bg-[#10243A] text-white text-[10px] font-extrabold hover:bg-[#F28C28] transition">Add to Quote</button>
+                                <button type="button" data-wish-del="${esc(w.id)}" class="px-2.5 py-1.5 rounded-lg bg-rose-50 text-rose-700 text-[10px] font-bold">Remove</button>
+                            </div>
+                        </div>
+                    `).join('');
+                    wishEl.querySelectorAll('[data-wish-bag]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            const id = btn.getAttribute('data-wish-bag');
+                            const item = wishlist.find(x => x.id === id);
+                            if (item && window.HorllarxCart) {
+                                window.HorllarxCart.addToCart(item);
+                                renderAccount();
+                            }
+                        });
+                    });
+                    wishEl.querySelectorAll('[data-wish-del]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            const id = btn.getAttribute('data-wish-del');
+                            const item = wishlist.find(x => x.id === id);
+                            if (item && window.HorllarxCart && window.HorllarxCart.toggleWishlist) {
+                                window.HorllarxCart.toggleWishlist(item);
+                                renderAccount();
+                            }
+                        });
+                    });
+                }
+            }
+
+            document.addEventListener('DOMContentLoaded', () => {
+                renderAccount();
+                hydrateSupabaseProfile();
+                hydrateReferralDashboard();
+
+                const activateTab = (target) => {
+                    document.querySelectorAll('.acc-tab').forEach(t => t.classList.toggle('active', t.getAttribute('data-tab') === target));
+                    document.querySelectorAll('[data-section]').forEach(sec => {
+                        sec.classList.toggle('hidden', target !== 'all' && sec.getAttribute('data-section') !== target);
+                    });
+                };
+
+                document.querySelectorAll('.acc-tab').forEach(tab => {
+                    tab.addEventListener('click', () => activateTab(tab.getAttribute('data-tab')));
+                });
+
+                try {
+                    const urlTab = new URLSearchParams(window.location.search).get('tab') || window.location.hash.replace('#', '');
+                    if (urlTab && document.querySelector(`.acc-tab[data-tab="${urlTab}"]`)) {
+                        activateTab(urlTab);
+                    }
+                } catch (_) {}
+
+                document.getElementById('ref-refresh-btn')?.addEventListener('click', hydrateReferralDashboard);
+                document.getElementById('ref-copy-code-btn')?.addEventListener('click', () => {
+                    const val = document.getElementById('ref-my-code')?.textContent || '';
+                    if (val && navigator.clipboard) navigator.clipboard.writeText(val);
+                });
+                document.getElementById('ref-copy-link-btn')?.addEventListener('click', () => {
+                    const btn = document.getElementById('ref-copy-link-btn');
+                    const val = document.getElementById('ref-my-link')?.value || '';
+                    if (val && navigator.clipboard) {
+                        navigator.clipboard.writeText(val).then(() => {
+                            if (btn) { btn.textContent = 'Copied!'; setTimeout(() => { btn.textContent = 'Copy Link'; }, 1800); }
+                        });
+                    }
+                });
+                document.getElementById('ref-share-btn')?.addEventListener('click', () => {
+                    const link = document.getElementById('ref-my-link')?.value || '';
+                    const code = document.getElementById('ref-my-code')?.textContent || '';
+                    if (navigator.share && link) {
+                        navigator.share({ title: 'DE LAW Engineering Referral', text: `Use my partner referral code ${code} at DE LAW Electrical & Rewinding Engineering Services`, url: link }).catch(() => {});
+                    } else if (link && navigator.clipboard) {
+                        navigator.clipboard.writeText(link);
+                    }
+                });
+                document.getElementById('ref-qr-download-btn')?.addEventListener('click', () => {
+                    const svg = document.querySelector('#ref-qr-box svg');
+                    if (!svg) return;
+                    const blob = new Blob([svg.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `delaw-referral-${document.getElementById('ref-my-code')?.textContent || 'qr'}.svg`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                });
+                document.querySelectorAll('.ref-tier-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        _refTierFilter = btn.getAttribute('data-ref-tier') || 'all';
+                        document.querySelectorAll('.ref-tier-btn').forEach(b => {
+                            const active = b === btn;
+                            b.className = `ref-tier-btn px-2.5 py-1 rounded-lg ${active ? 'bg-[#10243A] text-[#F28C28]' : 'bg-slate-100 text-slate-700'}`;
+                        });
+                        renderReferralTree();
+                    });
+                });
+
+                document.querySelectorAll('.ref-ledger-btn').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        _refLedgerTab = btn.getAttribute('data-ledger-tab') || 'all';
+                        document.querySelectorAll('.ref-ledger-btn').forEach(b => {
+                            const active = b === btn;
+                            b.className = `ref-ledger-btn px-2.5 py-1 rounded-lg ${active ? 'bg-[#10243A] text-[#F28C28]' : 'bg-slate-100 text-slate-700'}`;
+                        });
+                        renderReferralLedger();
+                    });
+                });
+
+                const showRefMsg = (text, isErr = false) => {
+                    const el = document.getElementById('ref-action-msg');
+                    if (!el) return;
+                    el.textContent = text;
+                    el.className = `text-xs font-bold rounded-xl px-3.5 py-2.5 ${isErr ? 'bg-rose-50 text-rose-700 border border-rose-200' : 'bg-emerald-50 text-emerald-700 border border-emerald-200'}`;
+                    el.classList.remove('hidden');
+                };
+
+                const resetBankBadge = () => {
+                    const b = document.getElementById('ref-bank-verify-badge');
+                    if (b) {
+                        b.textContent = 'Unverified';
+                        b.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-200 text-slate-600';
+                    }
+                };
+                document.getElementById('ref-pay-bank-select')?.addEventListener('change', resetBankBadge);
+                document.getElementById('ref-pay-acct-no')?.addEventListener('input', (e) => {
+                    e.target.value = String(e.target.value || '').replace(/\D+/g, '').slice(0, 10);
+                    resetBankBadge();
+                });
+
+                document.getElementById('ref-verify-bank-btn')?.addEventListener('click', async () => {
+                    const sel = document.getElementById('ref-pay-bank-select');
+                    const bankCode = sel?.value || '';
+                    const bankName = sel?.selectedOptions?.[0]?.getAttribute('data-bank-name') || sel?.selectedOptions?.[0]?.textContent || '';
+                    const acctNo = String(document.getElementById('ref-pay-acct-no')?.value || '').trim();
+                    const badge = document.getElementById('ref-bank-verify-badge');
+                    if (!bankCode || !/^\d{10}$/.test(acctNo)) {
+                        showRefMsg('Select your Nigerian bank and enter a valid 10-digit NUBAN account number first.', true);
+                        return;
+                    }
+                    try {
+                        const res = await window.HFHReferral.verifyBank({ bankCode, bankName, accountNumber: acctNo });
+                        const v = res.verification || {};
+                        if (v.status === 'verified') {
+                            if (v.resolvedAccountName) document.getElementById('ref-pay-acct-name').value = v.resolvedAccountName;
+                            if (badge) { badge.textContent = 'Verified'; badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800'; }
+                            showRefMsg(`Bank account verified: ${v.resolvedAccountName || acctNo}`);
+                        } else {
+                            if (badge) { badge.textContent = 'Unverified'; badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-orange-100 text-[#C26A12]'; }
+                            showRefMsg(v.message || 'Live bank verification is not enabled; Admin will verify manually.', false);
+                        }
+                    } catch (err) {
+                        if (badge) { badge.textContent = 'Failed'; badge.className = 'text-[10px] font-bold px-2 py-0.5 rounded-full bg-rose-100 text-rose-700'; }
+                        showRefMsg(err.message || 'Bank verification failed.', true);
+                    }
+                });
+
+                document.getElementById('ref-redeem-credit-form')?.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const amt = Number(document.getElementById('ref-credit-amount')?.value || 0);
+                    try {
+                        await window.HFHReferral.redeemStoreCredit(amt);
+                        document.getElementById('ref-credit-amount').value = '';
+                        showRefMsg('Converted available cash balance to Service Credit!');
+                        await hydrateReferralDashboard();
+                    } catch (err) {
+                        showRefMsg(err.message || 'Could not convert service credit.', true);
+                    }
+                });
+
+                document.getElementById('ref-payout-form')?.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const sel = document.getElementById('ref-pay-bank-select');
+                    const bankCode = sel?.value || '';
+                    const bankName = sel?.selectedOptions?.[0]?.getAttribute('data-bank-name') || sel?.selectedOptions?.[0]?.textContent || '';
+                    const acctNo = String(document.getElementById('ref-pay-acct-no')?.value || '').trim();
+                    if (!bankCode) { showRefMsg('Please select a Nigerian bank.', true); return; }
+                    if (!/^\d{10}$/.test(acctNo)) { showRefMsg('Enter a valid 10-digit NUBAN account number.', true); return; }
+                    try {
+                        await window.HFHReferral.requestPayout({
+                            amountNGN: Number(document.getElementById('ref-pay-amount')?.value || 0),
+                            bankCode,
+                            bankName,
+                            accountNumber: acctNo,
+                            accountName: document.getElementById('ref-pay-acct-name')?.value || ''
+                        });
+                        e.target.reset();
+                        resetBankBadge();
+                        showRefMsg('Cash withdrawal request submitted for review.');
+                        await hydrateReferralDashboard();
+                    } catch (err) {
+                        showRefMsg(err.message || 'Could not submit withdrawal request.', true);
+                    }
+                });
+
+                try {
+                    const savedP = JSON.parse(localStorage.getItem('hfh_profile_local') || '{}');
+                    if (savedP.full_name) document.getElementById('p-name').value = savedP.full_name;
+                    if (savedP.phone) document.getElementById('p-phone').value = savedP.phone;
+                    if (savedP.address) document.getElementById('p-address').value = savedP.address;
+                    if (savedP.city_state) document.getElementById('p-city').value = savedP.city_state;
+                } catch (_) {}
+
+                document.getElementById('profile-form').addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const payload = {
+                        full_name: document.getElementById('p-name').value.trim(),
+                        phone: document.getElementById('p-phone').value.trim(),
+                        address: document.getElementById('p-address').value.trim(),
+                        city_state: document.getElementById('p-city').value.trim()
+                    };
+                    localStorage.setItem('hfh_profile_local', JSON.stringify(payload));
+                    if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                        try { await window.HFHSupabase.updateProfile(payload); } catch (_) {}
+                    }
+                    document.getElementById('p-saved-msg').classList.remove('hidden');
+                });
+
+                try {
+                    const savedM = JSON.parse(localStorage.getItem('hfh_measurements') || '{}');
+                    if (savedM.chest) document.getElementById('m-chest').value = savedM.chest;
+                    if (savedM.shoulder) document.getElementById('m-shoulder').value = savedM.shoulder;
+                    if (savedM.toplen) document.getElementById('m-toplen').value = savedM.toplen;
+                    if (savedM.waist) document.getElementById('m-waist').value = savedM.waist;
+                    if (savedM.sleeve) document.getElementById('m-sleeve').value = savedM.sleeve;
+                    if (savedM.neck) document.getElementById('m-neck').value = savedM.neck;
+                } catch (_) {}
+
+                document.getElementById('measurements-form').addEventListener('submit', async (e) => {
+                    e.preventDefault();
+                    const m = {
+                        chest: document.getElementById('m-chest').value.trim(),
+                        shoulder: document.getElementById('m-shoulder').value.trim(),
+                        toplen: document.getElementById('m-toplen').value.trim(),
+                        waist: document.getElementById('m-waist').value.trim(),
+                        sleeve: document.getElementById('m-sleeve').value.trim(),
+                        neck: document.getElementById('m-neck').value.trim()
+                    };
+                    localStorage.setItem('hfh_measurements', JSON.stringify(m));
+                    if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                        try { await window.HFHSupabase.updateProfile({ tailoring_notes: JSON.stringify(m) }); } catch (_) {}
+                    }
+                    document.getElementById('m-saved-msg').classList.remove('hidden');
+                });
+
+                const curSel = document.getElementById('s-currency');
+                if (window.CurrencyManager) curSel.value = window.CurrencyManager.current || 'NGN';
+                curSel.addEventListener('change', () => {
+                    if (window.CurrencyManager && typeof window.CurrencyManager.set === 'function') {
+                        window.CurrencyManager.set(curSel.value);
+                    }
+                });
+
+                try {
+                    const prefs = JSON.parse(localStorage.getItem('hfh_prefs') || '{}');
+                    if (typeof prefs.orders === 'boolean') document.getElementById('s-notif-orders').checked = prefs.orders;
+                    if (typeof prefs.drops === 'boolean') document.getElementById('s-notif-drops').checked = prefs.drops;
+                } catch (_) {}
+                ['s-notif-orders', 's-notif-drops'].forEach(id => {
+                    document.getElementById(id).addEventListener('change', () => {
+                        localStorage.setItem('hfh_prefs', JSON.stringify({
+                            orders: document.getElementById('s-notif-orders').checked,
+                            drops: document.getElementById('s-notif-drops').checked
+                        }));
+                        const sm = document.getElementById('s-msg');
+                        sm.textContent = 'Notification preferences saved.';
+                        sm.classList.remove('hidden');
+                    });
+                });
+
+                document.getElementById('btn-reset-pw').addEventListener('click', async () => {
+                    const sm = document.getElementById('s-msg');
+                    const email = document.getElementById('user-display-email').textContent.trim();
+                    if (window.HFHSupabase && window.HFHSupabase.isConfigured() && email.includes('@')) {
+                        try {
+                            await window.HFHSupabase.resetPassword(email);
+                            sm.textContent = 'Password reset link sent to ' + email;
+                        } catch (err) {
+                            sm.textContent = err.message || 'Unable to send reset email.';
+                        }
+                    } else {
+                        sm.textContent = 'Use auth.html to reset your password.';
+                    }
+                    sm.classList.remove('hidden');
+                });
+
+                const resetOrdersBtn = document.getElementById('btn-reset-orders');
+                resetOrdersBtn.addEventListener('click', () => {
+                    if (resetOrdersBtn.getAttribute('data-armed') !== '1') {
+                        resetOrdersBtn.setAttribute('data-armed', '1');
+                        resetOrdersBtn.textContent = 'Click again to clear local history';
+                        setTimeout(() => {
+                            resetOrdersBtn.removeAttribute('data-armed');
+                            resetOrdersBtn.textContent = 'Reset Local History';
+                        }, 4000);
+                        return;
+                    }
+                    resetOrdersBtn.removeAttribute('data-armed');
+                    resetOrdersBtn.textContent = 'Reset Local History';
+                    if (window.HorllarxOrders && typeof window.HorllarxOrders.resetAllOrders === 'function') {
+                        window.HorllarxOrders.resetAllOrders();
+                    } else {
+                        ['kedi_orders', 'order_form_entries', 'hfh_orders_tracking_v1', 'hfh_order_notifications_v1'].forEach(k => localStorage.removeItem(k));
+                        localStorage.setItem('hfh_order_samples_dismissed', '1');
+                    }
+                    renderAccount();
+                });
+
+                const clearLocalBtn = document.getElementById('btn-clear-local');
+                clearLocalBtn.addEventListener('click', () => {
+                    if (clearLocalBtn.getAttribute('data-armed') !== '1') {
+                        clearLocalBtn.setAttribute('data-armed', '1');
+                        clearLocalBtn.textContent = 'Confirm Clear Cache';
+                        setTimeout(() => {
+                            clearLocalBtn.removeAttribute('data-armed');
+                            clearLocalBtn.textContent = 'Clear Local Cache';
+                        }, 4000);
+                        return;
+                    }
+                    ['hfh_measurements', 'hfh_profile_local', 'hfh_prefs'].forEach(k => localStorage.removeItem(k));
+                    location.reload();
+                });
+
+                document.getElementById('signout-btn').addEventListener('click', async () => {
+                    if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                        try { await window.HFHSupabase.signOut(); } catch (_) {}
+                    }
+                    if (window.AuraAuth && typeof window.AuraAuth.logout === 'function') {
+                        window.AuraAuth.logout('index.html');
+                    } else {
+                        ['kedi_user', 'aura_user', 'kedi_user_session', 'kedi_token'].forEach(k => localStorage.removeItem(k));
+                        location.href = 'auth.html';
+                    }
+                });
+
+                window.addEventListener('auraCurrencyChanged', () => {
+                    renderAccount();
+                    if (_refDashboardData) renderReferralDashboard(_refDashboardData);
+                });
+                window.addEventListener('hfhOrdersUpdated', renderAccount);
+                window.addEventListener('hfhOrderStatusNotified', renderAccount);
+            });
+        })();
+    </script>
+    <script defer src="assets/js/ai-concierge-3d.js"></script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="assets/js/seo-reminder-popup.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

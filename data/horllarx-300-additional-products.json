@@ -1,0 +1,7052 @@
+[
+  {
+    "name": "Classic Fit Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 18000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Fit dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slim Fit Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 20500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slim Fit dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Cotton Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 23500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium Cotton dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 26000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 28500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 31500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Striped Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 34000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Striped dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Checked Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 36500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Checked dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blend Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 39500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Blend dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Long-Sleeve Dress Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Dress Shirts",
+    "price": 42000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Long-Sleeve dress shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Sky Blue",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Collar Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 15000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Collar polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pique Cotton Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 17000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pique Cotton polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Contrast Collar Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 19500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Contrast Collar polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Logo Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 21500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Logo polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Striped Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 24000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Striped polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 26000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Two-Tone Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 28500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Two-Tone polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Button Placket Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 30500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Button Placket polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Ribbed Collar Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 33000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Ribbed Collar polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Smart Casual Polo Shirt",
+    "category": "Men's Clothing",
+    "subcategory": "Polo Shirts",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Smart Casual polo shirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slim Fit Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 22000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slim Fit chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Straight Fit Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 25000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Straight Fit chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Tapered Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 28000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Tapered chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Stretch Cotton Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 30500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Stretch Cotton chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 33500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pleated Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 36500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pleated chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Smart Casual Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 39500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Smart Casual chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 42000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lightweight Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 45000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lightweight chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Chinos & Casual Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Chinos & Casual Trousers",
+    "price": 48000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium chinos & casual trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Khaki",
+      "Black",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Tailored Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 25000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Tailored formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slim Tailored Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 28500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slim Tailored formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pleated Front Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 31500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pleated Front formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Flat Front Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Flat Front formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wool Blend Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 38500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wool Blend formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Stretch Fit Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Stretch Fit formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Tapered Fit Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 45000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Tapered Fit formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Office Essential Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 48500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Office Essential formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Finish Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 51500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium Finish formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Modern Cut Formal Trouser",
+    "category": "Men's Clothing",
+    "subcategory": "Formal Trousers",
+    "price": 55000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Modern Cut formal trousers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Charcoal",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Two-Piece Classic Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Two-Piece Classic suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slim-Fit Two-Piece Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 78000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slim-Fit Two-Piece suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Single-Breasted Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 90500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Single-Breasted suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Double-Breasted Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 103500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Double-Breasted suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Blazer Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 116000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured Blazer suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Blazer Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 129000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal Blazer suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wedding Suit Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 141500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wedding Suit suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Business Suit Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 154500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Business Suit suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blend Suit Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 167000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Blend Suit suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Blazer Suits & Blazer",
+    "category": "Men's Clothing",
+    "subcategory": "Suits & Blazers",
+    "price": 180000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening Blazer suits & blazers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Charcoal"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Bomber Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 30000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Bomber jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Denim Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 36000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Denim jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lightweight Zip Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 42000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lightweight Zip jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Utility Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 48500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Utility jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Quilted Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 54500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Quilted jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Hooded Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 60500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Hooded jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Varsity Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 66500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Varsity jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Windbreaker Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 73000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Windbreaker jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Suede-Look Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 79000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Suede-Look jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Overshirt Jackets & Outerwear",
+    "category": "Men's Clothing",
+    "subcategory": "Jackets & Outerwear",
+    "price": 85000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual Overshirt jackets & outerwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Olive",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Elegant Midi Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 28000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Elegant Midi dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Floral Maxi Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Floral Maxi dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wrap Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 43000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wrap dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Shirt Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Shirt dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "A-Line Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 58000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "A-Line dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Bodycon Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Bodycon dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "pleated Midi Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 72500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "pleated Midi dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Summer Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 80000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Summer dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 87500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Day Dresse",
+    "category": "Women's Clothing",
+    "subcategory": "Dresses",
+    "price": 95000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual Day dresses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Blue",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 55000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Aso-Ebi Occasion Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 73500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Aso-Ebi Occasion gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Satin Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 91500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Satin gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lace Detail Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 110000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lace Detail gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Off-Shoulder Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 128500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Off-Shoulder gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Mermaid Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 146500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Mermaid gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chiffon Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 165000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chiffon gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 183500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Embellished Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 201500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Embellished gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Modest Occasion Gown",
+    "category": "Women's Clothing",
+    "subcategory": "Gowns",
+    "price": 220000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Modest Occasion gowns designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Black"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Peplum Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 16000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Peplum blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Ruffle Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 19500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Ruffle blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Satin Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 23000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Satin blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Office Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 26500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Office blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chiffon Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 30000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chiffon blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Puff-Sleeve Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 34000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Puff-Sleeve blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wrap Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 37500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wrap blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 41000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Button-Down Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 44500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Button-Down blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Elegant Blouses & Top",
+    "category": "Women's Clothing",
+    "subcategory": "Blouses & Tops",
+    "price": 48000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Elegant blouses & tops designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Pink"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pencil Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 18000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pencil skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pleated Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 22000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pleated skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "A-Line Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 25500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "A-Line skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Maxi Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 29500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Maxi skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Midi Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 33000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Midi skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wrap Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 37000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wrap skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Denim Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 40500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Denim skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "High-Waist Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 44500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "High-Waist skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Satin Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 48000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Satin skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Office Skirt",
+    "category": "Women's Clothing",
+    "subcategory": "Skirts",
+    "price": 52000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Office skirts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Navy",
+      "Beige"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wide-Leg Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 22000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wide-Leg trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Tailored Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 26000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Tailored trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Palazzo Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 30500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Palazzo trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Straight-Leg Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 34500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Straight-Leg trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "High-Waist Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 39000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "High-Waist trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Culotte Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 43000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Culotte trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blend Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 47500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Blend trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slim Fit Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 51500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slim Fit trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cargo Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 56000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cargo trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Office Trousers & Pant",
+    "category": "Women's Clothing",
+    "subcategory": "Trousers & Pants",
+    "price": 60000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Office trousers & pants designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wide-Leg Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 30000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wide-Leg jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Belted Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 36000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Belted jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Sleeveless Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 42000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Sleeveless jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Tailored Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 48500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Tailored jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 54500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 60500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wrap-Front Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 66500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wrap-Front jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 73000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Utility Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 79000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Utility jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Elegant Jumpsuits & Romper",
+    "category": "Women's Clothing",
+    "subcategory": "Jumpsuits & Rompers",
+    "price": 85000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Elegant jumpsuits & rompers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Wine",
+      "Emerald"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Oxford Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Oxford men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Derby Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 43500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Derby men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Monk-Strap Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 51500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Monk-Strap men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Loafer Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 60000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Loafer men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Brogue Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 68500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Brogue men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Suede Loafer Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 76500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Suede Loafer men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Lace-Up Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 85000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal Lace-Up men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Leather Slip-On Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 93500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Leather Slip-On men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Driving Shoe Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 101500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Driving Shoe men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Smart Casual Men's Shoe",
+    "category": "Footwear",
+    "subcategory": "Men's Shoes",
+    "price": 110000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Smart Casual men's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Court Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 28000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Court women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Block-Heel Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Block-Heel women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pointed-Toe Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 43000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pointed-Toe women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kitten-Heel Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kitten-Heel women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Ballet Flat Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 58000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Ballet Flat women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Mary Jane Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Mary Jane women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slingback Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 72500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slingback women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Heel Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 80000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening Heel women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wedge Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 87500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wedge women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Dress Pump Women's Shoe",
+    "category": "Footwear",
+    "subcategory": "Women's Shoes",
+    "price": 95000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Dress Pump women's shoes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Nude",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Low-Top Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 30000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Low-Top sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "High-Top Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 36500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "High-Top sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Retro Court Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 43500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Retro Court sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Leather Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 50000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Leather sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Running-Inspired Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 56500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Running-Inspired sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chunky Sole Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 63500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chunky Sole sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Canvas Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 70000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Canvas sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 76500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Slip-On Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 83500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Slip-On sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Colour-Block Sneaker",
+    "category": "Footwear",
+    "subcategory": "Sneakers",
+    "price": 90000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Colour-Block sneakers designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Black",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Leather Slide Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 18000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Leather Slide sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Comfort Sandal Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 22500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Comfort Sandal sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Strap Sandal Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 27500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Strap Sandal sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Flat Slide Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 32000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Flat Slide sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Two-Band Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 36500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Two-Band sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Crossover Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Crossover sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Buckle Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 46000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual Buckle sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Slide Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Slide sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Resort Sandal Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 55500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Resort Sandal sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Sandals & Slide",
+    "category": "Footwear",
+    "subcategory": "Sandals & Slides",
+    "price": 60000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday sandals & slides designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Structured Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 25000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Structured handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Top-Handle Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 33500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Top-Handle handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Shoulder Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Shoulder handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Crossbody Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 50000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Crossbody handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Quilted Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 58500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Quilted handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Mini Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 66500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Mini handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Tote Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 75000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday Tote handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Satchel Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 83500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Satchel handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Evening Clutch Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 91500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Evening Clutch handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Bucket Handbag",
+    "category": "Bags",
+    "subcategory": "Handbags",
+    "price": 100000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Bucket handbags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tan",
+      "Cream"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 28000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Laptop Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Laptop Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Compact Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 43000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Compact Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Weekender Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Weekender backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cabin Duffel Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 58000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cabin Duffel backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Travel Holdall Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Travel Holdall backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Utility Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 72500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Utility Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Canvas Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 80000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Canvas Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Work Backpack Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 87500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Work Backpack backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Overnight Bag Backpacks & Travel Bag",
+    "category": "Bags",
+    "subcategory": "Backpacks & Travel Bags",
+    "price": 95000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Overnight Bag backpacks & travel bags designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Leather Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 10000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Leather belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Reversible Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 13000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Reversible belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Buckle Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 15500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal Buckle belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Buckle Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 18500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual Buckle belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Leather Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 21000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured Leather belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Buckle Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 24000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Buckle belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Woven Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 26500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Woven belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Dress Belt Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 29500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Dress Belt belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Statement Buckle Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 32000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Statement Buckle belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Adjustable Belt",
+    "category": "Accessories",
+    "subcategory": "Belts",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Adjustable belts designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Analog Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 25000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Analog watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Dial Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Dial watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chronograph Style Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 46000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chronograph Style watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Dress Watch Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 56500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Dress Watch watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 67000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Mesh Strap Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 78000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Mesh Strap watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Leather Strap Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 88500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Leather Strap watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Stainless Bracelet Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 99000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Stainless Bracelet watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Sport Style Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 109500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Sport Style watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Modern Square Watche",
+    "category": "Accessories",
+    "subcategory": "Watches",
+    "price": 120000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Modern Square watches designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Silver",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Aviator Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 12000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Aviator sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wayfarer Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 15500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wayfarer sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Round Frame Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 19500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Round Frame sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Square Frame Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 23000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Square Frame sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cat-Eye Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 26500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cat-Eye sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Oversized Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 30500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Oversized sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Browline Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 34000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Browline sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Clubmaster Style Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 37500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Clubmaster Style sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Metal Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Metal sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Sunglasse",
+    "category": "Accessories",
+    "subcategory": "Sunglasses",
+    "price": 45000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic sunglasses designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Tortoise",
+      "Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Bifold Wallet Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 10000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Bifold Wallet wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Card Holder Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 13500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Card Holder wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Zip Wallet Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 16500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Zip Wallet wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Long Wallet Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 20000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Long Wallet wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Compact Purse Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 23500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Compact Purse wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Travel Wallet Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 26500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Travel Wallet wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Coin Pouch Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 30000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Coin Pouch wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Wallet Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 33500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Wallet wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Leather Card Case Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 36500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Leather Card Case wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Organizer Wallets & Small Leather Good",
+    "category": "Accessories",
+    "subcategory": "Wallets & Small Leather Goods",
+    "price": 40000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Organizer wallets & small leather goods designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Black",
+      "Brown",
+      "Tan"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pendant Necklace Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 12000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pendant Necklace jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chain Necklace Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 18000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chain Necklace jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Stud Earrings Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 24000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Stud Earrings jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Hoop Earrings Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 29500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Hoop Earrings jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cuff Bracelet Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cuff Bracelet jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Charm Bracelet Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Charm Bracelet jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Statement Ring Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 47500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Statement Ring jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Layered Necklace Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 53000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Layered Necklace jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Bangle Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 59000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Bangle jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Drop Earrings Jewellery",
+    "category": "Accessories",
+    "subcategory": "Jewellery",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Drop Earrings jewellery designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Gold",
+      "Silver",
+      "Rose Gold"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Embroidered Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Embroidered kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Minimal Detail Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 44500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Minimal Detail kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blend Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 54000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Blend kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Short-Sleeve Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 63500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Short-Sleeve kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Long-Sleeve Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 73000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Long-Sleeve kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Occasion Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 82000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium Occasion kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Two-Tone Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 91500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Two-Tone kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Casual Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 101000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Casual kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 110500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Kaftan",
+    "category": "Traditional Wear",
+    "subcategory": "Kaftans",
+    "price": 120000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured kaftans designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "White",
+      "Cream",
+      "Navy"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lace Occasion Set Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 45000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lace Occasion Set traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Boubou Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 58000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Boubou traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kaftan Dress Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 70500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kaftan Dress traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Two-Piece Occasion Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 83500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Two-Piece Occasion traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Embroidered Dress Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 96000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Embroidered Dress traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Modest Maxi Set Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 109000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Modest Maxi Set traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Chiffon Boubou Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 121500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Chiffon Boubou traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Formal Wrapper Set Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 134500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Formal Wrapper Set traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Two-Piece Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 147000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Two-Piece traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Occasion Tunic Set Traditional Women's Outfit",
+    "category": "Traditional Wear",
+    "subcategory": "Traditional Women's Outfits",
+    "price": 160000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Occasion Tunic Set traditional women's outfits designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Wine",
+      "Gold",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium French Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 35000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium French Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cord Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 51000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cord Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Guipure Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 67000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Guipure Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Beaded Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 83500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Beaded Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Sequined Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 99500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Sequined Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Embroidered Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 115500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Embroidered Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Floral Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 131500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Floral Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Soft Net Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 148000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Soft Net Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Wedding Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 164000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Wedding Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Classic Occasion Lace Lace & Occasion Fabric",
+    "category": "Fabrics",
+    "subcategory": "Lace & Occasion Fabrics",
+    "price": 180000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Classic Occasion Lace lace & occasion fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "Ivory",
+      "Gold",
+      "Wine"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Premium Cotton Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 12000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Premium Cotton cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Poplin Cotton Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 18000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Poplin Cotton cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Oxford Cotton Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 24000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Oxford Cotton cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Linen Blend Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 29500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Linen Blend cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Pure Linen Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 35500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Pure Linen cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Printed Cotton Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Printed Cotton cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Textured Cotton Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 47500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Textured Cotton cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Soft Voile Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 53000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Soft Voile cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lightweight Linen Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 59000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lightweight Linen cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Plain Weave Cotton & Linen Fabric",
+    "category": "Fabrics",
+    "subcategory": "Cotton & Linen Fabrics",
+    "price": 65000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Plain Weave cotton & linen fabrics designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [],
+    "colors": [
+      "White",
+      "Cream",
+      "Blue"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Boys' Smart Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 14000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Boys' Smart Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Girls' Party Dress Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 18500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Girls' Party Dress children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kids' Casual Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 23000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kids' Casual Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Boys' Shirt & Shorts Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 27500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Boys' Shirt & Shorts children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Girls' Floral Dress Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 32000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Girls' Floral Dress children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Children's Pajama Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 37000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Children's Pajama Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kids' Occasion Outfit Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kids' Occasion Outfit children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Boys' Chino Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 46000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Boys' Chino Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Girls' Tunic Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Girls' Tunic Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Unisex Lounge Set Children's Clothing",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Clothing",
+    "price": 55000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Unisex Lounge Set children's clothing designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Blue",
+      "Pink",
+      "White"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kids' School Shoe Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 12000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kids' School Shoe children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Girls' Dress Flat Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 15500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Girls' Dress Flat children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Boys' Loafer Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 19500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Boys' Loafer children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Children's Sneaker Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 23000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Children's Sneaker children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Kids' Sandal Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 26500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Kids' Sandal children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Velcro Casual Shoe Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 30500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Velcro Casual Shoe children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Party Shoe Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 34000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Party Shoe children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Everyday Slip-On Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 37500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Everyday Slip-On children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Canvas Shoe Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 41500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Canvas Shoe children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Comfort Slide Children's Footwear",
+    "category": "Kids' Fashion",
+    "subcategory": "Children's Footwear",
+    "price": 45000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Comfort Slide children's footwear designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Black",
+      "White",
+      "Brown"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Satin Pajama Set Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 16000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Satin Pajama Set sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Cotton Pajama Set Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 20500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Cotton Pajama Set sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lightweight Nightdress Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 24500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lightweight Nightdress sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Lounge Robe Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 29000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Lounge Robe sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Soft Sleep Set Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 33500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Soft Sleep Set sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Button-Front Nightwear Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 37500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Button-Front Nightwear sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Short Lounge Set Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 42000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Short Lounge Set sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Long Lounge Set Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 46500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Long Lounge Set sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Relaxed Sleep Shirt Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 50500,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Relaxed Sleep Shirt sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  },
+  {
+    "name": "Comfort Nightdress Sleepwear & Robe",
+    "category": "Intimates & Loungewear",
+    "subcategory": "Sleepwear & Robes",
+    "price": 55000,
+    "originalPrice": 0,
+    "img": "",
+    "description": "Comfort Nightdress sleepwear & robes designed for a polished, versatile wardrobe. Confirm fabric, fit, available sizes and finishing details before publishing.",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      "Pink",
+      "Navy",
+      "Grey"
+    ],
+    "stock_qty": 0,
+    "is_featured": false,
+    "is_new_arrival": false,
+    "image_source_url": "",
+    "image_attribution": ""
+  }
+]

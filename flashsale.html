@@ -1,0 +1,1079 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <meta name="theme-color" content="#4d231c">
+    <link rel="canonical" href="https://delawengineering.netlify.app/flashsale.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE LAW Engineering Flash Sale Hub &amp; Live Timer Studio</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Manage and shop live DE LAW Engineering Flash Sales across all engineering services, categories, and portal sections with instant countdown timers and multi-page targeting.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .fs-panel {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+        }
+        .fs-tab-btn.active {
+            background: #0f172a;
+            color: #ffffff;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+        }
+        .fs-cat-pill.active {
+            background: #dc2626;
+            color: #ffffff;
+            border-color: #dc2626;
+        }
+        .fs-input {
+            width: 100%;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.65rem;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #0f172a;
+        }
+        .fs-input:focus {
+            outline: none;
+            border-color: #10b981;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
+        }
+        .fs-card-studio {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 1rem;
+            padding: 0.85rem;
+            margin-top: 0.85rem;
+        }
+        .fs-toast {
+            position: fixed;
+            bottom: 1.75rem;
+            right: 1.75rem;
+            z-index: 9999;
+            transform: translateY(140%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .fs-toast.show { transform: translateY(0); }
+        input[type="checkbox"] {
+            width: 15px;
+            height: 15px;
+            accent-color: #10b981;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-slate-50 antialiased text-slate-900">
+
+    <!-- ======= HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800 hover:bg-emerald-50 hover:text-emerald-600 transition" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center gap-2.5 no-underline"><span class="delaw-logo-frame h-10 px-1.5"><img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><span class="hidden sm:block text-xs font-extrabold tracking-tight text-[#10243A] leading-tight">DE LAW ELECTRICAL<br><span class="text-[#F28C28] text-[10px]">ENGINEERING SERVICES</span></span></a>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-5 text-[11px] font-black uppercase tracking-widest text-slate-500">
+                    <a href="index.html" class="hover:text-emerald-600 transition">Home</a>
+                    <a href="shop.html" class="hover:text-emerald-600 transition">Catalog</a>
+                    <a href="flashsale.html" class="text-rose-600 border-b-2 border-rose-600 pb-1 flex items-center gap-1.5">
+                        <i class="fas fa-bolt"></i><span>Flash Sale</span>
+                    </a>
+                    <a href="price-effects.html" class="text-emerald-600 hover:text-emerald-700 transition inline-flex items-center gap-1"><i class="fas fa-coins"></i>Price Effects</a>
+                    <a href="campaigns.html" class="text-amber-600 hover:text-amber-700 transition inline-flex items-center gap-1"><i class="fas fa-bullhorn"></i>Campaigns</a>
+                    <a href="advertisements.html" class="text-blue-600 hover:text-blue-700 transition inline-flex items-center gap-1"><i class="fas fa-cube"></i>3D Ads</a>
+                    <a href="banners.html" class="text-teal-700 hover:text-teal-800 transition inline-flex items-center gap-1"><i class="fas fa-images"></i>Banners</a>
+                    <a href="sales-funnel.html" class="text-emerald-700 hover:text-emerald-800 transition inline-flex items-center gap-1"><i class="fas fa-filter"></i>Funnels</a>
+                    <a href="order-tracking.html" class="hover:text-emerald-600 transition">Track Order</a>
+                    <a href="admin-orders.html" class="hover:text-amber-600 transition">Admin Orders</a>
+                    <a href="Ai-Ask.html" class="text-teal-700 hover:text-teal-800 transition">Fault Desk</a>
+                    <a href="cart.html" class="hover:text-emerald-600 transition">Cart</a>
+                    <a href="contact.html" class="hover:text-emerald-600 transition">Support</a>
+                </nav>
+
+                <div class="flex items-center gap-3 md:gap-5">
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-100 p-1 rounded-full border border-slate-200">
+                        <button type="button" data-currency-set="NGN" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#8358;</button>
+                        <button type="button" data-currency-set="USD" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">$</button>
+                        <button type="button" data-currency-set="PI" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#960;</button>
+                    </div>
+                    <a href="auth.html" data-auth-link class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950 text-white text-[10px] font-black uppercase tracking-widest hover:bg-emerald-600 transition whitespace-nowrap">
+                        <i class="fas fa-user-circle"></i><span>Sign in</span>
+                    </a>
+                    <a href="cart.html" class="relative flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 transition" aria-label="View Cart">
+                        <i class="far fa-shopping-bag text-lg text-slate-900"></i>
+                        <span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-emerald-600 text-white text-[9px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 text-xs font-black uppercase tracking-widest text-slate-600">
+            <a href="index.html" class="block py-1.5 hover:text-emerald-600">Home</a>
+            <a href="shop.html" class="block py-1.5 hover:text-emerald-600">Catalog</a>
+            <a href="flashsale.html" class="block py-1.5 text-rose-600">Flash Sale</a>
+            <a href="price-effects.html" class="block py-1.5 text-emerald-600">Price Effects</a>
+            <a href="campaigns.html" class="block py-1.5 text-amber-600">Campaigns</a>
+            <a href="banners.html" class="block py-1.5 text-teal-700">Banner Studio</a>
+            <a href="advertisements.html" class="block py-1.5 text-blue-600">3D Ads</a>
+            <a href="sales-funnel.html" class="block py-1.5 text-emerald-700">Sales Funnels</a>
+            <a href="order-tracking.html" class="block py-1.5 hover:text-emerald-600">Track Order</a>
+            <a href="admin-orders.html" class="block py-1.5 hover:text-amber-600">Admin Orders</a>
+            <a href="partner-with-horlars-fashion-home.html" class="block py-1.5 text-emerald-700 font-black">Contractors &amp; B2B</a>
+            <a href="Ai-Ask.html" class="block py-1.5 text-teal-700 font-black">Fault Desk</a>
+            <a href="cart.html" class="block py-1.5 hover:text-emerald-600">Cart</a>
+            <a href="checkout.html" class="block py-1.5 hover:text-emerald-600">Checkout</a>
+            <a href="contact.html" class="block py-1.5 hover:text-emerald-600">Support</a>
+            <a href="auth.html" data-auth-link class="block py-1.5 text-slate-950">Account</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO BANNER ======= -->
+    <section class="bg-gradient-to-br from-slate-950 via-[#4d231c] to-rose-950 text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-rose-500/20 border border-rose-400/40 text-rose-200 px-3.5 py-1.5 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+                        <span class="w-2 h-2 rounded-full bg-rose-400 animate-ping"></span>
+                        <span>Instant Effect Sync &bull; Live Across Selected Pages</span>
+                    </div>
+                    <h1 class="text-3xl md:text-5xl font-black tracking-tight leading-tight mb-4">
+                        DE LAW Engineering <span class="text-amber-400">Flash Sale</span> Center
+                    </h1>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                        Configure instant flash sale timers, templates, and discounts on any product card, category, or storefront section. Updates take immediate effect across your chosen webpages.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 min-w-[290px]">
+                    <div class="text-[10px] font-black uppercase tracking-widest text-amber-300 mb-2">Global Flash Countdown</div>
+                    <div id="hero-global-countdown" class="text-3xl font-black tracking-tight tabular-nums text-white mb-4">00:00:00</div>
+                    <div class="grid grid-cols-3 gap-2 text-center">
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-active-products" class="text-lg font-black text-emerald-400">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Products</div>
+                        </div>
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-active-cats" class="text-lg font-black text-amber-300">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Categories</div>
+                        </div>
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-active-pages" class="text-lg font-black text-rose-300">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Pages</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="fs-admin-studio" class="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-10">
+
+        <!-- ======= UPCOMING FUTURE PRODUCTS PIPELINE ======= -->
+        <div id="kedi-upcoming-bar"></div>
+
+        <!-- ======= MODE BAR & NAVIGATION TABS ======= -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="setStudioTab('all')" data-tab="all" class="fs-tab-btn active px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider transition">All Flash Systems</button>
+                <button type="button" onclick="setStudioTab('products')" data-tab="products" class="fs-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">All Products</button>
+                <button type="button" onclick="setStudioTab('categories')" data-tab="categories" class="fs-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Categories</button>
+                <button type="button" onclick="setStudioTab('sections')" data-tab="sections" class="fs-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Sections</button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <label class="inline-flex items-center gap-2 bg-slate-100 px-3.5 py-2 rounded-xl cursor-pointer select-none">
+                    <input id="toggle-studio-controls" type="checkbox" checked onchange="toggleStudioControls(this.checked)">
+                    <span class="text-xs font-black uppercase tracking-wider text-slate-800">Card Settings &amp; Timer Studio</span>
+                </label>
+                <button type="button" onclick="resetFlashSaleDefaults()" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 hover:bg-slate-100 transition">
+                    <i class="fas fa-undo mr-1"></i> Reset Defaults
+                </button>
+            </div>
+        </div>
+
+        <!-- ======= GLOBAL FLASH SALE CAMPAIGN + CHOSEN WEBPAGES ======= -->
+        <section class="fs-panel p-6 md:p-8 shadow-sm">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-rose-600">Master Campaign Template</span>
+                    <h2 class="text-2xl font-black text-slate-950 mt-1">Global Flash Sale &amp; Chosen Webpages</h2>
+                    <p class="text-xs text-slate-500 mt-1">Select which webpages display instant flash sales, configure the default timer template, or apply a flash sale across every product at once.</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 cursor-pointer">
+                        <input id="global-enabled" type="checkbox" onchange="updateGlobalSettings()">
+                        <span class="text-xs font-black text-emerald-900">Flash System Active</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-rose-50 border border-rose-200 cursor-pointer">
+                        <input id="global-apply-all" type="checkbox" onchange="updateGlobalSettings()">
+                        <span class="text-xs font-black text-rose-900">Apply to ALL Products</span>
+                    </label>
+                    <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-amber-50 border border-amber-200 cursor-pointer">
+                        <input id="global-banner-enabled" type="checkbox" onchange="updateGlobalSettings()">
+                        <span class="text-xs font-black text-amber-900">Show Top Promo Bar</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-6">
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Campaign Label</label>
+                        <input id="global-label" type="text" class="fs-input" placeholder="ENGINEERING SERVICE OFFER" onchange="updateGlobalSettings()">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Default Discount (%)</label>
+                        <input id="global-discount" type="number" min="1" max="90" class="fs-input" onchange="updateGlobalSettings()">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Timer Template Style</label>
+                        <select id="global-template" class="fs-input" onchange="updateGlobalSettings()">
+                            <option value="crimson-flash">Crimson Flash Pulse</option>
+                            <option value="neon-pulse">Emerald Neon Telemetry</option>
+                            <option value="amber-gold">Royal Gold VIP Strip</option>
+                            <option value="minimal-badge">Minimal Clean Pill</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Countdown Preset</label>
+                        <select id="global-duration" class="fs-input" onchange="applyGlobalDurationPreset(this.value)">
+                            <option value="custom">Keep Current / Custom</option>
+                            <option value="1800000">30 Minutes Flash</option>
+                            <option value="3600000">1 Hour Lightning</option>
+                            <option value="21600000">6 Hours Deal</option>
+                            <option value="43200000">12 Hours Window</option>
+                            <option value="86400000">24 Hours Daily Drop</option>
+                            <option value="259200000">3 Days Weekend Sale</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Exact End Date/Time</label>
+                        <input id="global-end-dt" type="datetime-local" class="fs-input" onchange="updateGlobalEndDate()">
+                    </div>
+                    <div class="flex items-end pb-1">
+                        <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                            <input id="global-auto-loop" type="checkbox" onchange="updateGlobalSettings()">
+                            <span>Auto-restart timer when 00:00</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-4 border border-slate-200">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-[10px] font-black uppercase tracking-widest text-slate-600">Chosen Webpages (Instant Effect)</span>
+                        <div class="flex gap-2">
+                            <button type="button" onclick="selectAllGlobalPages(true)" class="text-[10px] font-black text-emerald-700 hover:underline">All</button>
+                            <button type="button" onclick="selectAllGlobalPages(false)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                        </div>
+                    </div>
+                    <div id="global-pages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-slate-700"></div>
+                </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-slate-100">
+                <div class="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Live Master Timer Template Preview</div>
+                <div id="global-template-preview"></div>
+            </div>
+        </section>
+
+        <!-- ======= SECTION MANAGER (STOREFRONT SECTIONS) ======= -->
+        <section id="tab-panel-sections" class="space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-emerald-600">Section Templates</span>
+                    <h2 class="text-2xl font-black text-slate-950">Storefront Sections Flash Sale Control</h2>
+                    <p class="text-xs text-slate-500">Attach flash sale countdown timers and templates to entire sections across your chosen webpages.</p>
+                </div>
+            </div>
+            <div id="fs-sections-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </section>
+
+        <!-- ======= CATEGORY MANAGER (ALL CATEGORIES + SETTINGS) ======= -->
+        <section id="tab-panel-categories" class="space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-600">Category Flash Rules</span>
+                    <h2 class="text-2xl font-black text-slate-950">All Categories &amp; Per-Category Timer Templates</h2>
+                    <p class="text-xs text-slate-500">Enable a category-wide flash sale timer template or filter products directly by category.</p>
+                </div>
+                <div class="flex gap-2">
+                    <button type="button" onclick="bulkToggleCategories(true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider hover:bg-emerald-700 transition">Activate All Categories</button>
+                    <button type="button" onclick="bulkToggleCategories(false)" class="px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-[10px] font-black uppercase tracking-wider hover:bg-slate-300 transition">Pause Categories</button>
+                </div>
+            </div>
+            <div id="fs-categories-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- ======= ALL PRODUCTS FLASH SALE GRID (PER-CARD TIMER + SETTINGS) ======= -->
+        <section id="tab-panel-products" class="space-y-6">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-rose-600">Complete Catalog</span>
+                    <h2 class="text-2xl font-black text-slate-950">All Flash Sale Products</h2>
+                    <p class="text-xs text-slate-500">Every DE LAW Engineering product card includes its own live countdown timer, discount setting, template picker, and target webpage controls.</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <input id="fs-search" type="text" placeholder="Search product or category..." oninput="renderProductsSection()" class="bg-white border border-slate-200 rounded-xl px-4 py-2 text-xs font-semibold w-56 focus:outline-none focus:border-emerald-500">
+                    <select id="fs-status-filter" onchange="renderProductsSection()" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                        <option value="all">All Products</option>
+                        <option value="active">Active Flash Sale Only</option>
+                        <option value="upcoming">Upcoming Future Products</option>
+                        <option value="regular">Regular Price Only</option>
+                    </select>
+                    <button type="button" onclick="bulkApplyToFiltered(true)" class="px-3.5 py-2 rounded-xl bg-rose-600 text-white text-[10px] font-black uppercase tracking-wider hover:bg-rose-700 transition">Enable Filtered</button>
+                    <button type="button" onclick="bulkApplyToFiltered(false)" class="px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-[10px] font-black uppercase tracking-wider hover:bg-slate-300 transition">Clear Filtered</button>
+                </div>
+            </div>
+
+            <div id="fs-category-filter-pills" class="flex items-center gap-2 overflow-x-auto pb-2"></div>
+
+            <div id="fs-products-count" class="text-xs font-black uppercase tracking-widest text-slate-400">Loading products...</div>
+
+            <div id="fs-products-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </section>
+
+    </main>
+
+    <!-- ======= LIVE LOCATION, CONSULTANT ON DUTY & INTERACTIVE MAP (BEFORE FOOTER) ======= -->
+    <section id="kedi-location-map-section"></section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="bg-slate-950 text-white py-14 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5 mb-1"><span class="delaw-logo-frame-dark h-10 px-2"><img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><h4 class="text-base font-extrabold tracking-tight text-white">DE LAW ENGINEERING</h4></div>
+                <p class="text-[10px] text-slate-400 uppercase tracking-[0.25em]">Engineering Service Offer Hub &bull; Multi-Currency Economy &bull; Instant Storefront Sync</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="index.html" class="hover:text-emerald-400 transition">Home</a>
+                <a href="shop.html" class="hover:text-emerald-400 transition">Catalog</a>
+                <a href="flashsale.html" class="text-rose-400">Flash Sale</a>
+                <a href="cart.html" class="hover:text-emerald-400 transition">Cart</a>
+                <a href="checkout.html" class="hover:text-emerald-400 transition">Checkout</a>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="privacy-policy.html" class="hover:text-emerald-400 transition">Privacy Policy</a>
+                <a href="cookie-policy.html" class="hover:text-emerald-400 transition">Cookie Policy</a>
+                <a href="shipping-policy.html" class="hover:text-emerald-400 transition">Shipping Policy</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Refund Policy</a>
+                <a href="terms-and-licensing.html" class="hover:text-emerald-400 transition">Terms &amp; Licenses</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Return & Refund Policy</a>
+            </div>
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest">&copy; 2026 DE LAW Electrical & Rewinding Engineering Services. All Rights Reserved.</p>
+        </div>
+    
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-stone-400">Website developed by <a href="jude-intellisoft.html" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- Instant Effect Toast -->
+    <div id="fs-toast" class="fs-toast bg-slate-950 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-emerald-500/30 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center text-sm"><i class="fas fa-bolt"></i></div>
+        <div>
+            <div class="text-xs font-black text-emerald-400 uppercase tracking-wider">Instant Effect Applied</div>
+            <div id="fs-toast-msg" class="text-xs text-slate-200 font-semibold">Changes synced across chosen webpages.</div>
+        </div>
+    </div>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/product-manager-engine.js"></script>
+    <script defer src="assets/js/upcoming-product-bar.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/flashsale-engine.js"></script>
+    <script defer src="assets/js/price-effect-engine.js"></script>
+<script defer src="assets/js/campaign-engine.js"></script>
+    <script defer src="assets/js/ad-campaign-engine.js"></script>
+    <script defer src="assets/js/banner-engine.js"></script>
+    <script defer src="assets/js/faq-engine.js"></script>
+    <script defer src="assets/js/cookie-consent.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/mobile-wa.js"></script>
+
+    <script>
+        let currentStudioTab = 'all';
+        let activeProductCat = 'All';
+        let studioControlsVisible = true;
+        let _toastTimer = null;
+
+        function esc(v) {
+            return String(v ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function resolveImg(raw) {
+            const s = String(raw || '').trim();
+            if (!s || s.endsWith('/')) return 'public/assets/aistudio/inverter__4__1f0b6220.jpg';
+            if (/^https?:\/\//i.test(s) || s.startsWith('data:') || s.includes('/')) return s;
+            return 'public/assets/aistudio/' + s;
+        }
+
+        function fmtPrice(ngn) {
+            const val = Number(ngn) || 0;
+            if (window.CurrencyManager && typeof window.CurrencyManager.format === 'function') {
+                return window.CurrencyManager.format(val);
+            }
+            return '\u20A6' + val.toLocaleString();
+        }
+
+        function toLocalDatetimeInput(ms) {
+            const d = new Date(Number(ms) || (Date.now() + 86400000));
+            const pad = n => String(n).padStart(2, '0');
+            return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+        }
+
+        function showFsToast(message) {
+            const toast = document.getElementById('fs-toast');
+            const msgEl = document.getElementById('fs-toast-msg');
+            if (!toast || !msgEl) return;
+            msgEl.textContent = message;
+            toast.classList.add('show');
+            clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        function setStudioTab(tab) {
+            currentStudioTab = tab;
+            document.querySelectorAll('.fs-tab-btn').forEach(btn => {
+                const isActive = btn.getAttribute('data-tab') === tab;
+                btn.classList.toggle('active', isActive);
+                btn.classList.toggle('text-slate-600', !isActive);
+            });
+            const secEl = document.getElementById('tab-panel-sections');
+            const catEl = document.getElementById('tab-panel-categories');
+            const prodEl = document.getElementById('tab-panel-products');
+            if (secEl) secEl.style.display = (tab === 'all' || tab === 'sections') ? '' : 'none';
+            if (catEl) catEl.style.display = (tab === 'all' || tab === 'categories') ? '' : 'none';
+            if (prodEl) prodEl.style.display = (tab === 'all' || tab === 'products') ? '' : 'none';
+        }
+
+        function toggleStudioControls(checked) {
+            studioControlsVisible = !!checked;
+            renderAll();
+        }
+
+        function renderGlobalForm() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const g = cfg.global;
+
+            document.getElementById('global-enabled').checked = g.enabled !== false;
+            document.getElementById('global-apply-all').checked = !!g.applyAll;
+            document.getElementById('global-banner-enabled').checked = g.bannerEnabled !== false;
+            document.getElementById('global-label').value = g.label || 'ENGINEERING SERVICE OFFER';
+            document.getElementById('global-discount').value = Number(g.discountPct) || 20;
+            document.getElementById('global-template').value = g.template || 'crimson-flash';
+            document.getElementById('global-end-dt').value = toLocalDatetimeInput(g.endAt);
+            document.getElementById('global-auto-loop').checked = g.autoLoop !== false;
+
+            const activePages = Array.isArray(g.pages) ? g.pages : fs.ALL_PAGE_IDS;
+            document.getElementById('global-pages-grid').innerHTML = fs.TARGET_PAGES.map(pg => `
+                <label class="flex items-center gap-2 bg-white px-3 py-2 rounded-xl border border-slate-200 cursor-pointer hover:border-emerald-400 transition">
+                    <input type="checkbox" class="global-page-cb" value="${esc(pg.id)}" ${activePages.includes(pg.id) ? 'checked' : ''} onchange="updateGlobalSettings()">
+                    <span class="truncate">${esc(pg.label)}</span>
+                </label>
+            `).join('');
+
+            const previewOffer = {
+                active: true,
+                label: g.label || 'ENGINEERING SERVICE OFFER',
+                discountPct: Number(g.discountPct) || 20,
+                template: g.template || 'crimson-flash',
+                endAt: g.endAt || (Date.now() + 86400000)
+            };
+            document.getElementById('global-template-preview').innerHTML = fs.buildTimerWidgetHtml(previewOffer, 'banner');
+        }
+
+        function updateGlobalSettings() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const selectedPages = Array.from(document.querySelectorAll('.global-page-cb:checked')).map(cb => cb.value);
+
+            cfg.global.enabled = document.getElementById('global-enabled').checked;
+            cfg.global.applyAll = document.getElementById('global-apply-all').checked;
+            cfg.global.bannerEnabled = document.getElementById('global-banner-enabled').checked;
+            cfg.global.label = document.getElementById('global-label').value.trim() || 'ENGINEERING SERVICE OFFER';
+            cfg.global.discountPct = Math.max(1, Math.min(90, Number(document.getElementById('global-discount').value) || 20));
+            cfg.global.template = document.getElementById('global-template').value;
+            cfg.global.autoLoop = document.getElementById('global-auto-loop').checked;
+            cfg.global.pages = selectedPages;
+
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(`Updated global flash sale across ${selectedPages.length} webpage(s).`);
+        }
+
+        function applyGlobalDurationPreset(msStr) {
+            if (!msStr || msStr === 'custom') return;
+            const ms = Number(msStr);
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            cfg.global.durationMs = ms;
+            cfg.global.endAt = Date.now() + ms;
+            fs.saveConfig(cfg);
+            document.getElementById('global-duration').value = 'custom';
+            renderAll();
+            showFsToast('Global flash countdown timer updated!');
+        }
+
+        function updateGlobalEndDate() {
+            const val = document.getElementById('global-end-dt').value;
+            if (!val) return;
+            const ts = new Date(val).getTime();
+            if (!isNaN(ts)) {
+                const fs = window.KediFlashSale;
+                const cfg = fs.getConfig();
+                cfg.global.endAt = ts;
+                cfg.global.durationMs = Math.max(60000, ts - Date.now());
+                fs.saveConfig(cfg);
+                renderAll();
+                showFsToast('Custom flash sale end time saved!');
+            }
+        }
+
+        function selectAllGlobalPages(flag) {
+            document.querySelectorAll('.global-page-cb').forEach(cb => { cb.checked = flag; });
+            updateGlobalSettings();
+        }
+
+        function buildPageCheckboxes(prefix, itemKey, selectedPages, handlerFn) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const pages = Array.isArray(selectedPages) ? selectedPages : cfg.global.pages;
+            return fs.TARGET_PAGES.map(pg => `
+                <label class="flex items-center gap-1.5 text-[10px] font-semibold text-slate-600 cursor-pointer">
+                    <input type="checkbox" data-page-target="${esc(prefix)}-${esc(itemKey)}" value="${esc(pg.id)}" ${pages.includes(pg.id) ? 'checked' : ''} onchange="${handlerFn}('${esc(itemKey)}')">
+                    <span class="truncate">${esc(pg.id.replace('.html', ''))}</span>
+                </label>
+            `).join('');
+        }
+
+        function renderSectionsManager() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const grid = document.getElementById('fs-sections-grid');
+            if (!grid) return;
+
+            grid.innerHTML = fs.STOREFRONT_SECTIONS.map(sec => {
+                const existing = cfg.sections[sec.id] || {};
+                const enabled = existing.enabled === true;
+                const discountPct = Number(existing.discountPct) || 15;
+                const label = existing.label || sec.name.toUpperCase();
+                const template = existing.template || 'crimson-flash';
+                const durationMs = Number(existing.durationMs) || 86400000;
+                const endAt = Number(existing.endAt) || (Date.now() + durationMs);
+                const pages = Array.isArray(existing.pages) ? existing.pages : cfg.global.pages;
+                const offer = fs.getSectionOffer(sec.id, 'flashsale.html') || (enabled ? {
+                    active: true, label, discountPct, template, endAt
+                } : null);
+
+                return `
+                    <div class="fs-panel p-6 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-3 mb-3">
+                                <div>
+                                    <span class="text-[9px] font-black uppercase tracking-widest ${enabled ? 'text-emerald-600' : 'text-slate-400'}">${enabled ? 'Active Section Flash Sale' : 'Section Inactive'}</span>
+                                    <h3 class="text-lg font-black text-slate-950 mt-0.5">${esc(sec.name)}</h3>
+                                    <p class="text-xs text-slate-500 mt-1">${esc(sec.desc)}</p>
+                                </div>
+                                <label class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full ${enabled ? 'bg-emerald-100 text-emerald-900' : 'bg-slate-100 text-slate-600'} text-[10px] font-black uppercase cursor-pointer">
+                                    <input id="sec-en-${esc(sec.id)}" type="checkbox" ${enabled ? 'checked' : ''} onchange="saveSectionRule('${esc(sec.id)}')">
+                                    <span>${enabled ? 'ON' : 'OFF'}</span>
+                                </label>
+                            </div>
+
+                            ${offer ? fs.buildTimerWidgetHtml(offer, 'banner') : '<div class="text-[11px] font-bold text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl p-3 mb-3">Enable toggle ON to inject a live section timer on chosen webpages.</div>'}
+
+                            ${studioControlsVisible ? `
+                            <div class="fs-card-studio">
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 mb-3">
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Discount %</label>
+                                        <input id="sec-pct-${esc(sec.id)}" type="number" min="1" max="90" value="${discountPct}" class="fs-input" onchange="saveSectionRule('${esc(sec.id)}')">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Hours Timer</label>
+                                        <input id="sec-hrs-${esc(sec.id)}" type="number" min="1" max="720" value="${Math.max(1, Math.round(durationMs / 3600000))}" class="fs-input" onchange="saveSectionRule('${esc(sec.id)}', true)">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Template</label>
+                                        <select id="sec-tpl-${esc(sec.id)}" class="fs-input" onchange="saveSectionRule('${esc(sec.id)}')">
+                                            ${fs.TIMER_TEMPLATES.map(t => `<option value="${t.id}" ${t.id === template ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Badge Text</label>
+                                        <input id="sec-lbl-${esc(sec.id)}" type="text" value="${esc(label)}" class="fs-input" onchange="saveSectionRule('${esc(sec.id)}')">
+                                    </div>
+                                </div>
+                                <div class="text-[9px] font-black uppercase tracking-wider text-slate-500 mb-1.5">Target Chosen Webpages:</div>
+                                <div class="grid grid-cols-2 sm:grid-cols-4 gap-1.5">
+                                    ${buildPageCheckboxes('sec', sec.id, pages, 'saveSectionRule')}
+                                </div>
+                            </div>` : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveSectionRule(sectionId, resetTimer) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const prev = cfg.sections[sectionId] || {};
+
+            const enabled = document.getElementById(`sec-en-${sectionId}`)?.checked ?? !!prev.enabled;
+            const discountPct = Number(document.getElementById(`sec-pct-${sectionId}`)?.value) || prev.discountPct || 15;
+            const hrs = Number(document.getElementById(`sec-hrs-${sectionId}`)?.value) || 24;
+            const durationMs = hrs * 3600000;
+            const template = document.getElementById(`sec-tpl-${sectionId}`)?.value || prev.template || 'crimson-flash';
+            const label = document.getElementById(`sec-lbl-${sectionId}`)?.value.trim() || prev.label || 'SECTION FLASH';
+            const cbs = document.querySelectorAll(`input[data-page-target="sec-${sectionId}"]:checked`);
+            const pages = cbs.length || document.querySelectorAll(`input[data-page-target="sec-${sectionId}"]`).length
+                ? Array.from(cbs).map(c => c.value)
+                : (prev.pages || cfg.global.pages);
+
+            cfg.sections[sectionId] = {
+                enabled,
+                discountPct: Math.max(1, Math.min(90, discountPct)),
+                durationMs,
+                endAt: (resetTimer || !prev.endAt) ? (Date.now() + durationMs) : prev.endAt,
+                autoLoop: true,
+                template,
+                label,
+                pages
+            };
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(`Section "${sectionId}" updated instantly.`);
+        }
+
+        function renderCategoriesManager() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const grid = document.getElementById('fs-categories-grid');
+            if (!grid) return;
+
+            const products = typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const cats = [...new Set(products.map(p => p.category))];
+
+            grid.innerHTML = cats.map(cat => {
+                const count = products.filter(p => p.category === cat).length;
+                const safeKey = cat.replace(/[^a-zA-Z0-9_-]/g, '_');
+                const existing = cfg.categories[cat] || {};
+                const enabled = existing.enabled === true;
+                const discountPct = Number(existing.discountPct) || 15;
+                const label = existing.label || (cat.split('&')[0].trim().toUpperCase() + ' FLASH');
+                const template = existing.template || 'neon-pulse';
+                const durationMs = Number(existing.durationMs) || 86400000;
+                const endAt = Number(existing.endAt) || (Date.now() + durationMs);
+                const pages = Array.isArray(existing.pages) ? existing.pages : cfg.global.pages;
+                const offer = enabled ? { active: true, label, discountPct, template, endAt } : null;
+
+                return `
+                    <div class="fs-panel p-5 shadow-sm flex flex-col justify-between" data-cat-name="${esc(cat)}">
+                        <div>
+                            <div class="flex items-start justify-between gap-2 mb-3">
+                                <div>
+                                    <span class="text-[9px] font-black uppercase tracking-widest text-emerald-600">${count} Products</span>
+                                    <h3 class="text-base font-black text-slate-950">${esc(cat)}</h3>
+                                </div>
+                                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full ${enabled ? 'bg-rose-600 text-white' : 'bg-slate-100 text-slate-600'} text-[10px] font-black uppercase cursor-pointer">
+                                    <input id="cat-en-${safeKey}" type="checkbox" ${enabled ? 'checked' : ''} onchange="saveCategoryRule('${esc(cat)}','${safeKey}')">
+                                    <span>${enabled ? 'ON' : 'OFF'}</span>
+                                </label>
+                            </div>
+
+                            ${offer ? fs.buildTimerWidgetHtml(offer, 'card') : '<div class="text-[11px] font-bold text-slate-400 bg-slate-50 border border-dashed border-slate-200 rounded-xl px-3 py-2 mb-3">Category timer inactive</div>'}
+
+                            ${studioControlsVisible ? `
+                            <div class="fs-card-studio">
+                                <div class="grid grid-cols-2 gap-2 mb-2.5">
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Discount %</label>
+                                        <input id="cat-pct-${safeKey}" type="number" min="1" max="90" value="${discountPct}" class="fs-input" onchange="saveCategoryRule('${esc(cat)}','${safeKey}')">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Timer (Hours)</label>
+                                        <input id="cat-hrs-${safeKey}" type="number" min="1" max="720" value="${Math.max(1, Math.round(durationMs / 3600000))}" class="fs-input" onchange="saveCategoryRule('${esc(cat)}','${safeKey}',true)">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Template</label>
+                                        <select id="cat-tpl-${safeKey}" class="fs-input" onchange="saveCategoryRule('${esc(cat)}','${safeKey}')">
+                                            ${fs.TIMER_TEMPLATES.map(t => `<option value="${t.id}" ${t.id === template ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Badge Label</label>
+                                        <input id="cat-lbl-${safeKey}" type="text" value="${esc(label)}" class="fs-input" onchange="saveCategoryRule('${esc(cat)}','${safeKey}')">
+                                    </div>
+                                </div>
+                                <div class="text-[9px] font-black uppercase tracking-wider text-slate-500 mb-1">Chosen Pages:</div>
+                                <div class="grid grid-cols-2 gap-1 mb-2">
+                                    ${fs.TARGET_PAGES.map(pg => `
+                                        <label class="flex items-center gap-1.5 text-[10px] font-semibold text-slate-600 cursor-pointer">
+                                            <input type="checkbox" data-cat-page="${safeKey}" value="${esc(pg.id)}" ${pages.includes(pg.id) ? 'checked' : ''} onchange="saveCategoryRule('${esc(cat)}','${safeKey}')">
+                                            <span class="truncate">${esc(pg.id.replace('.html', ''))}</span>
+                                        </label>
+                                    `).join('')}
+                                </div>
+                            </div>` : ''}
+                        </div>
+
+                        <button type="button" onclick="jumpToCategoryProducts('${esc(cat)}')" class="mt-3 w-full py-2 rounded-xl bg-slate-900 text-white text-[10px] font-black uppercase tracking-widest hover:bg-emerald-600 transition">
+                            View ${count} Products in ${esc(cat)} &rarr;
+                        </button>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveCategoryRule(catName, safeKey, resetTimer) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const prev = cfg.categories[catName] || {};
+
+            const enabled = document.getElementById(`cat-en-${safeKey}`)?.checked ?? !!prev.enabled;
+            const discountPct = Number(document.getElementById(`cat-pct-${safeKey}`)?.value) || prev.discountPct || 15;
+            const hrs = Number(document.getElementById(`cat-hrs-${safeKey}`)?.value) || 24;
+            const durationMs = hrs * 3600000;
+            const template = document.getElementById(`cat-tpl-${safeKey}`)?.value || prev.template || 'neon-pulse';
+            const label = document.getElementById(`cat-lbl-${safeKey}`)?.value.trim() || prev.label || (catName + ' FLASH');
+            const allBoxes = document.querySelectorAll(`input[data-cat-page="${safeKey}"]`);
+            const checkedBoxes = document.querySelectorAll(`input[data-cat-page="${safeKey}"]:checked`);
+            const pages = allBoxes.length ? Array.from(checkedBoxes).map(c => c.value) : (prev.pages || cfg.global.pages);
+
+            cfg.categories[catName] = {
+                enabled,
+                discountPct: Math.max(1, Math.min(90, discountPct)),
+                durationMs,
+                endAt: (resetTimer || !prev.endAt) ? (Date.now() + durationMs) : prev.endAt,
+                autoLoop: true,
+                template,
+                label,
+                pages
+            };
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(`Category "${catName}" flash settings applied.`);
+        }
+
+        function bulkToggleCategories(enableFlag) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const cats = [...new Set((typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || [])).map(p => p.category))];
+            cats.forEach(cat => {
+                const prev = cfg.categories[cat] || {};
+                cfg.categories[cat] = {
+                    enabled: enableFlag,
+                    discountPct: prev.discountPct || cfg.global.discountPct || 15,
+                    durationMs: prev.durationMs || 86400000,
+                    endAt: prev.endAt || (Date.now() + 86400000),
+                    autoLoop: true,
+                    template: prev.template || 'neon-pulse',
+                    label: prev.label || (cat.split('&')[0].trim().toUpperCase() + ' FLASH'),
+                    pages: prev.pages || [...cfg.global.pages]
+                };
+            });
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(enableFlag ? 'All categories activated for Flash Sale!' : 'All category flash sales paused.');
+        }
+
+        function jumpToCategoryProducts(catName) {
+            activeProductCat = catName;
+            setStudioTab('products');
+            renderProductsSection();
+            document.getElementById('tab-panel-products')?.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function getFilteredProducts() {
+            const fs = window.KediFlashSale;
+            const q = (document.getElementById('fs-search')?.value || '').trim().toLowerCase();
+            const status = document.getElementById('fs-status-filter')?.value || 'all';
+            const products = window.KEDI_PRODUCTS || [];
+
+            return products.filter(p => {
+                const catOk = activeProductCat === 'All' || p.category === activeProductCat;
+                const searchOk = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q) || (p.desc || '').toLowerCase().includes(q);
+                const offer = fs.getProductOffer(p.id, p.category, p.price, 'flashsale.html');
+                const statusOk = status === 'all' || (status === 'upcoming' && !!p.upcoming) || (status === 'active' && !!offer) || (status === 'regular' && !offer);
+                return catOk && searchOk && statusOk;
+            });
+        }
+
+        function renderProductsSection() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const products = window.KEDI_PRODUCTS || [];
+            const cats = ['All', ...new Set(products.map(p => p.category))];
+
+            const pillsEl = document.getElementById('fs-category-filter-pills');
+            if (pillsEl) {
+                pillsEl.innerHTML = cats.map(c => {
+                    const catOffer = c !== 'All' ? fs.getCategoryOffer(c, 'flashsale.html') : null;
+                    return `<button type="button" onclick="activeProductCat='${esc(c)}';renderProductsSection();" class="fs-cat-pill flex-shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-[10px] font-black uppercase tracking-wider text-slate-600 transition ${activeProductCat === c ? 'active' : ''}">
+                        ${esc(c)}${catOffer ? ` <span class="ml-1 text-amber-300 font-black">-${catOffer.discountPct}%</span>` : ''}
+                    </button>`;
+                }).join('');
+            }
+
+            const filtered = getFilteredProducts();
+            const countEl = document.getElementById('fs-products-count');
+            if (countEl) {
+                const activeInFiltered = filtered.filter(p => !!fs.getProductOffer(p.id, p.category, p.price, 'flashsale.html')).length;
+                countEl.textContent = `Showing ${filtered.length} product(s) • ${activeInFiltered} active Flash Sale deal(s)`;
+            }
+
+            const grid = document.getElementById('fs-products-grid');
+            if (!grid) return;
+
+            grid.innerHTML = filtered.map(p => {
+                const offer = fs.getProductOffer(p.id, p.category, p.price, 'flashsale.html');
+                const rule = cfg.products[p.id] || {};
+                const prodRuleActive = rule.enabled === true;
+                const discountPct = Number(rule.discountPct) || (offer ? offer.discountPct : 20);
+                const customPrice = Number(rule.customPrice) || 0;
+                const durationMs = Number(rule.durationMs) || 86400000;
+                const template = rule.template || (offer ? offer.template : 'crimson-flash');
+                const label = rule.label || (offer ? offer.label : 'FLASH DEAL');
+                const pages = Array.isArray(rule.pages) ? rule.pages : cfg.global.pages;
+                const effectivePrice = offer ? offer.salePrice : p.price;
+                const retailPrice = Math.round(p.price * 1.25);
+                const imgSrc = resolveImg(p.img);
+                const safeProdName = p.name.replace(/'/g, "\\'");
+
+                return `
+                    <div class="fs-panel p-5 shadow-sm flex flex-col justify-between hover:shadow-md transition" data-product-id="${esc(p.id)}">
+                        <div>
+                            ${offer ? fs.buildTimerWidgetHtml(offer, 'card') : '<div class="text-[10px] font-bold text-slate-400 bg-slate-50 border border-slate-100 rounded-xl px-3 py-1.5 mb-2.5 flex items-center justify-between"><span>Standard Price</span><span class="text-slate-300">No Flash Rule</span></div>'}
+
+                            <div class="flex items-start gap-4">
+                                <a href="shop-single.html?id=${esc(p.id)}" class="w-20 h-20 rounded-2xl bg-slate-50 border border-slate-100 p-2 flex-shrink-0 flex items-center justify-center">
+                                    <img src="${esc(imgSrc)}" alt="${esc(p.name)}" class="max-h-full max-w-full object-contain" loading="lazy" onerror="this.src='public/assets/aistudio/inverter__4__1f0b6220.jpg'">
+                                </a>
+                                <div class="min-w-0 flex-1">
+                                    <div class="flex items-center gap-1.5 flex-wrap"><span class="text-[9px] font-black uppercase tracking-widest text-emerald-600">${esc(p.category)}</span>${p.upcoming ? '<span class="text-[8px] font-black uppercase px-1.5 py-0.5 rounded bg-amber-100 text-amber-800">Upcoming</span>' : ''}</div>
+                                    <h3 class="text-sm font-black text-slate-950 leading-snug mt-0.5 truncate">
+                                        <a href="shop-single.html?id=${esc(p.id)}" class="hover:text-emerald-600 transition">${esc(p.name)}</a>
+                                    </h3>
+                                    <div class="flex items-center gap-2 mt-1.5">
+                                        <span class="text-xs font-black text-emerald-700"><i class="fab fa-whatsapp mr-1"></i>Live Quote via WhatsApp</span>
+                                        ${offer ? `<span class="text-[10px] font-extrabold text-rose-600 bg-rose-50 px-2 py-0.5 rounded-full">-${offer.discountPct}% Off Quote</span>` : ''}
+                                    </div>
+                                </div>
+                            </div>
+
+                            ${studioControlsVisible ? `
+                            <div class="fs-card-studio">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-[10px] font-black uppercase tracking-wider text-slate-700"><i class="fas fa-sliders-h text-rose-500 mr-1"></i> Timer &amp; Deal Template</span>
+                                    <label class="inline-flex items-center gap-1.5 cursor-pointer">
+                                        <input id="prod-en-${esc(p.id)}" type="checkbox" ${prodRuleActive ? 'checked' : ''} onchange="saveProductRule('${esc(p.id)}')">
+                                        <span class="text-[10px] font-black uppercase ${prodRuleActive ? 'text-emerald-700' : 'text-slate-500'}">${prodRuleActive ? 'Active' : 'Custom Off'}</span>
+                                    </label>
+                                </div>
+                                <div class="grid grid-cols-2 gap-2 mb-2">
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Discount %</label>
+                                        <input id="prod-pct-${esc(p.id)}" type="number" min="1" max="90" value="${discountPct}" class="fs-input" onchange="saveProductRule('${esc(p.id)}')">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Override Price (&#8358;)</label>
+                                        <input id="prod-custom-${esc(p.id)}" type="number" min="0" value="${customPrice || ''}" placeholder="Optional" class="fs-input" onchange="saveProductRule('${esc(p.id)}')">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Hours Timer</label>
+                                        <input id="prod-hrs-${esc(p.id)}" type="number" min="1" max="720" value="${Math.max(1, Math.round(durationMs / 3600000))}" class="fs-input" onchange="saveProductRule('${esc(p.id)}', true)">
+                                    </div>
+                                    <div>
+                                        <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Template</label>
+                                        <select id="prod-tpl-${esc(p.id)}" class="fs-input" onchange="saveProductRule('${esc(p.id)}')">
+                                            ${fs.TIMER_TEMPLATES.map(t => `<option value="${t.id}" ${t.id === template ? 'selected' : ''}>${t.name}</option>`).join('')}
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="mb-2">
+                                    <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Flash Badge Label</label>
+                                    <input id="prod-lbl-${esc(p.id)}" type="text" value="${esc(label)}" class="fs-input" onchange="saveProductRule('${esc(p.id)}')">
+                                </div>
+                                <div class="text-[9px] font-black uppercase tracking-wider text-slate-500 mb-1">Apply to Chosen Webpages:</div>
+                                <div class="grid grid-cols-2 gap-1">
+                                    ${buildPageCheckboxes('prod', p.id, pages, 'saveProductRule')}
+                                </div>
+                            </div>` : ''}
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-slate-100">
+                            <button type="button" onclick="if(window.requestServiceQuote){window.requestServiceQuote('${esc(p.id)}');}else if(window.addToCart){window.addToCart('${esc(p.id)}','${safeProdName}',0,'${esc(imgSrc)}',1);}" class="py-2.5 rounded-xl bg-slate-950 text-white text-[10px] font-black uppercase tracking-wider hover:bg-emerald-600 transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Request Quote
+                            </button>
+                            <a href="https://wa.me/2348167404788?text=${encodeURIComponent('Hi DE LAW Engineering! Please send me your live promotional quote for: ' + p.name)}" target="_blank" rel="noopener" class="py-2.5 rounded-xl bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider text-center hover:bg-emerald-700 transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Chat DE LAW
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+
+            if (window.CurrencyManager) window.CurrencyManager.applyToPage();
+        }
+
+        function saveProductRule(productId, resetTimer) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const prev = cfg.products[productId] || {};
+
+            const enabled = document.getElementById(`prod-en-${productId}`)?.checked ?? true;
+            const discountPct = Number(document.getElementById(`prod-pct-${productId}`)?.value) || prev.discountPct || 20;
+            const customPrice = Number(document.getElementById(`prod-custom-${productId}`)?.value) || 0;
+            const hrs = Number(document.getElementById(`prod-hrs-${productId}`)?.value) || 24;
+            const durationMs = hrs * 3600000;
+            const template = document.getElementById(`prod-tpl-${productId}`)?.value || prev.template || 'crimson-flash';
+            const label = document.getElementById(`prod-lbl-${productId}`)?.value.trim() || prev.label || 'FLASH DEAL';
+            const allBoxes = document.querySelectorAll(`input[data-page-target="prod-${productId}"]`);
+            const checkedBoxes = document.querySelectorAll(`input[data-page-target="prod-${productId}"]:checked`);
+            const pages = allBoxes.length ? Array.from(checkedBoxes).map(c => c.value) : (prev.pages || cfg.global.pages);
+
+            cfg.products[productId] = {
+                enabled,
+                discountPct: Math.max(1, Math.min(90, discountPct)),
+                customPrice,
+                durationMs,
+                endAt: (resetTimer || !prev.endAt) ? (Date.now() + durationMs) : prev.endAt,
+                autoLoop: true,
+                template,
+                label,
+                pages
+            };
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(`Saved Flash Sale timer & settings for ${productId.toUpperCase()}.`);
+        }
+
+        function bulkApplyToFiltered(enableFlag) {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const filtered = getFilteredProducts();
+            filtered.forEach(p => {
+                const prev = cfg.products[p.id] || {};
+                if (enableFlag) {
+                    const dur = prev.durationMs || cfg.global.durationMs || 86400000;
+                    cfg.products[p.id] = {
+                        enabled: true,
+                        discountPct: prev.discountPct || cfg.global.discountPct || 20,
+                        customPrice: prev.customPrice || 0,
+                        durationMs: dur,
+                        endAt: prev.endAt || (Date.now() + dur),
+                        autoLoop: true,
+                        template: prev.template || cfg.global.template || 'crimson-flash',
+                        label: prev.label || cfg.global.label || 'FLASH DEAL',
+                        pages: prev.pages || [...cfg.global.pages]
+                    };
+                } else {
+                    if (cfg.products[p.id]) cfg.products[p.id].enabled = false;
+                }
+            });
+            fs.saveConfig(cfg);
+            renderAll();
+            showFsToast(enableFlag ? `Enabled Flash Sale on ${filtered.length} product(s).` : `Cleared product Flash Sale override on ${filtered.length} item(s).`);
+        }
+
+        function resetFlashSaleDefaults() {
+            window.KediFlashSale.resetConfig();
+            renderAll();
+            showFsToast('Restored default Flash Sale timers and templates.');
+        }
+
+        function updateHeroStats() {
+            const fs = window.KediFlashSale;
+            const cfg = fs.getConfig();
+            const products = window.KEDI_PRODUCTS || [];
+            const activeProdCount = products.filter(p => !!fs.getProductOffer(p.id, p.category, p.price, 'flashsale.html')).length;
+            const activeCatCount = Object.values(cfg.categories).filter(c => c && c.enabled).length;
+            const pagesCount = Array.isArray(cfg.global.pages) ? cfg.global.pages.length : 0;
+
+            const heroCd = document.getElementById('hero-global-countdown');
+            if (heroCd) {
+                heroCd.setAttribute('data-fs-countdown', cfg.global.endAt || (Date.now() + 86400000));
+                heroCd.textContent = fs.formatCountdownParts(cfg.global.endAt || (Date.now() + 86400000)).compact;
+            }
+            document.getElementById('stat-active-products').textContent = activeProdCount;
+            document.getElementById('stat-active-cats').textContent = activeCatCount;
+            document.getElementById('stat-active-pages').textContent = pagesCount;
+        }
+
+        function renderAll() {
+            if (!window.KediFlashSale) return;
+            renderGlobalForm();
+            renderSectionsManager();
+            renderCategoriesManager();
+            renderProductsSection();
+            updateHeroStats();
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-nav-drawer');
+            if (btn && drawer) {
+                btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+            }
+            renderAll();
+            window.addEventListener('kediFlashSaleUpdated', updateHeroStats);
+            window.addEventListener('kediPriceEffectsUpdated', renderAll);
+            window.addEventListener('kediCatalogUpdated', renderAll);
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            let gate = { ok: false, reason: 'verification-failed' };
+            try {
+                gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            } catch (_) {
+                gate = { ok: false, reason: 'verification-failed' };
+            }
+            if (!gate.ok) {
+                const msg = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase authentication must be configured for admin access on this site.'
+                        : (gate.reason === 'verification-failed'
+                            ? 'Administrator verification failed. Access blocked.'
+                            : 'Your account does not have administrator privileges.'));
+                document.body.innerHTML = '<main class="min-h-screen flex items-center justify-center bg-[#faf8f5] p-6"><div class="max-w-xl w-full bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' + msg + '</p><a href="auth.html?redirect=' + encodeURIComponent('flashsale.html') + '" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div></main>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

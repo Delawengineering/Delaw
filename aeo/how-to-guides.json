@@ -1,0 +1,59 @@
+{
+  "version": "1.0.0",
+  "guides": [
+    {
+      "id": "request-whatsapp-quote",
+      "pages": ["index.html", "shop.html", "shop-single.html", "sales-funnel.html", "Ai-Ask.html"],
+      "name": "How to Request and Accept a Live Electrical or Motor Rewinding Quotation from DE LAW",
+      "description": "Step-by-step guide to obtaining live market pricing via WhatsApp (08167404788) and accepting your quote in the Pending Quotation Window.",
+      "totalTime": "PT5M",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Select Your Engineering Service or Equipment",
+          "text": "Browse the 9 service divisions or ask the DE LAW AI Engineering Assistant to choose the right motor rewinding, wiring, solar, or appliance service."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Click Request Quote via WhatsApp",
+          "text": "Submit your specifications in the quote modal. Your details open a pre-filled WhatsApp chat to 08167404788 while opening a Pending Quotation Window on the website."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Review and Accept Live Quotation",
+          "text": "Once DE LAW evaluates current copper, cable, or component costs and issues your official quote, review and click Accept Quotation to add the item to your cart and schedule workshop or field dispatch."
+        }
+      ]
+    },
+    {
+      "id": "motor-rewinding-process",
+      "pages": ["categories/motor-rewinding/index.html", "home-3.html"],
+      "name": "How DE LAW Rewinds and Load-Tests 3-Phase Industrial Electric Motors",
+      "description": "Precision Class-F copper coil rewinding workflow followed at DE LAW Electrical & Rewinding Engineering Services in Sango Ota.",
+      "totalTime": "P2D",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Incoming Fault Diagnosis & Winding Data Logging",
+          "text": "Inspect stator burnout, record original wire gauge, coil pitch, turn count, and connection diagram before stripping damaged windings."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Slot Insulation & Class-F Copper Rewinding",
+          "text": "Line stator slots with Nomex thermal paper and wind fresh high-conductivity Class-F enamelled copper coils cleanly."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Varnish Impregnation, Baking & Megger Testing",
+          "text": "Impregnate windings with electrical insulating varnish, bake-cure, fit new bearings, and pass Megger insulation resistance and phase-balance load tests."
+        }
+      ]
+    }
+  ]
+}

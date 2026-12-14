@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://delawengineering.netlify.app/price-effects.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE LAW Engineering Price Effect Studio &mdash; Naira (&#8358;), Dollar ($) &amp; Pi (&#960;)</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Instant multi-currency price control across all DE LAW Engineering products, Flash Sale items, categories, sections, and chosen webpages in Naira, USD, and Pi.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .kpe-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.5rem;
+        }
+        .kpe-tab-btn.active {
+            background: #0f172a;
+            color: #ffffff;
+            box-shadow: 0 8px 20px rgba(15, 23, 42, 0.16);
+        }
+        .kpe-cat-pill.active {
+            background: #059669;
+            color: #ffffff;
+            border-color: #059669;
+        }
+        .kpe-input {
+            width: 100%;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 0.65rem;
+            padding: 0.45rem 0.65rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #0f172a;
+        }
+        .kpe-input:focus {
+            outline: none;
+            border-color: #10b981;
+            background: #ffffff;
+            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
+        }
+        .kpe-studio-box {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            border-radius: 1rem;
+            padding: 0.85rem;
+            margin-top: 0.85rem;
+        }
+        .kpe-toast {
+            position: fixed;
+            bottom: 1.75rem;
+            right: 1.75rem;
+            z-index: 9999;
+            transform: translateY(140%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .kpe-toast.show { transform: translateY(0); }
+        input[type="checkbox"] {
+            width: 15px;
+            height: 15px;
+            accent-color: #10b981;
+            cursor: pointer;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-slate-50 antialiased text-slate-900">
+
+    <!-- ======= HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800 hover:bg-emerald-50 hover:text-emerald-600 transition" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center gap-2.5 no-underline"><span class="delaw-logo-frame h-10 px-1.5"><img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><span class="hidden sm:block text-xs font-extrabold tracking-tight text-[#10243A] leading-tight">DE LAW ELECTRICAL<br><span class="text-[#F28C28] text-[10px]">ENGINEERING SERVICES</span></span></a>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-5 text-[11px] font-black uppercase tracking-widest text-slate-500">
+                    <a href="index.html" class="hover:text-emerald-600 transition">Home</a>
+                    <a href="shop.html" class="hover:text-emerald-600 transition">Catalog</a>
+                    <a href="flashsale.html" class="text-rose-600 hover:text-rose-700 transition inline-flex items-center gap-1"><i class="fas fa-bolt"></i>Flash Sale</a>
+                    <a href="price-effects.html" class="text-emerald-600 border-b-2 border-emerald-600 pb-1 inline-flex items-center gap-1"><i class="fas fa-coins"></i>Price Effects</a>
+                    <a href="campaigns.html" class="text-amber-600 hover:text-amber-700 transition inline-flex items-center gap-1"><i class="fas fa-bullhorn"></i>Campaigns</a>
+                    <a href="advertisements.html" class="text-blue-600 hover:text-blue-700 transition inline-flex items-center gap-1"><i class="fas fa-cube"></i>3D Ads</a>
+                    <a href="banners.html" class="text-teal-700 hover:text-teal-800 transition inline-flex items-center gap-1"><i class="fas fa-images"></i>Banners</a>
+                    <a href="sales-funnel.html" class="text-emerald-700 hover:text-emerald-800 transition inline-flex items-center gap-1"><i class="fas fa-filter"></i>Funnels</a>
+                    <a href="order-tracking.html" class="hover:text-emerald-600 transition">Track Order</a>
+                    <a href="admin-orders.html" class="hover:text-emerald-600 transition">Admin Orders</a>
+                    <a href="Ai-Ask.html" class="text-teal-700 hover:text-teal-800 transition">Fault Desk</a>
+                    <a href="contact.html" class="hover:text-emerald-600 transition">Support</a>
+                </nav>
+
+                <div class="flex items-center gap-3 md:gap-5">
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-100 p-1 rounded-full border border-slate-200">
+                        <button type="button" data-currency-set="NGN" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#8358;</button>
+                        <button type="button" data-currency-set="USD" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">$</button>
+                        <button type="button" data-currency-set="PI" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white hover:shadow-sm transition">&#960;</button>
+                    </div>
+                    <a href="auth.html" data-auth-link class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-950 text-white text-[10px] font-black uppercase tracking-widest hover:bg-emerald-600 transition whitespace-nowrap">
+                        <i class="fas fa-user-circle"></i><span>Sign in</span>
+                    </a>
+                    <a href="cart.html" class="relative flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 transition" aria-label="View Cart">
+                        <i class="far fa-shopping-bag text-lg text-slate-900"></i>
+                        <span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-emerald-600 text-white text-[9px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-3 text-xs font-black uppercase tracking-widest text-slate-600">
+            <a href="index.html" class="block py-1.5 hover:text-emerald-600">Home</a>
+            <a href="shop.html" class="block py-1.5 hover:text-emerald-600">Catalog</a>
+            <a href="flashsale.html" class="block py-1.5 text-rose-600">Flash Sale</a>
+            <a href="price-effects.html" class="block py-1.5 text-emerald-600">Price Effects</a>
+            <a href="campaigns.html" class="block py-1.5 text-amber-600">Campaigns</a>
+            <a href="advertisements.html" class="block py-1.5 text-blue-600">3D Ads</a>
+            <a href="banners.html" class="block py-1.5 text-teal-700">Banner Studio</a>
+            <a href="sales-funnel.html" class="block py-1.5 text-emerald-700">Sales Funnels</a>
+            <a href="order-tracking.html" class="block py-1.5 hover:text-emerald-600">Track Order</a>
+            <a href="admin-orders.html" class="block py-1.5 hover:text-emerald-600">Admin Orders</a>
+            <a href="partner-with-horlars-fashion-home.html" class="block py-1.5 text-emerald-700 font-black">Contractors &amp; B2B</a>
+            <a href="Ai-Ask.html" class="block py-1.5 text-teal-700 font-black">Fault Desk</a>
+            <a href="cart.html" class="block py-1.5 hover:text-emerald-600">Cart</a>
+            <a href="checkout.html" class="block py-1.5 hover:text-emerald-600">Checkout</a>
+            <a href="auth.html" data-auth-link class="block py-1.5 text-slate-950">Account</a>
+        </div>
+    </header>
+
+    <!-- ======= QUICK STUDIO & STOREFRONT HUB ======= -->
+    <section class="bg-slate-900 border-b border-white/10 text-white py-3 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <span class="text-[10px] font-black uppercase tracking-[0.2em] text-emerald-300">Quick Studio Hub:</span>
+            <div class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="banners.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-images text-teal-300"></i>Banners</a>
+                <a href="advertisements.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-cube text-blue-300"></i>Advertisements</a>
+                <a href="campaigns.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-bullhorn text-amber-300"></i>Campaigns</a>
+                <a href="admin-orders.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-clipboard-list text-emerald-300"></i>Admin Orders</a>
+                <a href="admin-reviews.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-star text-amber-400"></i>Review Studio</a>
+                <a href="order-tracking.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-truck text-sky-300"></i>Order Tracking</a>
+                <a href="account.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-user text-slate-200"></i>Account</a>
+                <a href="Ai-Ask.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-emerald-600 transition inline-flex items-center gap-1.5"><i class="fas fa-sparkles text-teal-300"></i>AI Ask</a>
+                <a href="partner-with-horlars-fashion-home.html" class="px-3 py-1.5 rounded-lg bg-amber-500 text-slate-950 font-black hover:bg-amber-400 transition inline-flex items-center gap-1.5"><i class="fas fa-handshake"></i>Partner</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= HERO ======= -->
+    <section class="bg-gradient-to-br from-slate-950 via-emerald-950 to-slate-900 text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/40 text-emerald-200 px-3.5 py-1.5 rounded-full text-[10px] font-black uppercase tracking-[0.2em] mb-4">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                        <span>Naira (&#8358;) &bull; Dollar ($) &bull; Pi (&#960;) Instant Sync</span>
+                    </div>
+                    <h1 class="text-3xl md:text-5xl font-black tracking-tight leading-tight mb-4">
+                        Multi-Currency <span class="text-emerald-400">Price Effect</span> System
+                    </h1>
+                    <p class="text-slate-300 text-sm md:text-base leading-relaxed">
+                        Configure instant price effects, exchange rates, rounding, and independent Naira, Dollar, and Pi prices across Flash Sale items, Categories, Webpages, Sections, and every Product Card.
+                    </p>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 min-w-[310px] space-y-3">
+                    <div class="text-[10px] font-black uppercase tracking-widest text-emerald-300">Live Exchange Baseline</div>
+                    <div id="hero-fx-summary" class="text-sm font-black text-white leading-snug">$1 = &#8358;1,500 &bull; 1&#960; = $314,159</div>
+                    <div class="grid grid-cols-3 gap-2 text-center pt-1">
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-affected-products" class="text-lg font-black text-emerald-400">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Affected</div>
+                        </div>
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-fs-items" class="text-lg font-black text-rose-300">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Flash Items</div>
+                        </div>
+                        <div class="bg-black/25 rounded-xl p-2.5">
+                            <div id="stat-active-pages" class="text-lg font-black text-amber-300">0</div>
+                            <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Pages</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main id="kpe-admin-studio" class="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-10">
+
+        <!-- ======= UPCOMING FUTURE PRODUCTS PIPELINE ======= -->
+        <div id="kedi-upcoming-bar"></div>
+
+        <!-- ======= SCOPE TABS & CONTROLS ======= -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 bg-white p-4 rounded-2xl border border-slate-200 shadow-sm">
+            <div class="flex flex-wrap items-center gap-2">
+                <button type="button" onclick="setScopeTab('all')" data-tab="all" class="kpe-tab-btn active px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider transition">All Systems</button>
+                <button type="button" onclick="setScopeTab('flashsale')" data-tab="flashsale" class="kpe-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Flash Sale Products</button>
+                <button type="button" onclick="setScopeTab('categories')" data-tab="categories" class="kpe-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Categories</button>
+                <button type="button" onclick="setScopeTab('pages')" data-tab="pages" class="kpe-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Webpages</button>
+                <button type="button" onclick="setScopeTab('sections')" data-tab="sections" class="kpe-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">Sections</button>
+                <button type="button" onclick="setScopeTab('products')" data-tab="products" class="kpe-tab-btn px-4 py-2.5 rounded-xl text-xs font-black uppercase tracking-wider text-slate-600 hover:bg-slate-100 transition">All Products</button>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3">
+                <label class="inline-flex items-center gap-2 bg-slate-100 px-3.5 py-2 rounded-xl cursor-pointer select-none">
+                    <input id="toggle-card-editors" type="checkbox" checked onchange="cardEditorsVisible=this.checked;renderAll();">
+                    <span class="text-xs font-black uppercase tracking-wider text-slate-800">Inline Price Settings</span>
+                </label>
+                <button type="button" onclick="resetAllPriceEffects()" class="px-3.5 py-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-600 hover:bg-slate-100 transition">
+                    <i class="fas fa-undo mr-1"></i> Reset Defaults
+                </button>
+            </div>
+        </div>
+
+        <!-- ======= PANEL 1: NAIRA, DOLLAR & PI CURRENCY SETTINGS + GLOBAL EFFECT ======= -->
+        <section class="kpe-card p-6 md:p-8 shadow-sm space-y-8">
+            <div>
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-slate-100">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-[0.25em] text-emerald-600">Currency Conversion &amp; Precision</span>
+                        <h2 class="text-2xl font-black text-slate-950 mt-1">Naira (&#8358;), Dollar ($) &amp; Pi (&#960;) Settings</h2>
+                        <p class="text-xs text-slate-500 mt-1">Adjust exchange rates, Pi valuation, price rounding, and tri-currency card tags across your chosen webpages.</p>
+                    </div>
+                    <label class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-50 border border-emerald-200 cursor-pointer">
+                        <input id="fx-show-tri" type="checkbox" onchange="saveCurrencySettings()">
+                        <span class="text-xs font-black text-emerald-900">Show &#8358; &bull; $ &bull; &#960; Badge on Cards</span>
+                    </label>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-5">
+                    <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Dollar Rate (&#8358; per $1)</label>
+                            <input id="fx-usd-ngn" type="number" min="1" step="any" class="kpe-input" onchange="saveCurrencySettings()">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Pi Valuation Mode</label>
+                            <select id="fx-pi-mode" class="kpe-input" onchange="saveCurrencySettings()">
+                                <option value="gcv">USD Peg ($ per 1&#960;)</option>
+                                <option value="custom_ngn">Direct Naira (&#8358; per 1&#960;)</option>
+                            </select>
+                        </div>
+                        <div id="fx-pi-usd-wrap">
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Pi Peg ($ per 1&#960;)</label>
+                            <input id="fx-pi-usd" type="number" min="0.01" step="any" class="kpe-input" onchange="saveCurrencySettings()">
+                        </div>
+                        <div id="fx-pi-ngn-wrap" class="hidden">
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Direct 1&#960; in Naira (&#8358;)</label>
+                            <input id="fx-pi-ngn" type="number" min="1" step="any" class="kpe-input" onchange="saveCurrencySettings()">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Pi Decimals</label>
+                            <select id="fx-pi-dec" class="kpe-input" onchange="saveCurrencySettings()">
+                                <option value="4">4 Decimals</option>
+                                <option value="6">6 Decimals</option>
+                                <option value="8">8 Decimals (GCV)</option>
+                                <option value="10">10 Decimals</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">USD Decimals</label>
+                            <select id="fx-usd-dec" class="kpe-input" onchange="saveCurrencySettings()">
+                                <option value="0">0 Decimals ($25)</option>
+                                <option value="2">2 Decimals ($25.20)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Naira Rounding Rule</label>
+                            <select id="fx-rounding" class="kpe-input" onchange="saveCurrencySettings()">
+                                <option value="exact">Exact Value</option>
+                                <option value="nearest_100">Nearest &#8358;100</option>
+                                <option value="nearest_500">Nearest &#8358;500</option>
+                                <option value="990_ending">Psychological .990</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-4 border border-slate-200">
+                        <div class="flex items-center justify-between mb-2.5">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-slate-600">Apply FX Rates to Chosen Webpages</span>
+                            <div class="flex gap-2">
+                                <button type="button" onclick="toggleAllBoxes('.fx-page-cb', true, saveCurrencySettings)" class="text-[10px] font-black text-emerald-700 hover:underline">All</button>
+                                <button type="button" onclick="toggleAllBoxes('.fx-page-cb', false, saveCurrencySettings)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                            </div>
+                        </div>
+                        <div id="fx-pages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs font-semibold text-slate-700"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Global Price Effect Rule -->
+            <div class="pt-6 border-t border-slate-100">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-600">Storefront-Wide Rule</span>
+                        <h3 class="text-xl font-black text-slate-950">Global Price Effect Modifier</h3>
+                    </div>
+                    <label class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-slate-950 text-white cursor-pointer">
+                        <input id="glob-enabled" type="checkbox" onchange="saveGlobalEffect()">
+                        <span class="text-xs font-black uppercase tracking-wider">Global Effect Active</span>
+                    </label>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+                    <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Mode</label>
+                            <select id="glob-mode" class="kpe-input" onchange="saveGlobalEffect()">
+                                <option value="percent">% Adjust (+/-)</option>
+                                <option value="tri_currency">Tri-Currency (&#8358;/$ /&#960;)</option>
+                                <option value="fixed_ngn">Fixed Naira (&#8358;)</option>
+                                <option value="fixed_usd">Fixed Dollar ($)</option>
+                                <option value="fixed_pi">Fixed Pi (&#960;)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">% Adjust</label>
+                            <input id="glob-pct" type="number" min="-90" max="300" step="any" class="kpe-input" onchange="saveGlobalEffect()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Naira (&#8358;)</label>
+                            <input id="glob-ngn" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveGlobalEffect()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Dollar ($)</label>
+                            <input id="glob-usd" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveGlobalEffect()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Pi (&#960;)</label>
+                            <input id="glob-pi" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveGlobalEffect()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Flash Sale Rule</label>
+                            <select id="glob-fs-int" class="kpe-input" onchange="saveGlobalEffect()">
+                                <option value="apply_on_flash">Apply On Flash Sale</option>
+                                <option value="apply_before_flash">Before Flash Sale</option>
+                                <option value="override_flash">Override Flash Sale</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Effect Style</label>
+                            <select id="glob-style" class="kpe-input" onchange="saveGlobalEffect()"></select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Label Text</label>
+                            <input id="glob-label" type="text" class="kpe-input" onchange="saveGlobalEffect()">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-slate-50 rounded-2xl p-4 border border-slate-200">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-slate-600">Chosen Webpages for Global Effect</span>
+                            <div class="flex gap-2">
+                                <button type="button" onclick="toggleAllBoxes('.glob-page-cb', true, saveGlobalEffect)" class="text-[10px] font-black text-emerald-700 hover:underline">All</button>
+                                <button type="button" onclick="toggleAllBoxes('.glob-page-cb', false, saveGlobalEffect)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                            </div>
+                        </div>
+                        <div id="glob-pages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs font-semibold text-slate-700"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= PANEL 2: FLASH SALE PRODUCTS PRICE EFFECT TARGET ======= -->
+        <section id="panel-flashsale" class="space-y-5">
+            <div class="kpe-card p-6 md:p-8 shadow-sm">
+                <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-5 border-b border-slate-100">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-[0.25em] text-rose-600"><i class="fas fa-bolt mr-1"></i> Flash Sale Price Bridge</span>
+                        <h2 class="text-2xl font-black text-slate-950 mt-1">All Products on Flash Sale</h2>
+                        <p class="text-xs text-slate-500 mt-1">Apply an instant extra discount, markup, or custom Naira / Dollar / Pi price across every active Flash Sale item on your chosen webpages.</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <a href="flashsale.html" class="px-4 py-2 rounded-xl bg-rose-50 text-rose-700 border border-rose-200 text-xs font-black uppercase tracking-wider hover:bg-rose-100 transition">Manage Flash Timers &rarr;</a>
+                        <label class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-rose-600 text-white cursor-pointer">
+                            <input id="fs-target-enabled" type="checkbox" onchange="saveFlashTargetRule()">
+                            <span class="text-xs font-black uppercase tracking-wider">Flash Price Effect ON</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 pt-5">
+                    <div class="lg:col-span-7 grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Mode</label>
+                            <select id="fs-target-mode" class="kpe-input" onchange="saveFlashTargetRule()">
+                                <option value="percent">% Adjust (+/-)</option>
+                                <option value="tri_currency">Tri-Currency (&#8358;/$ /&#960;)</option>
+                                <option value="fixed_ngn">Fixed Naira (&#8358;)</option>
+                                <option value="fixed_usd">Fixed Dollar ($)</option>
+                                <option value="fixed_pi">Fixed Pi (&#960;)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">% Adjust</label>
+                            <input id="fs-target-pct" type="number" min="-90" max="300" step="any" class="kpe-input" onchange="saveFlashTargetRule()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Naira (&#8358;)</label>
+                            <input id="fs-target-ngn" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveFlashTargetRule()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Dollar ($)</label>
+                            <input id="fs-target-usd" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveFlashTargetRule()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Pi (&#960;)</label>
+                            <input id="fs-target-pi" type="number" min="0" step="any" placeholder="Auto" class="kpe-input" onchange="saveFlashTargetRule()">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Style</label>
+                            <select id="fs-target-style" class="kpe-input" onchange="saveFlashTargetRule()"></select>
+                        </div>
+                        <div class="col-span-2">
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-1">Badge Label</label>
+                            <input id="fs-target-label" type="text" class="kpe-input" onchange="saveFlashTargetRule()">
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 bg-rose-50/60 rounded-2xl p-4 border border-rose-200/70">
+                        <div class="flex items-center justify-between mb-2">
+                            <span class="text-[10px] font-black uppercase tracking-widest text-rose-900">Chosen Webpages for Flash Target</span>
+                            <div class="flex gap-2">
+                                <button type="button" onclick="toggleAllBoxes('.fst-page-cb', true, saveFlashTargetRule)" class="text-[10px] font-black text-rose-700 hover:underline">All</button>
+                                <button type="button" onclick="toggleAllBoxes('.fst-page-cb', false, saveFlashTargetRule)" class="text-[10px] font-black text-slate-500 hover:underline">None</button>
+                            </div>
+                        </div>
+                        <div id="fst-pages-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs font-semibold text-slate-700"></div>
+                    </div>
+                </div>
+
+                <div class="mt-6 pt-5 border-t border-slate-100">
+                    <div class="text-xs font-black uppercase tracking-wider text-slate-500 mb-3">Live Active Flash Sale Items (&#8358; / $ / &#960; Preview)</div>
+                    <div id="kpe-flash-items-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ======= PANEL 3: CATEGORIES ======= -->
+        <section id="panel-categories" class="space-y-5">
+            <div>
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-emerald-600">Category Matrix</span>
+                <h2 class="text-2xl font-black text-slate-950">Categories Price Effects (&#8358; / $ / &#960;)</h2>
+                <p class="text-xs text-slate-500">Apply price adjustments or explicit Naira, Dollar, and Pi rates to entire engineering service divisions.</p>
+            </div>
+            <div id="kpe-categories-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- ======= PANEL 4: CHOSEN WEBPAGES PER-PAGE RULES ======= -->
+        <section id="panel-pages" class="space-y-5">
+            <div>
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-indigo-600">Page Targeting</span>
+                <h2 class="text-2xl font-black text-slate-950">Per-Webpage Price Effect Controls</h2>
+                <p class="text-xs text-slate-500">Set specific % discounts, markups, or Naira / Dollar / Pi price settings for individual storefront webpages.</p>
+            </div>
+            <div id="kpe-pages-rules-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- ======= PANEL 5: STOREFRONT SECTIONS ======= -->
+        <section id="panel-sections" class="space-y-5">
+            <div>
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-600">Section Targeting</span>
+                <h2 class="text-2xl font-black text-slate-950">Storefront Sections Price Effect Controls</h2>
+                <p class="text-xs text-slate-500">Target Shop by Category, Featured Collections, New Arrivals, or Featured Engineering sections on chosen webpages.</p>
+            </div>
+            <div id="kpe-sections-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </section>
+
+        <!-- ======= PANEL 5B: 2026 NEW STUDIO DROPS TRI-CURRENCY SPOTLIGHT ======= -->
+        <section id="panel-new-drops" class="bg-slate-950 text-white rounded-3xl p-6 md:p-8 border border-amber-500/25 space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-400">Engineering Equipment &amp; Solar Packages</span>
+                    <h2 class="text-2xl font-black text-white mt-0.5">Engineering Packages &mdash; Live &#8358; / $ / &#960; Rate Preview</h2>
+                </div>
+                <a href="shop.html?sort=new-arrivals" class="text-xs font-black uppercase tracking-wider text-amber-400 hover:underline">Open in Catalog &rarr;</a>
+            </div>
+            <div id="kpe-new-drops-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3.5"></div>
+        </section>
+
+        <!-- ======= PANEL 6: ALL PRODUCTS CATALOG WITH INLINE NGN / USD / PI SETTINGS ======= -->
+        <section id="panel-products" class="space-y-6">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.25em] text-emerald-600">Full Product Matrix</span>
+                    <h2 class="text-2xl font-black text-slate-950">All Products &mdash; Naira, Dollar &amp; Pi Settings</h2>
+                    <p class="text-xs text-slate-500">Edit individual product prices in Naira (&#8358;), Dollar ($), Pi (&#960;), or % adjustment with instant cross-page effect.</p>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-2.5">
+                    <input id="kpe-search" type="text" placeholder="Search products..." oninput="renderProductsMatrix()" class="bg-white border border-slate-200 rounded-xl px-4 py-2 text-xs font-semibold w-52 focus:outline-none focus:border-emerald-500">
+                    <select id="kpe-filter" onchange="renderProductsMatrix()" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold text-slate-700">
+                        <option value="all">All Products</option>
+                        <option value="flash">Active Flash Sale Only</option>
+                        <option value="upcoming">Upcoming Future Products</option>
+                        <option value="effect">Active Price Effect Only</option>
+                    </select>
+                    <input id="kpe-bulk-pct" type="number" min="-90" max="200" value="-15" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold w-20" title="Bulk % adjustment">
+                    <button type="button" onclick="bulkApplyPctFiltered(true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-[10px] font-black uppercase tracking-wider hover:bg-emerald-700 transition">Apply % to Filtered</button>
+                    <button type="button" onclick="bulkApplyPctFiltered(false)" class="px-3.5 py-2 rounded-xl bg-slate-200 text-slate-800 text-[10px] font-black uppercase tracking-wider hover:bg-slate-300 transition">Clear Filtered</button>
+                </div>
+            </div>
+
+            <div id="kpe-cat-pills" class="flex items-center gap-2 overflow-x-auto pb-2"></div>
+            <div id="kpe-products-count" class="text-xs font-black uppercase tracking-widest text-slate-400">Loading products...</div>
+            <div id="kpe-products-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"></div>
+        </section>
+
+    </main>
+
+    <!-- ======= LIVE LOCATION, CONSULTANT & MAP BEFORE FOOTER ======= -->
+    <section id="kedi-location-map-section"></section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="bg-slate-950 text-white py-14 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
+            <div>
+                <div class="flex items-center justify-center md:justify-start gap-2.5 mb-1"><span class="delaw-logo-frame-dark h-10 px-2"><img src="public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><h4 class="text-base font-extrabold tracking-tight text-white">DE LAW ENGINEERING</h4></div>
+                <p class="text-[10px] text-slate-400 uppercase tracking-[0.25em]">Multi-Currency Price Effects &bull; &#8358; Naira &bull; $ Dollar &bull; &#960; Pi</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="index.html" class="hover:text-emerald-400 transition">Home</a>
+                <a href="shop.html" class="hover:text-emerald-400 transition">Catalog</a>
+                <a href="flashsale.html" class="hover:text-rose-400 transition">Flash Sale</a>
+                <a href="price-effects.html" class="text-emerald-400">Price Effects</a>
+                <a href="order-tracking.html" class="hover:text-emerald-400 transition">Track Order</a>
+                <a href="admin-orders.html" class="hover:text-amber-400 transition">Admin Orders</a>
+                <a href="cart.html" class="hover:text-emerald-400 transition">Cart</a>
+                <a href="checkout.html" class="hover:text-emerald-400 transition">Checkout</a>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-4 text-[10px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="privacy-policy.html" class="hover:text-emerald-400 transition">Privacy Policy</a>
+                <a href="cookie-policy.html" class="hover:text-emerald-400 transition">Cookie Policy</a>
+                <a href="shipping-policy.html" class="hover:text-emerald-400 transition">Shipping Policy</a>
+                <a href="refund-policy.html" class="hover:text-emerald-400 transition">Return &amp; Refund Policy</a>
+                <a href="terms-and-licensing.html" class="hover:text-emerald-400 transition">Terms &amp; Licenses</a>
+            </div>
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest">&copy; 2026 DE LAW Electrical & Rewinding Engineering Services. All Rights Reserved.</p>
+        </div>
+    
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-stone-400">Website developed by <a href="jude-intellisoft.html" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- Instant Sync Toast -->
+    <div id="kpe-toast" class="kpe-toast bg-slate-950 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-emerald-500/30 flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-emerald-500 text-slate-950 flex items-center justify-center text-sm"><i class="fas fa-coins"></i></div>
+        <div>
+            <div class="text-xs font-black text-emerald-400 uppercase tracking-wider">Price Effect Synced Instantly</div>
+            <div id="kpe-toast-msg" class="text-xs text-slate-200 font-semibold">Updated &#8358; / $ / &#960; pricing across chosen webpages.</div>
+        </div>
+    </div>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/product-manager-engine.js"></script>
+    <script defer src="assets/js/upcoming-product-bar.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/flashsale-engine.js"></script>
+    <script defer src="assets/js/price-effect-engine.js"></script>
+<script defer src="assets/js/campaign-engine.js"></script>
+    <script defer src="assets/js/ad-campaign-engine.js"></script>
+    <script defer src="assets/js/banner-engine.js"></script>
+    <script defer src="assets/js/faq-engine.js"></script>
+    <script defer src="assets/js/cookie-consent.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/mobile-wa.js"></script>
+
+    <script>
+        let activeScopeTab = 'all';
+        let activeProductCat = 'All';
+        let cardEditorsVisible = true;
+        let _kpeToastTimer = null;
+
+        function esc(v) {
+            return String(v ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function resolveImg(raw) {
+            const s = String(raw || '').trim();
+            if (!s || s.endsWith('/')) return 'public/assets/aistudio/inverter__4__1f0b6220.jpg';
+            if (/^https?:\/\//i.test(s) || s.startsWith('data:') || s.includes('/')) return s;
+            return 'public/assets/aistudio/' + s;
+        }
+
+        function showKpeToast(msg) {
+            const toast = document.getElementById('kpe-toast');
+            const msgEl = document.getElementById('kpe-toast-msg');
+            if (!toast || !msgEl) return;
+            msgEl.textContent = msg;
+            toast.classList.add('show');
+            clearTimeout(_kpeToastTimer);
+            _kpeToastTimer = setTimeout(() => toast.classList.remove('show'), 2800);
+        }
+
+        function setScopeTab(tab) {
+            activeScopeTab = tab;
+            document.querySelectorAll('.kpe-tab-btn').forEach(btn => {
+                const isActive = btn.getAttribute('data-tab') === tab;
+                btn.classList.toggle('active', isActive);
+                btn.classList.toggle('text-slate-600', !isActive);
+            });
+            const map = {
+                flashsale: 'panel-flashsale',
+                categories: 'panel-categories',
+                pages: 'panel-pages',
+                sections: 'panel-sections',
+                products: 'panel-products'
+            };
+            Object.entries(map).forEach(([k, id]) => {
+                const el = document.getElementById(id);
+                if (el) el.style.display = (tab === 'all' || tab === k) ? '' : 'none';
+            });
+        }
+
+        function toggleAllBoxes(selector, checked, callback) {
+            document.querySelectorAll(selector).forEach(cb => { cb.checked = checked; });
+            if (typeof callback === 'function') callback();
+        }
+
+        function populateStyleOptions(selectId, currentStyle) {
+            const kpe = window.KediPriceEffects;
+            const el = document.getElementById(selectId);
+            if (!el || !kpe) return;
+            el.innerHTML = kpe.EFFECT_STYLES.map(s => `<option value="${s.id}" ${s.id === currentStyle ? 'selected' : ''}>${s.name}</option>`).join('');
+        }
+
+        function styleOptionsHtml(currentStyle) {
+            return window.KediPriceEffects.EFFECT_STYLES.map(s => `<option value="${s.id}" ${s.id === currentStyle ? 'selected' : ''}>${s.name}</option>`).join('');
+        }
+
+        function renderCurrencyAndGlobalForms() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const cs = cfg.currencySettings;
+            const g = cfg.global;
+
+            document.getElementById('fx-show-tri').checked = cs.showTriCurrencyBadge !== false;
+            document.getElementById('fx-usd-ngn').value = cs.usdNgnRate || 1500;
+            document.getElementById('fx-pi-mode').value = cs.piMode || 'gcv';
+            document.getElementById('fx-pi-usd').value = cs.piGcvUsd || 314159;
+            document.getElementById('fx-pi-ngn').value = cs.piCustomNgn || ((cs.piGcvUsd || 314159) * (cs.usdNgnRate || 1500));
+            document.getElementById('fx-pi-dec').value = String(cs.piDecimals || 8);
+            document.getElementById('fx-usd-dec').value = String(cs.usdDecimals ?? 2);
+            document.getElementById('fx-rounding').value = cs.roundingRule || 'exact';
+
+            const isCustomNgn = cs.piMode === 'custom_ngn';
+            document.getElementById('fx-pi-usd-wrap').classList.toggle('hidden', isCustomNgn);
+            document.getElementById('fx-pi-ngn-wrap').classList.toggle('hidden', !isCustomNgn);
+
+            const fxPages = Array.isArray(cs.applyRatesToPages) ? cs.applyRatesToPages : kpe.ALL_PAGE_IDS;
+            document.getElementById('fx-pages-grid').innerHTML = kpe.TARGET_PAGES.map(pg => `
+                <label class="flex items-center gap-2 bg-white px-2.5 py-1.5 rounded-xl border border-slate-200 cursor-pointer">
+                    <input type="checkbox" class="fx-page-cb" value="${esc(pg.id)}" ${fxPages.includes(pg.id) ? 'checked' : ''} onchange="saveCurrencySettings()">
+                    <span class="truncate text-[11px]">${esc(pg.label)}</span>
+                </label>
+            `).join('');
+
+            // Global effect form
+            document.getElementById('glob-enabled').checked = g.enabled === true;
+            document.getElementById('glob-mode').value = g.mode || 'percent';
+            document.getElementById('glob-pct').value = Number(g.percentAdj) || 0;
+            document.getElementById('glob-ngn').value = Number(g.priceNgn) || '';
+            document.getElementById('glob-usd').value = Number(g.priceUsd) || '';
+            document.getElementById('glob-pi').value = Number(g.pricePi) || '';
+            document.getElementById('glob-fs-int').value = g.flashInteraction || 'apply_on_flash';
+            populateStyleOptions('glob-style', g.style || 'emerald-live');
+            document.getElementById('glob-label').value = g.label || 'GLOBAL PRICE EFFECT';
+
+            const globPages = Array.isArray(g.pages) ? g.pages : kpe.ALL_PAGE_IDS;
+            document.getElementById('glob-pages-grid').innerHTML = kpe.TARGET_PAGES.map(pg => `
+                <label class="flex items-center gap-2 bg-white px-2.5 py-1.5 rounded-xl border border-slate-200 cursor-pointer">
+                    <input type="checkbox" class="glob-page-cb" value="${esc(pg.id)}" ${globPages.includes(pg.id) ? 'checked' : ''} onchange="saveGlobalEffect()">
+                    <span class="truncate text-[11px]">${esc(pg.label)}</span>
+                </label>
+            `).join('');
+        }
+
+        function saveCurrencySettings() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const cs = cfg.currencySettings;
+
+            cs.showTriCurrencyBadge = document.getElementById('fx-show-tri').checked;
+            cs.usdNgnRate = Math.max(1, Number(document.getElementById('fx-usd-ngn').value) || 1500);
+            cs.piMode = document.getElementById('fx-pi-mode').value;
+            cs.piGcvUsd = Math.max(0.01, Number(document.getElementById('fx-pi-usd').value) || 314159);
+            cs.piCustomNgn = Math.max(1, Number(document.getElementById('fx-pi-ngn').value) || (cs.piGcvUsd * cs.usdNgnRate));
+            cs.piDecimals = parseInt(document.getElementById('fx-pi-dec').value, 10) || 8;
+            cs.usdDecimals = parseInt(document.getElementById('fx-usd-dec').value, 10);
+            cs.roundingRule = document.getElementById('fx-rounding').value;
+            cs.applyRatesToPages = Array.from(document.querySelectorAll('.fx-page-cb:checked')).map(c => c.value);
+
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast('Updated Naira, Dollar, and Pi rates & display settings.');
+        }
+
+        function saveGlobalEffect() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            cfg.global = {
+                enabled: document.getElementById('glob-enabled').checked,
+                mode: document.getElementById('glob-mode').value,
+                percentAdj: Number(document.getElementById('glob-pct').value) || 0,
+                priceNgn: Number(document.getElementById('glob-ngn').value) || 0,
+                priceUsd: Number(document.getElementById('glob-usd').value) || 0,
+                pricePi: Number(document.getElementById('glob-pi').value) || 0,
+                flashInteraction: document.getElementById('glob-fs-int').value,
+                style: document.getElementById('glob-style').value,
+                label: document.getElementById('glob-label').value.trim() || 'GLOBAL PRICE EFFECT',
+                pages: Array.from(document.querySelectorAll('.glob-page-cb:checked')).map(c => c.value)
+            };
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast('Global Price Effect saved across chosen webpages.');
+        }
+
+        function renderFlashSaleTargetPanel() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const ft = cfg.flashsaleTarget;
+
+            document.getElementById('fs-target-enabled').checked = ft.enabled === true;
+            document.getElementById('fs-target-mode').value = ft.mode || 'percent';
+            document.getElementById('fs-target-pct').value = Number(ft.percentAdj) || 0;
+            document.getElementById('fs-target-ngn').value = Number(ft.priceNgn) || '';
+            document.getElementById('fs-target-usd').value = Number(ft.priceUsd) || '';
+            document.getElementById('fs-target-pi').value = Number(ft.pricePi) || '';
+            populateStyleOptions('fs-target-style', ft.style || 'crimson-drop');
+            document.getElementById('fs-target-label').value = ft.label || 'FLASH PRICE BOOST';
+
+            const ftPages = Array.isArray(ft.pages) ? ft.pages : kpe.ALL_PAGE_IDS;
+            document.getElementById('fst-pages-grid').innerHTML = kpe.TARGET_PAGES.map(pg => `
+                <label class="flex items-center gap-2 bg-white px-2.5 py-1.5 rounded-xl border border-rose-200/70 cursor-pointer">
+                    <input type="checkbox" class="fst-page-cb" value="${esc(pg.id)}" ${ftPages.includes(pg.id) ? 'checked' : ''} onchange="saveFlashTargetRule()">
+                    <span class="truncate text-[11px]">${esc(pg.label)}</span>
+                </label>
+            `).join('');
+
+            const products = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const flashProducts = products.filter(p => window.KediFlashSale && window.KediFlashSale.getProductOffer(p.id, p.category, p.price, 'flashsale.html'));
+            const grid = document.getElementById('kpe-flash-items-grid');
+            if (!flashProducts.length) {
+                grid.innerHTML = '<div class="col-span-full text-center py-8 text-xs text-slate-400 border border-dashed border-slate-200 rounded-2xl">No products are currently on Flash Sale. Activate items in <a href="flashsale.html" class="text-rose-600 font-bold underline">Flash Sale Hub</a>.</div>';
+                return;
+            }
+            grid.innerHTML = flashProducts.map(p => {
+                const pricing = kpe.resolveProductPricing(p.id, p.category, p.price, 'flashsale.html');
+                const r = pricing.rates;
+                return `
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex items-center gap-3">
+                        <img src="${esc(resolveImg(p.img))}" alt="${esc(p.name)}" class="w-14 h-14 object-contain bg-white rounded-xl p-1 border border-slate-100" onerror="this.src='public/assets/aistudio/inverter__4__1f0b6220.jpg'">
+                        <div class="min-w-0 flex-1">
+                            <div class="text-xs font-black text-slate-950 truncate">${esc(p.name)}</div>
+                            <div class="text-[10px] font-bold text-rose-600">Flash Deal (-${pricing.fsOffer ? pricing.fsOffer.discountPct : 0}%)</div>
+                            <div class="text-[11px] font-black text-emerald-700 mt-1">
+                                ${kpe.formatCurrencyValue('NGN', pricing.effectiveNgn, r)} &bull;
+                                ${kpe.formatCurrencyValue('USD', pricing.effectiveUsd, r)} &bull;
+                                ${kpe.formatCurrencyValue('PI', pricing.effectivePi, r)}
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveFlashTargetRule() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            cfg.flashsaleTarget = {
+                enabled: document.getElementById('fs-target-enabled').checked,
+                mode: document.getElementById('fs-target-mode').value,
+                percentAdj: Number(document.getElementById('fs-target-pct').value) || 0,
+                priceNgn: Number(document.getElementById('fs-target-ngn').value) || 0,
+                priceUsd: Number(document.getElementById('fs-target-usd').value) || 0,
+                pricePi: Number(document.getElementById('fs-target-pi').value) || 0,
+                style: document.getElementById('fs-target-style').value,
+                label: document.getElementById('fs-target-label').value.trim() || 'FLASH PRICE BOOST',
+                pages: Array.from(document.querySelectorAll('.fst-page-cb:checked')).map(c => c.value)
+            };
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast('Updated Flash Sale Price Effect across target webpages.');
+        }
+
+        function buildScopedEditor(prefix, key, rule, saveFnName, showFlashInteraction = true) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const safeKey = key.replace(/[^a-zA-Z0-9_-]/g, '_');
+            const pages = Array.isArray(rule.pages) ? rule.pages : cfg.global.pages;
+            return `
+                <div class="kpe-studio-box">
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 mb-2.5">
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Mode</label>
+                            <select id="${prefix}-mode-${safeKey}" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                                <option value="percent" ${(rule.mode || 'percent') === 'percent' ? 'selected' : ''}>% Adjust</option>
+                                <option value="tri_currency" ${rule.mode === 'tri_currency' ? 'selected' : ''}>Tri (&#8358;/$ /&#960;)</option>
+                                <option value="fixed_ngn" ${rule.mode === 'fixed_ngn' ? 'selected' : ''}>Fixed &#8358;</option>
+                                <option value="fixed_usd" ${rule.mode === 'fixed_usd' ? 'selected' : ''}>Fixed $</option>
+                                <option value="fixed_pi" ${rule.mode === 'fixed_pi' ? 'selected' : ''}>Fixed &#960;</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">% Adj</label>
+                            <input id="${prefix}-pct-${safeKey}" type="number" min="-90" max="300" step="any" value="${Number(rule.percentAdj) || 0}" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Style</label>
+                            <select id="${prefix}-style-${safeKey}" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                                ${styleOptionsHtml(rule.style || 'emerald-live')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Naira (&#8358;)</label>
+                            <input id="${prefix}-ngn-${safeKey}" type="number" min="0" step="any" value="${Number(rule.priceNgn) || ''}" placeholder="Auto" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Dollar ($)</label>
+                            <input id="${prefix}-usd-${safeKey}" type="number" min="0" step="any" value="${Number(rule.priceUsd) || ''}" placeholder="Auto" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500 mb-0.5">Pi (&#960;)</label>
+                            <input id="${prefix}-pi-${safeKey}" type="number" min="0" step="any" value="${Number(rule.pricePi) || ''}" placeholder="Auto" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2">
+                        <input id="${prefix}-lbl-${safeKey}" type="text" value="${esc(rule.label || 'PRICE EFFECT')}" placeholder="Badge Label" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                        ${showFlashInteraction ? `
+                        <select id="${prefix}-fsint-${safeKey}" class="kpe-input" onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                            <option value="apply_on_flash" ${(rule.flashInteraction || 'apply_on_flash') === 'apply_on_flash' ? 'selected' : ''}>Apply On Flash</option>
+                            <option value="apply_before_flash" ${rule.flashInteraction === 'apply_before_flash' ? 'selected' : ''}>Before Flash</option>
+                            <option value="override_flash" ${rule.flashInteraction === 'override_flash' ? 'selected' : ''}>Override Flash</option>
+                        </select>` : ''}
+                    </div>
+                    ${prefix !== 'pg' ? `
+                    <div class="text-[9px] font-black uppercase text-slate-500 mb-1">Chosen Webpages:</div>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-1">
+                        ${kpe.TARGET_PAGES.map(pg => `
+                            <label class="flex items-center gap-1 text-[10px] font-semibold text-slate-600 cursor-pointer">
+                                <input type="checkbox" data-${prefix}-page="${safeKey}" value="${esc(pg.id)}" ${pages.includes(pg.id) ? 'checked' : ''} onchange="${saveFnName}('${esc(key)}','${safeKey}')">
+                                <span class="truncate">${esc(pg.id.replace('.html', ''))}</span>
+                            </label>
+                        `).join('')}
+                    </div>` : ''}
+                </div>
+            `;
+        }
+
+        function readScopedEditor(prefix, key, safeKey, prevRule) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const boxes = document.querySelectorAll(`input[data-${prefix}-page="${safeKey}"]`);
+            const checked = document.querySelectorAll(`input[data-${prefix}-page="${safeKey}"]:checked`);
+            const pages = boxes.length ? Array.from(checked).map(c => c.value) : (prevRule.pages || cfg.global.pages);
+            return {
+                enabled: document.getElementById(`${prefix}-en-${safeKey}`)?.checked ?? !!prevRule.enabled,
+                mode: document.getElementById(`${prefix}-mode-${safeKey}`)?.value || prevRule.mode || 'percent',
+                percentAdj: Number(document.getElementById(`${prefix}-pct-${safeKey}`)?.value) || 0,
+                priceNgn: Number(document.getElementById(`${prefix}-ngn-${safeKey}`)?.value) || 0,
+                priceUsd: Number(document.getElementById(`${prefix}-usd-${safeKey}`)?.value) || 0,
+                pricePi: Number(document.getElementById(`${prefix}-pi-${safeKey}`)?.value) || 0,
+                style: document.getElementById(`${prefix}-style-${safeKey}`)?.value || prevRule.style || 'emerald-live',
+                label: document.getElementById(`${prefix}-lbl-${safeKey}`)?.value.trim() || prevRule.label || 'PRICE EFFECT',
+                flashInteraction: document.getElementById(`${prefix}-fsint-${safeKey}`)?.value || prevRule.flashInteraction || 'apply_on_flash',
+                pages
+            };
+        }
+
+        function renderCategoriesPanel() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const prods = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const cats = [...new Set(prods.map(p => p.category))];
+            document.getElementById('kpe-categories-grid').innerHTML = cats.map(cat => {
+                const count = prods.filter(p => p.category === cat).length;
+                const safeKey = cat.replace(/[^a-zA-Z0-9_-]/g, '_');
+                const rule = cfg.categories[cat] || { percentAdj: -10, label: cat.split('&')[0].trim().toUpperCase() + ' RATE' };
+                const en = rule.enabled === true;
+                return `
+                    <div class="kpe-card p-5 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-start justify-between gap-2">
+                                <div>
+                                    <span class="text-[9px] font-black uppercase tracking-widest text-emerald-600">${count} Products</span>
+                                    <h3 class="text-base font-black text-slate-950">${esc(cat)}</h3>
+                                </div>
+                                <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full ${en ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-600'} text-[10px] font-black uppercase cursor-pointer">
+                                    <input id="cat-en-${safeKey}" type="checkbox" ${en ? 'checked' : ''} onchange="saveCategoryEffect('${esc(cat)}','${safeKey}')">
+                                    <span>${en ? 'ON' : 'OFF'}</span>
+                                </label>
+                            </div>
+                            ${cardEditorsVisible ? buildScopedEditor('cat', cat, rule, 'saveCategoryEffect', true) : ''}
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveCategoryEffect(catName, safeKey) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            cfg.categories[catName] = readScopedEditor('cat', catName, safeKey, cfg.categories[catName] || {});
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast(`Updated "${catName}" Price Effect across selected webpages.`);
+        }
+
+        function renderPagesPanel() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            document.getElementById('kpe-pages-rules-grid').innerHTML = kpe.TARGET_PAGES.map(pg => {
+                const safeKey = pg.id.replace(/[^a-zA-Z0-9_-]/g, '_');
+                const rule = cfg.pageRules[pg.id] || { percentAdj: -5, label: pg.id.replace('.html', '').toUpperCase() + ' SPECIAL' };
+                const en = rule.enabled === true;
+                return `
+                    <div class="kpe-card p-5 shadow-sm">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="text-[9px] font-black uppercase tracking-widest text-indigo-600">${esc(pg.id)}</span>
+                                <h3 class="text-base font-black text-slate-950">${esc(pg.label)}</h3>
+                            </div>
+                            <label class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full ${en ? 'bg-indigo-600 text-white' : 'bg-slate-100 text-slate-600'} text-[10px] font-black uppercase cursor-pointer">
+                                <input id="pg-en-${safeKey}" type="checkbox" ${en ? 'checked' : ''} onchange="savePageEffect('${esc(pg.id)}','${safeKey}')">
+                                <span>${en ? 'ON' : 'OFF'}</span>
+                            </label>
+                        </div>
+                        ${cardEditorsVisible ? buildScopedEditor('pg', pg.id, rule, 'savePageEffect', true) : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function savePageEffect(pageId, safeKey) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const rule = readScopedEditor('pg', pageId, safeKey, cfg.pageRules[pageId] || {});
+            rule.pages = [pageId];
+            cfg.pageRules[pageId] = rule;
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast(`Applied per-page Price Effect on ${pageId}.`);
+        }
+
+        function renderSectionsPanel() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            document.getElementById('kpe-sections-grid').innerHTML = kpe.STOREFRONT_SECTIONS.map(sec => {
+                const safeKey = sec.id.replace(/[^a-zA-Z0-9_-]/g, '_');
+                const rule = cfg.sections[sec.id] || { percentAdj: -10, label: sec.name.toUpperCase() };
+                const en = rule.enabled === true;
+                return `
+                    <div class="kpe-card p-6 shadow-sm">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <span class="text-[9px] font-black uppercase tracking-widest text-amber-600">${esc(sec.id)}</span>
+                                <h3 class="text-lg font-black text-slate-950">${esc(sec.name)}</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">${esc(sec.desc)}</p>
+                            </div>
+                            <label class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full ${en ? 'bg-amber-600 text-white' : 'bg-slate-100 text-slate-600'} text-[10px] font-black uppercase cursor-pointer">
+                                <input id="sec-en-${safeKey}" type="checkbox" ${en ? 'checked' : ''} onchange="saveSectionEffect('${esc(sec.id)}','${safeKey}')">
+                                <span>${en ? 'ON' : 'OFF'}</span>
+                            </label>
+                        </div>
+                        ${cardEditorsVisible ? buildScopedEditor('sec', sec.id, rule, 'saveSectionEffect', true) : ''}
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveSectionEffect(secId, safeKey) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            cfg.sections[secId] = readScopedEditor('sec', secId, safeKey, cfg.sections[secId] || {});
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast(`Updated section "${secId}" Price Effect.`);
+        }
+
+        function getFilteredProducts() {
+            const kpe = window.KediPriceEffects;
+            const q = (document.getElementById('kpe-search')?.value || '').trim().toLowerCase();
+            const mode = document.getElementById('kpe-filter')?.value || 'all';
+            const products = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+
+            return products.filter(p => {
+                const catOk = activeProductCat === 'All' || p.category === activeProductCat;
+                const searchOk = !q || p.name.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
+                const pricing = kpe.resolveProductPricing(p.id, p.category, p.price, 'price-effects.html');
+                const modeOk = mode === 'all' || (mode === 'upcoming' && !!p.upcoming) || (mode === 'flash' && !!pricing.fsOffer) || (mode === 'effect' && pricing.active);
+                return catOk && searchOk && modeOk;
+            });
+        }
+
+        function renderProductsMatrix() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const products = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const cats = ['All', ...new Set(products.map(p => p.category))];
+
+            document.getElementById('kpe-cat-pills').innerHTML = cats.map(c => `
+                <button type="button" onclick="activeProductCat='${esc(c)}';renderProductsMatrix();" class="kpe-cat-pill flex-shrink-0 px-4 py-2 rounded-full border border-slate-200 bg-white text-[10px] font-black uppercase tracking-wider text-slate-600 transition ${activeProductCat === c ? 'active' : ''}">${esc(c)}</button>
+            `).join('');
+
+            const filtered = getFilteredProducts();
+            const activeCount = filtered.filter(p => kpe.resolveProductPricing(p.id, p.category, p.price, 'price-effects.html').active).length;
+            document.getElementById('kpe-products-count').textContent = `Showing ${filtered.length} product(s) • ${activeCount} with active Price Effect`;
+
+            document.getElementById('kpe-products-grid').innerHTML = filtered.map(p => {
+                const pricing = kpe.resolveProductPricing(p.id, p.category, p.price, 'price-effects.html');
+                const r = pricing.rates;
+                const rule = cfg.products[p.id] || {
+                    enabled: false,
+                    mode: 'tri_currency',
+                    percentAdj: -10,
+                    priceNgn: 0,
+                    priceUsd: 0,
+                    pricePi: 0,
+                    style: 'emerald-live',
+                    label: 'CUSTOM RATE',
+                    flashInteraction: 'apply_on_flash',
+                    pages: cfg.global.pages
+                };
+                const safeKey = p.id.replace(/[^a-zA-Z0-9_-]/g, '_');
+                const en = rule.enabled === true;
+
+                return `
+                    <div class="kpe-card p-5 shadow-sm flex flex-col justify-between" data-product-id="${esc(p.id)}">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <div class="flex items-center gap-1.5 flex-wrap">${pricing.fsOffer ? `<span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-rose-100 text-rose-700"><i class="fas fa-bolt"></i> Flash -${pricing.fsOffer.discountPct}%</span>` : `<span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-slate-100 text-slate-500">Standard</span>`}${p.upcoming ? '<span class="text-[9px] font-black uppercase px-2 py-0.5 rounded-full bg-amber-100 text-amber-800">Upcoming</span>' : ''}</div>
+                                <label class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full ${en ? 'bg-emerald-600 text-white' : 'bg-slate-100 text-slate-600'} text-[9px] font-black uppercase cursor-pointer">
+                                    <input id="prd-en-${safeKey}" type="checkbox" ${en ? 'checked' : ''} onchange="saveProductEffect('${esc(p.id)}','${safeKey}')">
+                                    <span>${en ? 'Custom ON' : 'Custom OFF'}</span>
+                                </label>
+                            </div>
+
+                            ${pricing.active ? kpe.buildEffectBadge(pricing) : ''}
+
+                            <div class="flex items-start gap-3">
+                                <a href="shop-single.html?id=${esc(p.id)}" class="w-16 h-16 rounded-xl bg-slate-50 border border-slate-100 p-1.5 flex-shrink-0 flex items-center justify-center">
+                                    <img src="${esc(resolveImg(p.img))}" alt="${esc(p.name)}" class="max-h-full max-w-full object-contain" loading="lazy" onerror="this.src='public/assets/aistudio/inverter__4__1f0b6220.jpg'">
+                                </a>
+                                <div class="min-w-0 flex-1">
+                                    <span class="text-[9px] font-black uppercase text-emerald-600 block">${esc(p.category)}</span>
+                                    <h3 class="text-sm font-black text-slate-950 truncate"><a href="shop-single.html?id=${esc(p.id)}">${esc(p.name)}</a></h3>
+                                    <div class="mt-2 bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 text-[11px] font-extrabold text-slate-700">
+                                        <i class="fab fa-whatsapp text-emerald-600 mr-1"></i> Live Market Quote via WhatsApp
+                                    </div>
+                                </div>
+                            </div>
+
+                            ${cardEditorsVisible ? buildScopedEditor('prd', p.id, rule, 'saveProductEffect', true) : ''}
+                        </div>
+
+                        <div class="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-slate-100">
+                            <button type="button" onclick="if(window.requestServiceQuote){window.requestServiceQuote('${esc(p.id)}');}else if(window.addToCart){window.addToCart('${esc(p.id)}','${p.name.replace(/'/g,"\\'")}',0,'${esc(resolveImg(p.img))}',1);}" class="py-2 rounded-xl bg-slate-950 text-white text-[10px] font-black uppercase tracking-wider hover:bg-emerald-600 transition">
+                                <i class="fab fa-whatsapp mr-1"></i> Request Quote
+                            </button>
+                            <a href="shop-single.html?id=${esc(p.id)}" class="py-2 rounded-xl bg-slate-100 text-slate-800 text-[10px] font-black uppercase tracking-wider text-center hover:bg-slate-200 transition">
+                                View Spec
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function saveProductEffect(prodId, safeKey) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            cfg.products[prodId] = readScopedEditor('prd', prodId, safeKey, cfg.products[prodId] || {});
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast(`Saved Naira/Dollar/Pi effect for ${prodId.toUpperCase()}.`);
+        }
+
+        function bulkApplyPctFiltered(enableFlag) {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const pct = Number(document.getElementById('kpe-bulk-pct')?.value) || -15;
+            const filtered = getFilteredProducts();
+            filtered.forEach(p => {
+                const prev = cfg.products[p.id] || {};
+                if (enableFlag) {
+                    cfg.products[p.id] = {
+                        enabled: true,
+                        mode: 'percent',
+                        percentAdj: pct,
+                        priceNgn: 0,
+                        priceUsd: 0,
+                        pricePi: 0,
+                        style: prev.style || 'emerald-live',
+                        label: prev.label || (pct < 0 ? 'PRICE DROP' : 'RATE ADJUST'),
+                        flashInteraction: prev.flashInteraction || 'apply_on_flash',
+                        pages: prev.pages || [...cfg.global.pages]
+                    };
+                } else {
+                    if (cfg.products[p.id]) cfg.products[p.id].enabled = false;
+                }
+            });
+            kpe.saveConfig(cfg);
+            renderAll();
+            showKpeToast(enableFlag ? `Applied ${pct}% Price Effect to ${filtered.length} product(s).` : `Cleared Price Effect on ${filtered.length} product(s).`);
+        }
+
+        function resetAllPriceEffects() {
+            window.KediPriceEffects.resetConfig();
+            renderAll();
+            showKpeToast('Restored default Naira, Dollar & Pi settings.');
+        }
+
+        function updateHeroTelemetry() {
+            const kpe = window.KediPriceEffects;
+            const cfg = kpe.getConfig();
+            const r = kpe.getRates(cfg, 'price-effects.html');
+            const products = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const affectedCount = products.filter(p => kpe.resolveProductPricing(p.id, p.category, p.price, 'price-effects.html').active).length;
+            const flashCount = products.filter(p => window.KediFlashSale && window.KediFlashSale.getProductOffer(p.id, p.category, p.price, 'flashsale.html')).length;
+            const pageCount = Array.isArray(cfg.currencySettings.applyRatesToPages) ? cfg.currencySettings.applyRatesToPages.length : 0;
+
+            document.getElementById('hero-fx-summary').textContent =
+                `$1 = \u20A6${r.usdNgn.toLocaleString()} \u2022 1\u03C0 = $${r.piUsd.toLocaleString(undefined, { maximumFractionDigits: 2 })} (\u20A6${Math.round(r.piNgn).toLocaleString()})`;
+            document.getElementById('stat-affected-products').textContent = affectedCount;
+            document.getElementById('stat-fs-items').textContent = flashCount;
+            document.getElementById('stat-active-pages').textContent = pageCount;
+        }
+
+        function renderNewDropsSpotlight() {
+            const kpe = window.KediPriceEffects;
+            const host = document.getElementById('kpe-new-drops-grid');
+            if (!kpe || !host) return;
+            const cfg = kpe.getConfig();
+            const r = kpe.getRates(cfg, 'price-effects.html');
+            const products = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+            const drops = products.filter(p => p.isNewDrop);
+
+            host.innerHTML = drops.map(p => {
+                const pricing = kpe.resolveProductPricing(p.id, p.category, p.price, 'price-effects.html');
+                return `
+                    <a href="shop-single.html?id=${esc(p.id)}" class="rounded-2xl overflow-hidden bg-white/5 border border-white/10 hover:border-amber-400 transition flex flex-col">
+                        <img src="${esc(resolveImg(p.img))}" alt="${esc(p.name)}" loading="lazy" class="aspect-[3/4] w-full object-cover">
+                        <div class="p-2.5 space-y-1">
+                            <div class="text-[10px] font-black text-white truncate">${esc(p.name)}</div>
+                            <div class="text-[11px] font-black text-emerald-400">${kpe.formatCurrencyValue('NGN', pricing.effectiveNgn, r)}</div>
+                            <div class="text-[10px] font-bold text-amber-300 truncate">${kpe.formatCurrencyValue('USD', pricing.effectiveUsd, r)} &bull; ${kpe.formatCurrencyValue('PI', pricing.effectivePi, r)}</div>
+                        </div>
+                    </a>
+                `;
+            }).join('');
+        }
+
+        function renderAll() {
+            if (!window.KediPriceEffects) return;
+            renderCurrencyAndGlobalForms();
+            renderFlashSaleTargetPanel();
+            renderCategoriesPanel();
+            renderPagesPanel();
+            renderSectionsPanel();
+            renderNewDropsSpotlight();
+            renderProductsMatrix();
+            updateHeroTelemetry();
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-nav-drawer');
+            if (btn && drawer) {
+                btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+            }
+            renderAll();
+            window.addEventListener('kediFlashSaleUpdated', renderAll);
+            window.addEventListener('kediPriceEffectsUpdated', updateHeroTelemetry);
+            window.addEventListener('kediCatalogUpdated', renderAll);
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            let gate = { ok: false, reason: 'verification-failed' };
+            try {
+                gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            } catch (_) {
+                gate = { ok: false, reason: 'verification-failed' };
+            }
+            if (!gate.ok) {
+                const msg = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase authentication must be configured for admin access on this site.'
+                        : (gate.reason === 'verification-failed'
+                            ? 'Administrator verification failed. Access blocked.'
+                            : 'Your account does not have administrator privileges.'));
+                document.body.innerHTML = '<main class="min-h-screen flex items-center justify-center bg-[#faf8f5] p-6"><div class="max-w-xl w-full bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' + msg + '</p><a href="auth.html?redirect=' + encodeURIComponent('price-effects.html') + '" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div></main>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

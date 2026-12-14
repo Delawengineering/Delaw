@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advertising Management Dashboard | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="description" content="Centralized Advertising Management Dashboard for DE LAW Electrical & Rewinding Engineering Services. Configure ad networks, units, placements, page & section targeting, code integration, and compliance.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .code-editor {
+            font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+            background: #10243A;
+            color: #e2e8f0;
+            border: 1px solid #1e3a5f;
+            border-radius: 0.85rem;
+            padding: 0.9rem 1rem;
+            font-size: 0.78rem;
+            line-height: 1.55;
+            tab-size: 2;
+        }
+        .code-editor:focus { outline: none; border-color: #F28C28; box-shadow: 0 0 0 3px rgba(242,140,40,0.2); }
+        .nav-pill.active { background: #10243A; color: #ffffff; box-shadow: 0 6px 16px rgba(16,36,58,0.16); }
+        .nav-pill.active i { color: #F28C28; }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; }
+        .toggle-switch { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+        .toggle-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+        .toggle-track {
+            width: 42px; height: 24px; background: #cbd5e1; border-radius: 9999px;
+            transition: background 0.2s ease; position: relative;
+        }
+        .toggle-track::after {
+            content: ''; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px;
+            background: #ffffff; border-radius: 9999px; transition: transform 0.2s ease;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+        }
+        .toggle-switch input:checked + .toggle-track { background: #059669; }
+        .toggle-switch input:checked + .toggle-track::after { transform: translateX(18px); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Top Admin Header -->
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <button id="sidebar-toggle" type="button" class="lg:hidden w-9 h-9 rounded-lg bg-white/10 hover:bg-white/20 flex items-center justify-center" aria-label="Toggle navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">AD STUDIO</span></span>
+                </a>
+                <span id="config-status-pill" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Loading...</span>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+                <button id="btn-save-draft" type="button" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition"><i class="fas fa-file-alt mr-1.5"></i>Save as Draft</button>
+                <button id="btn-save-config" type="button" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold transition"><i class="fas fa-save mr-1.5"></i>Save Configuration</button>
+                <button id="btn-preview-changes" type="button" class="px-3 py-1.5 rounded-lg bg-sky-600 hover:bg-sky-500 text-xs font-bold transition"><i class="fas fa-eye mr-1.5"></i>Preview Changes</button>
+                <button id="btn-publish-ads" type="button" class="px-3.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-black transition shadow-sm"><i class="fas fa-rocket mr-1.5"></i>Publish Advertisements</button>
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-bold transition">Admin Hub</a>
+                <a href="../index.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-xs font-bold transition">Website</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div id="admin-shell" class="flex-1 max-w-[1440px] w-full mx-auto flex relative">
+
+        <!-- Sidebar Navigation -->
+        <aside id="admin-sidebar" class="hidden lg:flex flex-col w-64 shrink-0 bg-white border-r border-stone-200 p-4 gap-1.5 sticky top-[61px] h-[calc(100vh-61px)] overflow-y-auto z-30">
+            <div class="px-3 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Advertising Console</div>
+            <button type="button" data-tab="overview" class="nav-pill active w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-chart-pie w-4"></i><span>Overview</span></button>
+            <button type="button" data-tab="networks" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-network-wired w-4"></i><span>Ad Networks</span></button>
+            <button type="button" data-tab="units" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-th-large w-4"></i><span>Ad Units</span></button>
+            <button type="button" data-tab="placements" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-layer-group w-4"></i><span>Ad Placements</span></button>
+            <button type="button" data-tab="pages" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-sitemap w-4"></i><span>Pages &amp; Sections</span></button>
+            <button type="button" data-tab="code" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-code w-4"></i><span>Code Integration</span></button>
+            <button type="button" data-tab="preview" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-desktop w-4"></i><span>Preview</span></button>
+            <button type="button" data-tab="compliance" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-shield-alt w-4"></i><span>Compliance</span></button>
+            <button type="button" data-tab="settings" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3 transition"><i class="fas fa-sliders-h w-4"></i><span>Settings</span></button>
+
+            <div class="mt-auto pt-4 border-t border-stone-200 space-y-2">
+                <div class="px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-200 text-[11px] space-y-1">
+                    <div class="font-black text-stone-800 flex items-center justify-between">
+                        <span>Global Ads</span>
+                        <label class="toggle-switch">
+                            <input id="sidebar-global-toggle" type="checkbox">
+                            <span class="toggle-track"></span>
+                        </label>
+                    </div>
+                    <p class="text-[10px] text-stone-500">Draft changes stay local until you click <strong>Publish Advertisements</strong>.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-1.5">
+                    <button id="btn-export-config" type="button" class="px-2.5 py-2 rounded-lg border border-stone-200 bg-white hover:bg-stone-50 text-[11px] font-bold text-stone-700"><i class="fas fa-download mr-1"></i>Export</button>
+                    <label class="px-2.5 py-2 rounded-lg border border-stone-200 bg-white hover:bg-stone-50 text-[11px] font-bold text-stone-700 text-center cursor-pointer">
+                        <i class="fas fa-upload mr-1"></i>Import
+                        <input id="input-import-config" type="file" accept="application/json,.json" class="hidden">
+                    </label>
+                </div>
+                <button id="btn-restore-prev" type="button" class="w-full px-3 py-2 rounded-lg border border-amber-300 bg-amber-50 hover:bg-amber-100 text-[11px] font-bold text-amber-900"><i class="fas fa-history mr-1"></i>Restore Previous</button>
+                <button id="btn-disable-all" type="button" class="w-full px-3 py-2 rounded-lg border border-rose-200 bg-rose-50 hover:bg-rose-100 text-[11px] font-bold text-rose-800"><i class="fas fa-power-off mr-1"></i>Disable All Ads</button>
+                <button id="btn-reset-config" type="button" class="w-full px-3 py-2 rounded-lg border border-stone-200 hover:bg-stone-100 text-[11px] font-bold text-stone-600"><i class="fas fa-undo mr-1"></i>Reset Defaults</button>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main id="admin-main" class="flex-1 p-4 md:p-8 space-y-6 min-w-0">
+
+            <!-- Storage & Security Notice -->
+            <div class="bg-white rounded-2xl border border-stone-200 p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                <div class="flex items-center gap-3 text-xs">
+                    <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-black"><i class="fas fa-lock"></i></span>
+                    <div>
+                        <div class="font-black text-stone-900">Centralized Static + Client Persistence Architecture</div>
+                        <div class="text-stone-500">Baseline defaults load from <code>/data/advertising/*.json</code>. Admin edits are stored in browser draft/published storage (no private API keys or secret tokens stored in JSON).</div>
+                    </div>
+                </div>
+                <div id="admin-auth-badge" class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold">Checking Admin Access...</div>
+            </div>
+
+            <!-- TAB 1: OVERVIEW -->
+            <section id="tab-overview" class="tab-panel active space-y-6">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Executive Summary</p>
+                    <h1 class="font-editorial text-3xl font-black text-stone-950">Advertising Overview</h1>
+                </div>
+                <div id="overview-kpis" class="grid grid-cols-2 md:grid-cols-4 xl:grid-cols-7 gap-3"></div>
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <div class="lg:col-span-7 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h2 class="font-bold text-base text-stone-950">Active Placements &amp; Network Health</h2>
+                            <button type="button" onclick="window.HFHAdAdmin.switchTab('placements')" class="text-xs font-bold text-amber-700 hover:underline">Manage Placements &rarr;</button>
+                        </div>
+                        <div id="overview-placements-summary" class="space-y-2.5 text-xs"></div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+                        <div class="flex items-center justify-between">
+                            <h2 class="font-bold text-base text-stone-950">Recent Audit Log</h2>
+                            <button type="button" onclick="window.HFHAdAdmin.switchTab('settings')" class="text-xs font-bold text-amber-700 hover:underline">Full Log &rarr;</button>
+                        </div>
+                        <div id="overview-audit-log" class="space-y-2 text-xs max-h-64 overflow-y-auto"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 2: AD NETWORKS -->
+            <section id="tab-networks" class="tab-panel space-y-6">
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Platform Integrations</p>
+                        <h1 class="font-editorial text-3xl font-black text-stone-950">Advertising Networks</h1>
+                        <p class="text-xs text-stone-600 mt-1">Configure AdSense, AdMob (Mobile App SDK only), Google Ad Manager, Media.net, Ezoic, Amazon Publisher Services, PropellerAds, or add custom providers.</p>
+                    </div>
+                    <button id="btn-add-network" type="button" class="px-4 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black hover:bg-amber-600 transition">+ Add Custom Network</button>
+                </div>
+                <div id="networks-grid" class="grid grid-cols-1 xl:grid-cols-2 gap-5"></div>
+            </section>
+
+            <!-- TAB 3: AD UNITS -->
+            <section id="tab-units" class="tab-panel space-y-6">
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Format &amp; Dimension Library</p>
+                        <h1 class="font-editorial text-3xl font-black text-stone-950">Advertisement Units</h1>
+                        <p class="text-xs text-stone-600 mt-1">Create and configure Banner, Interstitial, Native, Video, and Special format units. Web-supported units are clearly separated from Mobile/SDK-only formats.</p>
+                    </div>
+                    <button id="btn-new-unit" type="button" class="px-4 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black hover:bg-amber-600 transition">+ Create Ad Unit</button>
+                </div>
+
+                <!-- Format Category Filter + Reference Library -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-4 space-y-4 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div class="flex flex-wrap gap-1.5" id="unit-category-pills">
+                            <button type="button" data-ucat="all" class="px-3 py-1.5 rounded-lg bg-stone-950 text-white text-xs font-bold">All Formats</button>
+                            <button type="button" data-ucat="banner" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Banner Ads</button>
+                            <button type="button" data-ucat="interstitial" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Interstitial Ads</button>
+                            <button type="button" data-ucat="native" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Native Ads</button>
+                            <button type="button" data-ucat="video" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Video Ads</button>
+                            <button type="button" data-ucat="other" class="px-3 py-1.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">Other Formats</button>
+                        </div>
+                        <input id="unit-search" type="search" placeholder="Search ad units or dimensions..." class="px-3.5 py-1.5 rounded-xl border border-stone-200 text-xs min-w-[220px]">
+                    </div>
+                    <div id="format-presets-bar" class="flex flex-wrap gap-1.5 pt-2 border-t border-stone-100"></div>
+                </div>
+
+                <div id="units-list" class="grid grid-cols-1 xl:grid-cols-2 gap-4"></div>
+            </section>
+
+            <!-- TAB 4: AD PLACEMENTS -->
+            <section id="tab-placements" class="tab-panel space-y-6">
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Visual Placement Manager</p>
+                        <h1 class="font-editorial text-3xl font-black text-stone-950">Advertisement Placements</h1>
+                        <p class="text-xs text-stone-600 mt-1">Assign unique IDs (AD-001, AD-002...), pages, sections, devices, priority order, and display frequency.</p>
+                    </div>
+                    <button id="btn-new-placement" type="button" class="px-4 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black hover:bg-amber-600 transition">+ New Placement</button>
+                </div>
+                <div id="placements-list" class="space-y-4"></div>
+            </section>
+
+            <!-- TAB 5: PAGES & SECTIONS -->
+            <section id="tab-pages" class="tab-panel space-y-6">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Granular Targeting</p>
+                    <h1 class="font-editorial text-3xl font-black text-stone-950">Pages &amp; Sections Selection</h1>
+                </div>
+
+                <!-- Website-wide Controls -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm grid grid-cols-1 md:grid-cols-5 gap-4 items-center">
+                    <label class="flex items-center gap-2.5 text-xs font-bold cursor-pointer"><input id="pg-global-enabled" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Enable Ads Site-Wide</span></label>
+                    <label class="flex items-center gap-2.5 text-xs font-bold cursor-pointer"><input id="pg-all-eligible" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>All Eligible Pages</span></label>
+                    <label class="flex items-center gap-2.5 text-xs font-bold cursor-pointer"><input id="pg-dev-desktop" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Desktop</span></label>
+                    <label class="flex items-center gap-2.5 text-xs font-bold cursor-pointer"><input id="pg-dev-tablet" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Tablet</span></label>
+                    <label class="flex items-center gap-2.5 text-xs font-bold cursor-pointer"><input id="pg-dev-mobile" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Mobile</span></label>
+                </div>
+
+                <!-- Individual Pages Scanner -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <h2 class="font-bold text-base text-stone-950">Discovered Website Pages (<span id="pages-count">0</span>)</h2>
+                            <p class="text-xs text-stone-500">Select where advertisements are permitted. Policy-sensitive pages (Checkout, Auth, Admin) are flagged.</p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <input id="page-search" type="search" placeholder="Filter pages..." class="px-3 py-1.5 rounded-xl border border-stone-200 text-xs">
+                            <button id="btn-scan-pages" type="button" class="px-3 py-1.5 rounded-xl bg-stone-950 text-white text-xs font-bold hover:bg-amber-600 transition"><i class="fas fa-sync-alt mr-1"></i>Scan Pages</button>
+                            <button id="btn-add-custom-page" type="button" class="px-3 py-1.5 rounded-xl border border-stone-300 text-xs font-bold hover:bg-stone-100">+ Add Page URL</button>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs">
+                            <thead class="bg-stone-50 text-stone-500 uppercase text-[10px] font-black">
+                                <tr>
+                                    <th class="p-3">Enable</th>
+                                    <th class="p-3">Page Name</th>
+                                    <th class="p-3">Page URL</th>
+                                    <th class="p-3">Page Type</th>
+                                    <th class="p-3">Status</th>
+                                    <th class="p-3">Active Placements</th>
+                                </tr>
+                            </thead>
+                            <tbody id="pages-table-body" class="divide-y divide-stone-100"></tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Individual Sections -->
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-4">
+                    <div>
+                        <h2 class="font-bold text-base text-stone-950">Website Section Slots (<span id="sections-count">0</span>)</h2>
+                        <p class="text-xs text-stone-500">Enable or disable advertisement injection for specific layout sections across the website.</p>
+                    </div>
+                    <div id="sections-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3"></div>
+                </div>
+            </section>
+
+            <!-- TAB 6: CODE INTEGRATION -->
+            <section id="tab-code" class="tab-panel space-y-6">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Exact Script Preservation</p>
+                    <h1 class="font-editorial text-3xl font-black text-stone-950">Advertisement Code Integration</h1>
+                    <p class="text-xs text-stone-600 mt-1">Provider scripts are preserved verbatim without modification, minification, or rewriting.</p>
+                </div>
+
+                <div class="grid grid-cols-1 gap-5">
+                    <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-2">
+                        <label class="block text-xs font-black uppercase tracking-wider text-stone-800">A. &lt;head&gt; ... &lt;/head&gt; Integration (Verification Meta, AdSense Init, GPT, Header Bidding)</label>
+                        <textarea id="code-head" rows="6" class="code-editor w-full" placeholder="<!-- Paste exact provider <script> or <meta> tags for <head> -->"></textarea>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-2">
+                        <label class="block text-xs font-black uppercase tracking-wider text-stone-800">B1. Immediately After Opening &lt;body&gt;</label>
+                        <textarea id="code-body-start" rows="5" class="code-editor w-full" placeholder="<!-- Paste scripts or tags to inject immediately after <body> -->"></textarea>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-2">
+                        <label class="block text-xs font-black uppercase tracking-wider text-stone-800">B2. Immediately Before Closing &lt;/body&gt;</label>
+                        <textarea id="code-body-end" rows="5" class="code-editor w-full" placeholder="<!-- Paste scripts to inject before     <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body> -->"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TAB 7: PREVIEW -->
+            <section id="tab-preview" class="tab-panel space-y-6">
+                <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Non-Live Sandbox</p>
+                        <h1 class="font-editorial text-3xl font-black text-stone-950">Advertisement Preview System</h1>
+                    </div>
+                    <div class="flex flex-wrap gap-2">
+                        <select id="preview-placement-select" class="px-3 py-2 rounded-xl border border-stone-200 bg-white text-xs font-bold"></select>
+                        <div class="flex bg-white border border-stone-200 rounded-xl p-1 gap-1">
+                            <button type="button" data-vp="desktop" class="vp-btn px-3 py-1 rounded-lg bg-stone-950 text-white text-xs font-bold">Desktop</button>
+                            <button type="button" data-vp="tablet" class="vp-btn px-3 py-1 rounded-lg text-stone-600 text-xs font-bold">Tablet</button>
+                            <button type="button" data-vp="mobile" class="vp-btn px-3 py-1 rounded-lg text-stone-600 text-xs font-bold">Mobile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-amber-50 border border-amber-200 rounded-2xl p-3.5 text-xs text-amber-900 font-semibold flex items-center gap-2">
+                    <i class="fas fa-info-circle"></i>
+                    <span>PREVIEW MODE ONLY — No live ad impressions are generated. Placeholder creatives are shown when network live codes are absent.</span>
+                </div>
+
+                <div id="preview-stage" class="bg-stone-200/70 rounded-3xl border border-stone-300 p-6 flex justify-center overflow-x-auto"></div>
+            </section>
+
+            <!-- TAB 8: COMPLIANCE -->
+            <section id="tab-compliance" class="tab-panel space-y-6">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Policy &amp; Legal Safeguards</p>
+                    <h1 class="font-editorial text-3xl font-black text-stone-950">Advertising Policy &amp; Compliance</h1>
+                </div>
+                <div id="compliance-warnings" class="space-y-3"></div>
+                <div id="compliance-checklist" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+            </section>
+
+            <!-- TAB 9: SETTINGS -->
+            <section id="tab-settings" class="tab-panel space-y-6">
+                <div>
+                    <p class="text-[10px] font-black uppercase tracking-[0.25em] text-amber-700">Advanced Controls &amp; Audit</p>
+                    <h1 class="font-editorial text-3xl font-black text-stone-950">Advertising Settings</h1>
+                </div>
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Ad Loading Strategy</label>
+                        <select id="set-loading-strategy" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                            <option value="lazy">Lazy Load (IntersectionObserver)</option>
+                            <option value="async">Async Immediate</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Max Placements Per Page</label>
+                        <input id="set-max-ads" type="number" min="1" max="12" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Frequency Cap (Minutes, 0 = Off)</label>
+                        <input id="set-freq-cap" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Custom Container CSS Class</label>
+                        <input id="set-css-class" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-black uppercase text-stone-500 mb-1">Container ID Prefix</label>
+                        <input id="set-id-prefix" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold">
+                    </div>
+                    <div class="flex flex-col justify-end gap-2">
+                        <label class="flex items-center gap-2 text-xs font-bold cursor-pointer"><input id="set-consent-req" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Require Cookie Consent for Personalized Ads</span></label>
+                        <label class="flex items-center gap-2 text-xs font-bold cursor-pointer"><input id="set-adblock-detect" type="checkbox" class="w-4 h-4 accent-emerald-600"><span>Enable Ad Blocker Detection Event</span></label>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <h2 class="font-bold text-base text-stone-950">Exclusions (Comma-Separated)</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-[11px] font-bold text-stone-600 mb-1">Excluded Pages</label>
+                            <textarea id="set-excluded-pages" rows="3" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-mono"></textarea>
+                        </div>
+                        <div>
+                            <label class="block text-[11px] font-bold text-stone-600 mb-1">Excluded Sections</label>
+                            <textarea id="set-excluded-sections" rows="3" class="w-full px-3 py-2 rounded-xl border border-stone-200 text-xs font-mono"></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 p-6 shadow-sm space-y-3">
+                    <div class="flex items-center justify-between">
+                        <h2 class="font-bold text-base text-stone-950">Configuration Audit Log</h2>
+                        <button id="btn-clear-audit" type="button" class="text-xs font-bold text-rose-600 hover:underline">Clear Log</button>
+                    </div>
+                    <div id="settings-audit-log" class="space-y-2 text-xs max-h-72 overflow-y-auto"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Modal for Editing Ad Unit or Placement -->
+    <div id="ad-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-2xl w-full max-h-[90vh] overflow-y-auto p-6 space-y-4 shadow-2xl">
+            <div class="flex items-center justify-between">
+                <h2 id="ad-modal-title" class="font-editorial text-xl font-black text-stone-950">Configure</h2>
+                <button id="ad-modal-close" type="button" class="w-8 h-8 rounded-full bg-stone-100 hover:bg-stone-200 font-black">&times;</button>
+            </div>
+            <div id="ad-modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="ad-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/advertising-engine.js"></script>
+    <script defer src="../assets/js/advertising-dashboard.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+</body>
+</html>

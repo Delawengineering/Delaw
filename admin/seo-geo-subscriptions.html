@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO/GEO Subscription Management | Jude IntelliSoft Limited</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .nav-pill.active { background: #10243A; color: #ffffff; }
+        .nav-pill.active i { color: #F28C28; }
+        .tab-panel { display: none; }
+        .tab-panel.active { display: block; }
+        .toggle-switch { position: relative; display: inline-flex; align-items: center; cursor: pointer; }
+        .toggle-switch input { position: absolute; opacity: 0; width: 0; height: 0; }
+        .toggle-track { width: 38px; height: 21px; background: #cbd5e1; border-radius: 9999px; transition: background 0.2s; position: relative; }
+        .toggle-track::after { content: ''; position: absolute; top: 2.5px; left: 2.5px; width: 16px; height: 16px; background: #fff; border-radius: 9999px; transition: transform 0.2s; box-shadow: 0 1px 2px rgba(0,0,0,0.2); }
+        .toggle-switch input:checked + .toggle-track { background: #059669; }
+        .toggle-switch input:checked + .toggle-track::after { transform: translateX(17px); }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <div>
+                        <div class="font-editorial text-base font-extrabold tracking-tight text-white">SEO/GEO <span class="text-[#F28C28]">SUBSCRIPTION MANAGEMENT</span></div>
+                        <div class="text-[9px] uppercase tracking-[0.2em] text-slate-300">Jude IntelliSoft Limited &bull; 09015092132 &bull; Oladelejude@yahoo.com</div>
+                    </div>
+                </a>
+                <span id="sg-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+
+            <nav aria-label="Centralized Website Management" class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Admin Hub</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Media</a>
+                <a href="advertising.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Advertising</a>
+                <a href="email-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Email</a>
+                <a href="popup-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Popups</a>
+                <a href="newsletter-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Newsletter</a>
+                <a href="seo-geo-subscriptions.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black">SEO/GEO</a>
+                <a href="developer-commissions.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">10% Commissions</a>
+                <a href="../seo-geo-subscriptions.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-white ml-1">Owner Portal</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="sg-access-gate" class="hidden max-w-lg mx-auto my-16 bg-white rounded-3xl border border-stone-200 p-8 text-center shadow-xl space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-shield-alt"></i></div>
+        <h1 class="font-editorial text-2xl font-black text-stone-950">Administrator Access Required</h1>
+        <p id="sg-gate-reason" class="text-xs text-stone-600">Sign in with an administrator account to manage SEO/GEO subscriptions.</p>
+        <a href="../auth.html?redirect=admin/seo-geo-subscriptions.html" class="inline-block px-5 py-2.5 rounded-xl bg-[#0b0d12] text-white text-xs font-black">Sign In</a>
+    </div>
+
+    <div id="sg-admin-shell" class="flex-1 max-w-[1440px] w-full mx-auto flex flex-col lg:flex-row gap-6 p-4 md:p-6">
+
+        <!-- Sidebar -->
+        <aside class="w-full lg:w-64 shrink-0 bg-white rounded-2xl border border-stone-200 p-4 shadow-sm flex flex-col gap-1.5 h-fit">
+            <div class="px-3 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Provider Console</div>
+            <button type="button" data-tab="websites" class="nav-pill active w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-globe w-4"></i><span>Websites &amp; Billing</span></button>
+            <button type="button" data-tab="files" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-sitemap w-4"></i><span>SEO/GEO File Tree</span></button>
+            <button type="button" data-tab="payments" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-check-double w-4"></i><span>Payment Confirmation</span></button>
+            <button type="button" data-tab="emails" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-bell w-4"></i><span>Email &amp; Reminders</span></button>
+            <button type="button" data-tab="audit" class="nav-pill w-full text-left px-3.5 py-2.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-stone-100 flex items-center gap-3"><i class="fas fa-history w-4"></i><span>Audit Logs</span></button>
+
+            <div class="mt-4 pt-4 border-t border-stone-200 px-2 space-y-1 text-[11px] text-stone-500">
+                <div class="font-black text-stone-900">Jude IntelliSoft Limited</div>
+                <div>Professional SEO &amp; GEO Management</div>
+                <div>Phone: <strong>09015092132</strong></div>
+                <div>Email: <strong>Oladelejude@yahoo.com</strong></div>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="flex-1 min-w-0 space-y-6">
+            <!-- 6 KPI Cards -->
+            <div id="sg-kpis" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-3"></div>
+
+            <!-- TAB 1: WEBSITES & BILLING -->
+            <section id="tab-websites" class="tab-panel active space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Client Registry &amp; Monthly Billing</p>
+                        <h1 class="font-editorial text-2xl font-black text-stone-950">Registered Websites &amp; Subscriptions</h1>
+                    </div>
+                    <button id="btn-add-website" type="button" class="px-4 py-2 rounded-xl bg-[#0b0d12] hover:bg-stone-800 text-white text-xs font-black"><i class="fas fa-plus mr-1.5"></i>Register Website</button>
+                </div>
+                <div id="websites-list" class="grid grid-cols-1 gap-4"></div>
+            </section>
+
+            <!-- TAB 2: HIERARCHICAL SEO/GEO FILE TREE -->
+            <section id="tab-files" class="tab-panel space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-4">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Automatic Project Scan &amp; Service Control</p>
+                            <h2 class="font-editorial text-2xl font-black text-stone-950">SEO/GEO Folder &amp; File Tree</h2>
+                            <p class="text-xs text-stone-500">Suspending a service stops provider-managed automation only. Existing sitemaps, indexed URLs, and SEO files are preserved.</p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <select id="tree-website-select" class="px-3 py-2 rounded-xl border border-stone-200 text-xs font-bold bg-white"></select>
+                            <button id="btn-activate-all" type="button" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black">Activate All</button>
+                            <button id="btn-deactivate-all" type="button" class="px-3 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-white text-xs font-black">Deactivate All</button>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-3">
+                        <input id="tree-search" type="search" placeholder="Search files (sitemap.xml, llms.txt, schema...)" class="px-3.5 py-2 rounded-xl border border-stone-200 text-xs flex-1 min-w-[220px]">
+                        <select id="tree-cat-filter" class="px-3.5 py-2 rounded-xl border border-stone-200 text-xs font-bold bg-white">
+                            <option value="all">All Categories</option>
+                            <option value="Technical SEO">Technical SEO</option>
+                            <option value="Programmatic SEO">Programmatic SEO</option>
+                            <option value="GEO / AI SEO">GEO / AI SEO</option>
+                            <option value="Structured Data">Structured Data</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div id="seo-tree-container" class="space-y-4"></div>
+            </section>
+
+            <!-- TAB 3: ADMIN PAYMENT CONFIRMATION -->
+            <section id="tab-payments" class="tab-panel space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Gateway Verification Queue</p>
+                        <h2 class="font-editorial text-2xl font-black text-stone-950">Admin Payment Confirmation</h2>
+                        <p class="text-xs text-stone-500">Payments verified by Paystack/Flutterwave enter <strong>Awaiting Admin Confirmation</strong> before services can be activated.</p>
+                    </div>
+                    <button id="btn-refresh-payments" type="button" class="px-3.5 py-2 rounded-xl bg-[#0b0d12] text-white text-xs font-bold">Refresh Queue</button>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 shadow-sm overflow-x-auto">
+                    <table class="w-full text-left text-xs">
+                        <thead class="bg-stone-50 border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <tr>
+                                <th class="px-4 py-3">Website Owner &amp; URL</th>
+                                <th class="px-4 py-3">Amount</th>
+                                <th class="px-4 py-3">Gateway &amp; Ref</th>
+                                <th class="px-4 py-3">Payment Date</th>
+                                <th class="px-4 py-3">Status</th>
+                                <th class="px-4 py-3 text-right">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="payments-tbody" class="divide-y divide-stone-100"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- TAB 4: EMAIL NOTIFICATION SYSTEM & REMINDERS -->
+            <section id="tab-emails" class="tab-panel space-y-5">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-wrap items-center justify-between gap-3">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.2em] text-amber-700">Automated Billing Alerts</p>
+                        <h2 class="font-editorial text-2xl font-black text-stone-950">Email Notification Controls</h2>
+                        <p class="text-xs text-stone-500">Default Owner Email: <code>delawjoseph0@gmail.com</code> &bull; Provider: Jude IntelliSoft Limited</p>
+                    </div>
+                    <div class="flex gap-2">
+                        <button id="btn-run-reminders" type="button" class="px-3.5 py-2 rounded-xl bg-sky-600 hover:bg-sky-500 text-white text-xs font-black">Run Due-Date Reminder Check</button>
+                        <button id="btn-send-seo-test" type="button" class="px-3.5 py-2 rounded-xl bg-[#0b0d12] text-white text-xs font-bold">Send Test Email</button>
+                    </div>
+                </div>
+
+                <div id="seo-email-templates-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-3">
+                    <h3 class="font-bold text-sm text-stone-950">Sent Notification History</h3>
+                    <div id="seo-email-history" class="space-y-2 text-xs max-h-72 overflow-y-auto"></div>
+                </div>
+            </section>
+
+            <!-- TAB 5: AUDIT LOGS -->
+            <section id="tab-audit" class="tab-panel space-y-4">
+                <div class="bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-3">
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Administrator Activity &amp; Audit Log</h2>
+                    <div id="seo-audit-list" class="space-y-2 text-xs max-h-[540px] overflow-y-auto"></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Register / Edit Website Modal -->
+    <div id="website-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl border border-stone-200 max-w-lg w-full p-6 space-y-4 shadow-2xl max-h-[92vh] overflow-y-auto">
+            <div class="flex items-center justify-between">
+                <h2 class="font-editorial text-xl font-black">Register / Edit Website Subscription</h2>
+                <button id="wm-close" type="button" class="w-8 h-8 rounded-full bg-stone-100 font-black">&times;</button>
+            </div>
+            <form id="wm-form" class="space-y-3 text-xs">
+                <input id="wm-client-id" type="hidden">
+                <input id="wm-sub-id" type="hidden">
+                <div class="grid grid-cols-2 gap-3">
+                    <div><label class="block font-bold text-stone-600 mb-1">Business / Website Name</label><input id="wm-biz" required class="w-full px-3 py-2 rounded-xl border border-stone-200" value="DE LAW Electrical &amp; Rewinding Engineering Services"></div>
+                    <div><label class="block font-bold text-stone-600 mb-1">Website URL</label><input id="wm-url" required class="w-full px-3 py-2 rounded-xl border border-stone-200" value="https://delawengineering.netlify.app"></div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div><label class="block font-bold text-stone-600 mb-1">Owner Name</label><input id="wm-owner" required class="w-full px-3 py-2 rounded-xl border border-stone-200" value="DE LAW Electrical &amp; Rewinding Engineering Services"></div>
+                    <div><label class="block font-bold text-stone-600 mb-1">Owner Notification Email</label><input id="wm-email" type="email" required class="w-full px-3 py-2 rounded-xl border border-stone-200" value="delawjoseph0@gmail.com"></div>
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div><label class="block font-bold text-stone-600 mb-1">Contact Phone</label><input id="wm-phone" class="w-full px-3 py-2 rounded-xl border border-stone-200" value="08167404788"></div>
+                    <div><label class="block font-bold text-stone-600 mb-1">Monthly Price (₦)</label><input id="wm-price" type="number" min="0" required class="w-full px-3 py-2 rounded-xl border border-stone-200" value="75000"></div>
+                    <div><label class="block font-bold text-stone-600 mb-1">Grace Period (Days)</label><input id="wm-grace" type="number" min="0" class="w-full px-3 py-2 rounded-xl border border-stone-200" value="5"></div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div><label class="block font-bold text-stone-600 mb-1">Commencement Date</label><input id="wm-start" type="date" required class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                    <div><label class="block font-bold text-stone-600 mb-1">Payment Due Date</label><input id="wm-due" type="date" required class="w-full px-3 py-2 rounded-xl border border-stone-200"></div>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button id="wm-cancel" type="button" class="px-4 py-2 rounded-xl border border-stone-200 font-bold">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-emerald-600 text-white font-black">Save Website</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="sg-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/seo-geo-file-tree.js"></script>
+    <script defer src="../assets/js/seo-geo-admin.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

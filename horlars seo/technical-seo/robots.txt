@@ -1,0 +1,44 @@
+User-agent: *
+Allow: /
+
+# Internal SEO Databases
+Disallow: /seo/manifest.json
+Disallow: /seo/categories.json
+Disallow: /seo/fashion-keywords.json
+Disallow: /seo/breadcrumb.json
+Disallow: /seo/breadcrumb-schema.json
+Disallow: /seo/clothing-store-schema.json
+Disallow: /seo/collection.json
+Disallow: /seo/faq-schema.json
+Disallow: /seo/image.json
+Disallow: /seo/geo-regions.json
+Disallow: /seo/local-business-geo-schema.json
+Disallow: /seo/organization.json
+Disallow: /seo/pages-metadata.json
+Disallow: /seo/product.json
+Disallow: /seo/product-list-schema.json
+Disallow: /seo/products.json
+Disallow: /seo/video.json
+Disallow: /seo/website.json
+Disallow: /seo/seo-keywords.json
+Disallow: /seo/categories-metadata.json
+Disallow: /seo/seo-keywords.csv
+Disallow: /seo/categories.csv
+Disallow: /seo/fashion-faq.csv
+Disallow: /seo/long-tail-keywords.csv
+Disallow: /seo/nigeria-geo-fashion-trends.csv
+Disallow: /seo/paa.csv
+Disallow: /seo/shipping-and-payment-faq.csv
+Disallow: /seo/sizing-and-tailoring-faq.csv
+
+# Sitemap Locations
+Sitemap: https://horllarxfashionhome.netlify.app/sitemap.xml
+Sitemap: https://horllarxfashionhome.netlify.app/sitemap-index.xml
+Sitemap: https://horllarxfashionhome.netlify.app/promo-sitemap.xml
+Sitemap: https://horllarxfashionhome.netlify.app/horlars%20seo/sitemap/categories-sitemap.xml
+Sitemap: https://horllarxfashionhome.netlify.app/horlars%20seo/sitemap/geo-sitemap.xml
+
+# AI Discovery
+LLMs-TXT: https://horllarxfashionhome.netlify.app/llms.txt
+Fire-MD: https://horllarxfashionhome.netlify.app/fire.md
+Fashion-KB: https://horllarxfashionhome.netlify.app/horlars%20seo/ai-search/fashion-knowledge-base.md

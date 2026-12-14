@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Track Service Job | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="description" content="Track your DE LAW motor rewinding, electrical installation, solar inverter, pump or appliance service job in real time and print formal invoices or receipts. Call 08167404788.">
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/currency-switch-btn.css">
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="stylesheet" href="assets/css/site-directory.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; overflow-x: hidden; }
+        .active-currency { background: #ffffff !important; color: #10243A !important; box-shadow: 0 1px 4px rgba(16,36,58,0.16); font-weight: 800 !important; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- ======= TOP ENGINEERING UTILITY BAR ======= -->
+    <div class="bg-[#0B1827] text-slate-300 text-[11px] font-semibold border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-[#F28C28]"><i class="fas fa-tools"></i><span>Live Workshop &amp; Field Job Tracker</span></span>
+                <a href="tel:+2348167404788" class="hover:text-[#F28C28] text-white tabular-nums"><i class="fas fa-phone-alt text-[#F28C28] mr-1 text-[10px]"></i>08167404788</a>
+                <a href="mailto:delawjoseph0@gmail.com" class="hidden sm:inline hover:text-[#F28C28] text-slate-200"><i class="fas fa-envelope text-[#F28C28] mr-1 text-[10px]"></i>delawjoseph0@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <div class="flex items-center gap-1 bg-white/10 p-0.5 rounded-full border border-white/10">
+                    <button type="button" data-currency-set="NGN" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#8358;</button>
+                    <button type="button" data-currency-set="USD" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">$</button>
+                    <button type="button" data-currency-set="PI" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#960;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= STICKY HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-3 gap-4">
+                <div class="flex items-center gap-3">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 text-[#10243A] flex items-center justify-center" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+                    <a href="index.html" class="flex items-center gap-3 no-underline">
+                        <div class="delaw-logo-frame h-11 w-14">
+                            <img src="public/assets/aistudio/logo_4fbc1c26.jpg" data-delaw-slot="logo-light" alt="DE LAW Electrical &amp; Rewinding Engineering Services" class="delaw-logo-img">
+                        </div>
+                        <div class="leading-tight">
+                            <div class="font-display text-base md:text-lg font-extrabold text-[#10243A]">DE LAW</div>
+                            <div class="text-[9px] font-bold uppercase tracking-[0.18em] text-[#697586]">Electrical &amp; Rewinding Eng.</div>
+                        </div>
+                    </a>
+                </div>
+                <nav class="hidden lg:flex items-center gap-6 text-[11px] font-bold uppercase tracking-[0.12em] text-slate-600">
+                    <a href="index.html" class="hover:text-[#F28C28] transition">Home</a>
+                    <a href="shop.html" class="hover:text-[#F28C28] transition">Services</a>
+                    <a href="home-2.html" class="hover:text-[#F28C28] transition">Showcases</a>
+                    <a href="order-tracking.html" class="text-[#10243A] border-b-2 border-[#F28C28] pb-1">Track Job</a>
+                    <a href="account.html" class="hover:text-[#F28C28] transition">Client Portal</a>
+                    <a href="about.html" class="hover:text-[#F28C28] transition">About Us</a>
+                    <a href="contact.html" class="hover:text-[#F28C28] transition">Contact</a>
+                </nav>
+                <div class="flex items-center gap-2">
+                    <button type="button" data-open-search class="w-10 h-10 rounded-full bg-slate-100 text-[#10243A] flex items-center justify-center" aria-label="Search"><i class="fas fa-search text-sm"></i></button>
+                    <button type="button" data-open-wishlist class="relative w-10 h-10 rounded-full bg-slate-100 text-[#10243A] flex items-center justify-center" aria-label="Saved Services"><i class="far fa-bookmark"></i><span class="wish-count absolute -top-1 -right-1 bg-[#F28C28] text-white text-[9px] font-extrabold w-4 h-4 rounded-full flex items-center justify-center">0</span></button>
+                    <a href="cart.html" class="relative w-10 h-10 rounded-full bg-[#10243A] text-white flex items-center justify-center" aria-label="Quote Cart"><i class="fas fa-clipboard-list text-sm"></i><span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-[#F28C28] text-white text-[9px] font-extrabold w-5 h-5 rounded-full flex items-center justify-center">0</span></a>
+                </div>
+            </div>
+            <div id="mobile-nav-drawer" class="hidden lg:hidden pb-4 pt-3 border-t border-slate-200 grid grid-cols-2 gap-2 text-xs font-bold uppercase">
+                <a href="index.html" class="px-3 py-2 rounded-xl bg-slate-100">Home</a>
+                <a href="shop.html" class="px-3 py-2 rounded-xl bg-slate-100">Services</a>
+                <a href="order-tracking.html" class="px-3 py-2 rounded-xl bg-[#10243A] text-white">Track Job</a>
+                <a href="account.html" class="px-3 py-2 rounded-xl bg-slate-100">Client Portal</a>
+                <a href="contact.html" class="px-3 py-2 rounded-xl bg-slate-100">Contact</a>
+                <a href="cart.html" class="px-3 py-2 rounded-xl bg-orange-50 text-[#10243A]">Quote Cart</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ======= LOOKUP HERO ======= -->
+    <section class="bg-[#10243A] text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-4xl mx-auto text-center space-y-5">
+            <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-lg bg-[#F28C28]/15 border border-[#F28C28]/40 text-[#F28C28] text-[10px] font-extrabold uppercase tracking-[0.2em]">
+                <i class="fas fa-bolt"></i> Real-Time Service Job Lookup
+            </span>
+            <h1 class="font-display text-3xl md:text-5xl font-extrabold">Track Your DE LAW Service Job</h1>
+            <p class="text-xs sm:text-sm text-slate-300 max-w-xl mx-auto">
+                Enter your Job Reference ID (e.g. <span class="text-[#F28C28] font-bold">DELAW-...</span> or <span class="text-[#F28C28] font-bold">HFH-...</span>), phone number, or email address to view coil bench testing, field engineer dispatch, and handover updates.
+            </p>
+            <form id="track-lookup-form" class="max-w-2xl mx-auto flex flex-col sm:flex-row gap-2.5 bg-white/5 p-2 rounded-2xl border border-white/15">
+                <input id="track-query-input" type="text" placeholder="Enter Job ID (e.g. DELAW-...), Phone, or Email..." class="flex-1 bg-transparent px-4 py-3 text-sm text-white placeholder-slate-400 focus:outline-none">
+                <button type="submit" class="px-6 py-3 rounded-xl bg-[#F28C28] hover:bg-[#D97415] text-white text-xs font-extrabold uppercase tracking-widest transition shrink-0">Track Job</button>
+            </form>
+            <div id="track-quick-picks" class="flex flex-wrap items-center justify-center gap-2 text-[11px]"></div>
+        </div>
+    </section>
+
+    <!-- ======= TRACKING DETAILS ======= -->
+    <main class="max-w-6xl w-full mx-auto px-4 md:px-8 py-10 md:py-12 flex-1 space-y-8">
+        <div id="track-results-host"></div>
+    </main>
+
+    <!-- ======= SITE DIRECTORY ======= -->
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html" aria-current="page">Track Service Job</a></li>
+                        <li><a href="auth.html">Client Sign In / Register</a></li>
+                        <li><a href="account.html">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <footer class="bg-[#08121E] text-slate-400 py-8 px-4 md:px-8 border-t border-white/10 text-center text-xs">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div class="delaw-logo-frame-dark h-9 w-12">
+                    <img src="public/assets/aistudio/de-logo_18245a87.jpg" data-delaw-slot="logo-dark" alt="DE LAW Official Logo" class="delaw-logo-img">
+                </div>
+                <span>&copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services</span>
+            </div>
+            <div>
+                <a href="tel:+2348167404788" class="text-[#F28C28] font-bold">08167404788</a> &bull;
+                <a href="mailto:delawjoseph0@gmail.com" class="text-slate-300">delawjoseph0@gmail.com</a> &bull;
+                <span>Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/delaw-media.js"></script>
+    <script defer src="assets/js/delaw-documents.js"></script>
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/boutique-ui.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/kedi-notify.js"></script>
+    <script defer src="assets/js/order-tracking-engine.js"></script>
+    <script defer src="assets/js/debt-account-engine.js"></script>
+
+    <script>
+        (function () {
+            let activeQuery = '';
+            let _currentOrdersMap = {};
+
+            function esc(v) {
+                return String(v ?? '')
+                    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            function fmt(n) {
+                return window.HorllarxOrders ? window.HorllarxOrders.formatMoney(n) : ('\u20A6' + Math.round(Number(n) || 0).toLocaleString());
+            }
+
+            function fmtDate(iso) {
+                if (!iso) return '—';
+                const d = new Date(iso);
+                return Number.isNaN(d.getTime()) ? String(iso) : d.toLocaleString([], { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+            }
+
+            window.printTrackedDocument = function (orderId, docType) {
+                const order = _currentOrdersMap[orderId];
+                if (!order || !window.DelawDocuments) return;
+                const c = order.customerDetails || {};
+                window.DelawDocuments.openPrintModal({
+                    type: docType || 'invoice',
+                    docNumber: order.orderId,
+                    date: fmtDate(order.createdAt),
+                    customer: {
+                        name: [c.firstName, c.lastName].filter(Boolean).join(' ') || 'Client',
+                        email: c.email || '',
+                        phone: c.phone || '',
+                        address: c.address || '',
+                        state: c.cityState || ''
+                    },
+                    serviceMode: order.dispatchZoneName || (order.fulfillmentType === 'pickup' ? 'Workshop Drop-Off / Pickup' : 'Field Dispatch'),
+                    equipmentSpecs: c.fitNotes || '',
+                    paymentMethod: order.paymentMethod || 'Confirmed',
+                    paymentStatus: order.status || 'Confirmed',
+                    items: (order.items || []).map(it => ({
+                        name: it.name,
+                        category: [it.size, it.color].filter(Boolean).join(' · '),
+                        qty: Number(it.qty || it.quantity || 1),
+                        unitPrice: Number(it.price || 0)
+                    })),
+                    subtotal: Number(order.subtotal || 0),
+                    dispatchFee: Number(order.logistics || 0),
+                    total: Number(order.grandTotal || order.subtotal || 0)
+                });
+            };
+
+            function renderQuickPicks() {
+                const host = document.getElementById('track-quick-picks');
+                if (!host || !window.HorllarxOrders) return;
+                const orders = window.HorllarxOrders.getAll().slice(0, 5);
+                if (!orders.length) {
+                    host.innerHTML = '';
+                    return;
+                }
+                host.innerHTML = '<span class="text-slate-400 font-bold">Recent Jobs:</span>' + orders.map(o => `
+                    <button type="button" data-pick-order="${esc(o.orderId)}" class="px-3 py-1 rounded-lg bg-white/10 hover:bg-[#F28C28] text-slate-200 font-bold transition">
+                        #${esc(o.orderId)}${o.isDemo ? ' (Sample)' : ''}
+                    </button>
+                `).join('');
+                host.querySelectorAll('[data-pick-order]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        const oid = btn.getAttribute('data-pick-order');
+                        document.getElementById('track-query-input').value = oid;
+                        activeQuery = oid;
+                        updateUrlParam(oid);
+                        renderTracking();
+                    });
+                });
+            }
+
+            function updateUrlParam(orderId) {
+                try {
+                    const url = new URL(window.location.href);
+                    if (orderId) url.searchParams.set('order', orderId);
+                    else url.searchParams.delete('order');
+                    window.history.replaceState({}, '', url.toString());
+                } catch (_) {}
+            }
+
+            function renderOrderCard(order) {
+                const api = window.HorllarxOrders;
+                _currentOrdersMap[order.orderId] = order;
+                const c = order.customerDetails || {};
+                const meta = api.resolveStatusMeta(order.statusKey || order.status);
+                const progressSteps = api.STATUS_PIPELINE.filter(s => !s.terminal);
+                const currentStep = meta.step || 0;
+                const history = (order.statusHistory || []).slice().reverse();
+                const notifs = api.getOrderNotifications(order.orderId);
+                const openDebts = window.HFHDebtAccount ? window.HFHDebtAccount.getOutstandingDebts({ orderId: order.orderId }) : [];
+                const openDebtTotal = openDebts.reduce((s, d) => s + (Number(d.amount) || 0), 0);
+
+                const waText = encodeURIComponent(`Hello DE LAW Electrical & Rewinding Engineering Services! I am checking on Service Job #${order.orderId} (Current status: ${order.status}).`);
+
+                return `
+                    <div class="space-y-6">
+                        <!-- Summary Header Card -->
+                        <section class="bg-white rounded-2xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-6">
+                            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
+                                <div>
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="text-xs font-extrabold uppercase tracking-widest text-[#F28C28]">Service Job Reference</span>
+                                        ${order.isDemo ? '<span class="px-2.5 py-0.5 rounded-lg bg-orange-100 text-[#C26A12] text-[10px] font-extrabold uppercase">Sample Job</span>' : ''}
+                                    </div>
+                                    <h2 class="font-display text-3xl font-extrabold text-[#10243A] mt-0.5 tabular-nums">#${esc(order.orderId)}</h2>
+                                    <p class="text-xs text-slate-500 mt-1">Logged ${esc(fmtDate(order.createdAt))} &bull; Last updated ${esc(fmtDate(order.updatedAt))}</p>
+                                </div>
+                                <div class="flex flex-col items-start md:items-end gap-2">
+                                    <span class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border text-xs font-extrabold uppercase tracking-wider ${meta.badgeClass}">
+                                        <i class="fas ${meta.icon}"></i>
+                                        <span>${esc(order.status)}</span>
+                                    </span>
+                                    <div class="flex flex-wrap gap-2">
+                                        <button type="button" onclick="printTrackedDocument('${esc(order.orderId)}', 'invoice')" class="px-3.5 py-1.5 rounded-lg bg-[#10243A] hover:bg-[#F28C28] text-white text-[11px] font-bold transition"><i class="fas fa-file-invoice mr-1"></i>Print Invoice</button>
+                                        <button type="button" onclick="printTrackedDocument('${esc(order.orderId)}', 'receipt')" class="px-3.5 py-1.5 rounded-lg bg-slate-100 hover:bg-slate-200 text-[#10243A] text-[11px] font-bold transition border border-slate-200"><i class="fas fa-receipt mr-1"></i>Print Receipt</button>
+                                    </div>
+                                    ${order.estimatedDelivery ? `<span class="text-xs font-bold text-emerald-700"><i class="far fa-calendar-check mr-1"></i>Est. Completion: ${esc(order.estimatedDelivery)}</span>` : ''}
+                                </div>
+                            </div>
+
+                            ${meta.terminal ? `
+                                <div class="p-4 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-900 font-semibold">
+                                    <i class="fas fa-info-circle mr-1.5"></i>${esc(order.latestNote || meta.defaultSummary)}
+                                </div>
+                            ` : `
+                                <!-- 7-Stage Stepper -->
+                                <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2.5">
+                                    ${progressSteps.map(step => {
+                                        const done = currentStep >= step.step;
+                                        const current = currentStep === step.step;
+                                        return `
+                                            <div class="p-3 rounded-xl border transition ${current ? 'bg-[#10243A] text-white border-[#F28C28] shadow-md' : (done ? 'bg-emerald-50 border-emerald-200 text-emerald-950' : 'bg-slate-50 border-slate-200 text-slate-400')}">
+                                                <div class="flex items-center justify-between mb-1.5">
+                                                    <span class="w-6 h-6 rounded-full text-[10px] font-black flex items-center justify-center ${current ? 'bg-[#F28C28] text-white' : (done ? 'bg-emerald-600 text-white' : 'bg-slate-200 text-slate-500')}">
+                                                        ${done && !current ? '<i class="fas fa-check text-[9px]"></i>' : step.step}
+                                                    </span>
+                                                    <i class="fas ${step.icon} text-xs ${current ? 'text-[#F28C28]' : ''}"></i>
+                                                </div>
+                                                <div class="text-[11px] font-extrabold leading-tight">${esc(step.label)}</div>
+                                            </div>
+                                        `;
+                                    }).join('')}
+                                </div>
+                            `}
+
+                            ${order.latestNote ? `
+                                <div class="p-4 rounded-xl bg-orange-50 border border-orange-200 flex items-start gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-[#F28C28] text-white flex items-center justify-center shrink-0"><i class="far fa-sticky-note"></i></div>
+                                    <div>
+                                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#C26A12]">Latest Workshop / Engineer Note</div>
+                                        <p class="text-sm font-bold text-[#10243A] mt-0.5">${esc(order.latestNote)}</p>
+                                    </div>
+                                </div>
+                            ` : ''}
+
+                            ${(order.courier || order.trackingCode) ? `
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                        <span class="text-[10px] font-extrabold uppercase text-slate-400 block">Assigned Engineer / Dispatch</span>
+                                        <strong class="text-[#10243A] text-sm">${esc(order.courier || 'DE LAW Field Engineering')}</strong>
+                                    </div>
+                                    <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
+                                        <span class="text-[10px] font-extrabold uppercase text-slate-400 block">Job Sheet / Waybill Code</span>
+                                        <strong class="text-[#10243A] text-sm">${esc(order.trackingCode || 'Assigned at workshop check-in')}</strong>
+                                    </div>
+                                </div>
+                            ` : ''}
+                        </section>
+
+                        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                            <!-- Left: Status Notifications & Full Timeline -->
+                            <div class="lg:col-span-7 space-y-6">
+                                ${notifs.length ? `
+                                    <section class="bg-[#10243A] text-white rounded-2xl p-6 border border-[#F28C28]/30 space-y-3">
+                                        <div class="flex items-center justify-between">
+                                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#F28C28]"><i class="fas fa-bell mr-1.5"></i>Live Job Notifications (${notifs.length})</span>
+                                        </div>
+                                        <div class="space-y-2.5">
+                                            ${notifs.slice(0, 5).map(n => `
+                                                <div class="p-3.5 rounded-xl bg-white/5 border border-white/10 text-xs space-y-1">
+                                                    <div class="flex items-center justify-between gap-2">
+                                                        <strong class="text-[#F28C28]">${esc(n.status)}</strong>
+                                                        <span class="text-[10px] text-slate-400">${esc(fmtDate(n.timestamp))}</span>
+                                                    </div>
+                                                    <p class="text-slate-200">${esc(n.message)}</p>
+                                                </div>
+                                            `).join('')}
+                                        </div>
+                                    </section>
+                                ` : ''}
+
+                                <section class="bg-white rounded-2xl border border-slate-200 p-6 md:p-7 shadow-sm space-y-4">
+                                    <h3 class="font-display text-2xl font-extrabold text-[#10243A]">Engineering Job Timeline</h3>
+                                    <div class="space-y-4 relative before:absolute before:left-3.5 before:top-2 before:bottom-2 before:w-0.5 before:bg-slate-200">
+                                        ${history.map((h, i) => {
+                                            const hm = api.resolveStatusMeta(h.statusKey || h.status);
+                                            return `
+                                                <div class="relative pl-10">
+                                                    <span class="absolute left-1 top-1 w-5 h-5 rounded-full flex items-center justify-center text-[10px] ${i === 0 ? 'bg-[#F28C28] text-white ring-4 ring-orange-100' : 'bg-[#10243A] text-white'}">
+                                                        <i class="fas ${hm.icon}"></i>
+                                                    </span>
+                                                    <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-1">
+                                                        <div class="flex flex-wrap items-center justify-between gap-2">
+                                                            <strong class="text-xs text-[#10243A] uppercase tracking-wider">${esc(h.status)}</strong>
+                                                            <span class="text-[11px] text-slate-400">${esc(fmtDate(h.timestamp))}</span>
+                                                        </div>
+                                                        ${h.note ? `<p class="text-xs text-slate-700">${esc(h.note)}</p>` : ''}
+                                                    </div>
+                                                </div>
+                                            `;
+                                        }).join('')}
+                                    </div>
+                                </section>
+                            </div>
+
+                            <!-- Right: Service Items & Dispatch Desk -->
+                            <div class="lg:col-span-5 space-y-6">
+                                <section class="bg-white rounded-2xl border border-slate-200 p-6 shadow-sm space-y-4">
+                                    <h3 class="font-display text-xl font-extrabold text-[#10243A]">Service Scope &amp; Valuation</h3>
+                                    <div class="space-y-3">
+                                        ${order.items.map(it => `
+                                            <div class="flex items-center gap-3 p-2.5 rounded-xl bg-slate-50 border border-slate-100">
+                                                <img src="${esc(it.img || 'public/assets/aistudio/inverter__4__1f0b6220.jpg')}" alt="${esc(it.name)}" class="w-14 h-12 rounded-lg object-cover shrink-0">
+                                                <div class="min-w-0 flex-1">
+                                                    <div class="text-xs font-extrabold text-[#10243A] truncate">${esc(it.name)}</div>
+                                                    <div class="text-[11px] text-slate-500">${esc(it.size || 'Standard')} &bull; Qty ${it.qty || 1}</div>
+                                                </div>
+                                                <div class="text-xs font-extrabold text-[#10243A] shrink-0 tabular-nums">${fmt((it.price || 0) * (it.qty || 1))}</div>
+                                            </div>
+                                        `).join('')}
+                                    </div>
+                                    <div class="pt-3 border-t border-slate-100 space-y-1.5 text-xs">
+                                        <div class="flex justify-between text-slate-500"><span>Service Estimate</span><strong class="text-[#10243A] tabular-nums">${fmt(order.subtotal)}</strong></div>
+                                        <div class="flex justify-between text-slate-500"><span>Mobilisation / Dispatch</span><strong class="text-[#10243A] tabular-nums">${order.logistics === 0 ? 'Workshop Drop-Off' : fmt(order.logistics)}</strong></div>
+                                        <div class="flex justify-between text-sm font-extrabold text-[#10243A] pt-1"><span>Total (${esc(order.paymentMethod)})</span><span class="text-[#F28C28] tabular-nums">${fmt(order.grandTotal)}</span></div>
+                                    </div>
+                                    <div class="pt-3 border-t border-slate-100 text-xs text-slate-600 space-y-1">
+                                        <div><strong class="text-[#10243A]">Client:</strong> ${esc(c.firstName)} ${esc(c.lastName)} (${esc(c.phone || '—')})</div>
+                                        <div><strong class="text-[#10243A]">Location:</strong> ${esc(c.address || '—')}${c.cityState ? ', ' + esc(c.cityState) : ''}</div>
+                                        ${c.fitNotes ? `<div><strong class="text-[#10243A]">Equipment / Fault Notes:</strong> ${esc(c.fitNotes)}</div>` : ''}
+                                    </div>
+                                    ${openDebtTotal > 0 ? `
+                                        <div class="mt-3 p-4 rounded-xl bg-rose-50 border border-rose-200 space-y-2 text-xs">
+                                            <div class="font-extrabold text-rose-900 uppercase tracking-wider text-[10px]"><i class="fas fa-exclamation-circle mr-1"></i>Outstanding Dispatch / Service Balance</div>
+                                            <p class="text-rose-800">Outstanding fee: <strong class="tabular-nums">${fmt(openDebtTotal)}</strong>.</p>
+                                            <a href="debt-account.html?order=${encodeURIComponent(order.orderId)}" class="inline-block px-4 py-2 rounded-lg bg-rose-600 hover:bg-rose-700 text-white font-bold text-[11px] transition">Settle Service Balance &rarr;</a>
+                                        </div>
+                                    ` : ''}
+                                </section>
+
+                                <section class="bg-[#10243A] text-white rounded-2xl p-6 border border-[#F28C28]/25 space-y-3">
+                                    <div class="text-[10px] font-extrabold uppercase tracking-widest text-[#F28C28]">Need Urgent Engineering Support?</div>
+                                    <p class="text-xs text-slate-300">Speak directly with our Sango Ota workshop &amp; dispatch desk.</p>
+                                    <a href="https://wa.me/2348167404788?text=${waText}" target="_blank" rel="noopener" class="w-full py-3 rounded-xl bg-[#1E7E48] hover:bg-[#18683b] text-white text-xs font-extrabold uppercase tracking-wider flex items-center justify-center gap-2 transition">
+                                        <i class="fab fa-whatsapp text-base"></i><span>WhatsApp Engineering Desk</span>
+                                    </a>
+                                    <div class="grid grid-cols-2 gap-2 text-center text-xs font-bold">
+                                        <a href="tel:+2348167404788" class="py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-[#F28C28] tabular-nums">08167404788</a>
+                                        <a href="mailto:delawjoseph0@gmail.com" class="py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-slate-200 truncate px-2">Email Workshop</a>
+                                    </div>
+                                </section>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            }
+
+            function renderTracking() {
+                const api = window.HorllarxOrders;
+                const host = document.getElementById('track-results-host');
+                if (!api || !host) return;
+
+                renderQuickPicks();
+
+                if (!activeQuery) {
+                    const all = api.getAll();
+                    if (all.length) {
+                        host.innerHTML = renderOrderCard(all[0]);
+                    } else {
+                        host.innerHTML = `
+                            <div class="bg-white rounded-2xl border border-slate-200 p-12 text-center space-y-3">
+                                <i class="fas fa-tools text-4xl text-slate-300"></i>
+                                <h2 class="font-display text-2xl font-extrabold text-[#10243A]">No Service Jobs Found Yet</h2>
+                                <p class="text-xs text-slate-500 max-w-md mx-auto">Book an engineering service or enter your Job Reference ID above to check workshop &amp; field status.</p>
+                                <a href="shop.html" class="inline-block px-6 py-3 rounded-xl bg-[#10243A] text-white text-xs font-bold uppercase tracking-wider">Browse Engineering Services</a>
+                            </div>
+                        `;
+                    }
+                    return;
+                }
+
+                const matches = api.findOrders(activeQuery);
+                if (!matches.length) {
+                    host.innerHTML = `
+                        <div class="bg-white rounded-2xl border border-slate-200 p-12 text-center space-y-3">
+                            <i class="fas fa-search text-3xl text-[#F28C28]"></i>
+                            <h2 class="font-display text-2xl font-extrabold text-[#10243A]">No Service Job Matched "${esc(activeQuery)}"</h2>
+                            <p class="text-xs text-slate-500 max-w-md mx-auto">Double-check your Job Reference ID or call <strong>08167404788</strong> / email <strong>delawjoseph0@gmail.com</strong> for immediate dispatch assistance.</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                if (matches.length === 1) {
+                    host.innerHTML = renderOrderCard(matches[0]);
+                    return;
+                }
+
+                host.innerHTML = `
+                    <div class="space-y-4">
+                        <h2 class="font-display text-2xl font-extrabold text-[#10243A]">${matches.length} Matching Jobs Found</h2>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            ${matches.map(o => {
+                                const c = o.customerDetails || {};
+                                const meta = api.resolveStatusMeta(o.statusKey || o.status);
+                                return `
+                                    <div class="bg-white rounded-2xl border border-slate-200 p-5 flex items-center justify-between gap-4">
+                                        <div>
+                                            <div class="text-sm font-extrabold text-[#10243A]">#${esc(o.orderId)}</div>
+                                            <div class="text-xs text-slate-500">${esc(c.firstName)} ${esc(c.lastName)} &bull; ${fmt(o.grandTotal)}</div>
+                                            <span class="inline-flex items-center gap-1 mt-2 px-2.5 py-0.5 rounded-lg border text-[10px] font-extrabold uppercase ${meta.badgeClass}">${esc(o.status)}</span>
+                                        </div>
+                                        <button type="button" data-select-match="${esc(o.orderId)}" class="px-4 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-bold uppercase">View</button>
+                                    </div>
+                                `;
+                            }).join('')}
+                        </div>
+                    </div>
+                `;
+                host.querySelectorAll('[data-select-match]').forEach(b => {
+                    b.addEventListener('click', () => {
+                        const oid = b.getAttribute('data-select-match');
+                        activeQuery = oid;
+                        document.getElementById('track-query-input').value = oid;
+                        updateUrlParam(oid);
+                        renderTracking();
+                    });
+                });
+            }
+
+            document.addEventListener('DOMContentLoaded', () => {
+                const menuBtn = document.getElementById('mobile-menu-btn');
+                const drawer = document.getElementById('mobile-nav-drawer');
+                if (menuBtn && drawer) menuBtn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+
+                const params = new URLSearchParams(window.location.search);
+                const paramOrder = (params.get('order') || params.get('q') || '').trim();
+                if (paramOrder) {
+                    activeQuery = paramOrder;
+                    document.getElementById('track-query-input').value = paramOrder;
+                }
+
+                document.getElementById('track-lookup-form').addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    activeQuery = document.getElementById('track-query-input').value.trim();
+                    updateUrlParam(activeQuery);
+                    renderTracking();
+                });
+
+                renderTracking();
+                window.addEventListener('hfhOrdersUpdated', renderTracking);
+                window.addEventListener('auraCurrencyChanged', renderTracking);
+            });
+        })();
+    </script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+    <script defer src="assets/js/ai-concierge-3d.js"></script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "motor-rewinding",
+    "name": "Motor Rewinding & Coil Repairs",
+    "subtitle": "Single & Three-Phase Stator, Rotor & Armature Rewinding",
+    "bannerImg": "public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg",
+    "accent": "#10243A",
+    "badge": "Core Specialty",
+    "layoutStyle": "grid",
+    "desc": "Precision copper coil rewinding, varnish baking, insulation testing, bearing replacement, and load balancing for industrial and domestic electric motors."
+  },
+  {
+    "id": "electrical-installations",
+    "name": "Electrical Installations & Wiring",
+    "subtitle": "Surface & Conduit Wiring, Changeover Panels & Load Audits",
+    "bannerImg": "public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg",
+    "accent": "#1B3654",
+    "badge": "Field Wiring",
+    "layoutStyle": "editorial",
+    "desc": "Safe residential, commercial, and factory surface/conduit electrical wiring, distribution board installation, earthing, NEPA bypass, and changeover switchgear."
+  },
+  {
+    "id": "architectural-pop-lighting",
+    "name": "Architectural & POP LED Lighting",
+    "subtitle": "Linear POP Profiles, Cove Strips, Chandeliers & Track Lights",
+    "bannerImg": "public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg",
+    "accent": "#F28C28",
+    "badge": "Lighting Finishing",
+    "layoutStyle": "showcase",
+    "desc": "Custom POP ceiling linear strip lighting, concealed warm/cool cove illumination, backlit TV walls, crystal chandeliers, vanity mirrors, and under-cabinet LEDs."
+  },
+  {
+    "id": "industrial-engineering",
+    "name": "Industrial Electrical Engineering",
+    "subtitle": "100A Switchgear, Control Panels, Contactors & 3-Phase Plants",
+    "bannerImg": "public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg",
+    "accent": "#F28C28",
+    "badge": "Industrial Power",
+    "layoutStyle": "showcase",
+    "desc": "Motor control center (MCC) troubleshooting, 100A 3-phase knife isolators, contactor/overload relay replacements, voltage stabilizers, and factory automation panels."
+  },
+  {
+    "id": "solar-inverter-systems",
+    "name": "Solar & Inverter Systems",
+    "subtitle": "Hybrid Inverters, LiFePO4 Power Walls & Multi-Bank Arrays",
+    "bannerImg": "public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg",
+    "accent": "#10243A",
+    "badge": "Clean Energy",
+    "layoutStyle": "cards",
+    "desc": "Complete DELAW Solar Engineering sizing, rooftop solar panel mounting, hybrid inverter setup, LiFePO4/Gel battery banks, fire suppression balls, and energy audits."
+  },
+  {
+    "id": "water-pumps-motors",
+    "name": "Water Pumps & Pressure Systems",
+    "subtitle": "Surface Pumps, Submersible Motors & Air Compressors",
+    "bannerImg": "public/assets/aistudio/pumping_machhine__2__8c468c1e.jpg",
+    "accent": "#0369A1",
+    "badge": "Pump Specialists",
+    "layoutStyle": "grid",
+    "desc": "Mechanical seal replacement, capacitor diagnostics, motor rewinding, and pressure switch calibration for surface pumps, borehole pumps, and compressors."
+  },
+  {
+    "id": "generator-servicing",
+    "name": "Generator Repair & Servicing",
+    "subtitle": "Gas & Petrol Generator Alternators, AVR & Electrical Faults",
+    "bannerImg": "public/assets/aistudio/IMG-20261212-WA0038_8255627a.jpg",
+    "accent": "#B45309",
+    "badge": "Power Backup",
+    "layoutStyle": "split",
+    "desc": "Gas and petrol generator diagnostics, alternator copper rewinding, AVR voltage regulation, starter circuits, and preventive engine servicing."
+  },
+  {
+    "id": "appliance-heating-repairs",
+    "name": "Appliance & Heating Repairs",
+    "subtitle": "Cookers, Microwaves, Baking Ovens, Air Fryers, Fans & Irons",
+    "bannerImg": "public/assets/aistudio/zoshua-colah-KGDAMKJZ0G8-unsplash_824d8667.jpg",
+    "accent": "#334155",
+    "badge": "Precision Bench",
+    "layoutStyle": "grid",
+    "desc": "Workshop and on-site repair for electric & gas cookers, microwave & baking ovens, air fryers, induction cookers, toasters, standing/ceiling fans, and electric irons."
+  },
+  {
+    "id": "washing-machine-service",
+    "name": "Washing Machine Maintenance",
+    "subtitle": "Domestic & Commercial Laundry Drum, Motor & PCB Repair",
+    "bannerImg": "public/assets/aistudio/washing_machine_repair_be9c140c.webp",
+    "accent": "#0F172A",
+    "badge": "Appliance Care",
+    "layoutStyle": "cards",
+    "desc": "Complete troubleshooting of front-load and top-load washing machines: drain pumps, drive belts, spin motors, door locks, and control boards."
+  }
+]

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10243A">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Media &amp; Photo Studio | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+  <meta name="description" content="Admin Media & Photo Studio for DE LAW Electrical & Rewinding Engineering Services. Manage categorised workshop photos, review queue, and homepage section slots.">
+  <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+  <link rel="icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../assets/css/fontawesome.css">
+  <style>
+    body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+    h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    .studio-modal { position: fixed; inset: 0; z-index: 10050; background: rgba(16, 36, 58, 0.72); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+    .studio-modal.open { display: flex; }
+    .studio-toast { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 10090; transform: translateY(150%); transition: transform 0.25s ease; }
+    .studio-toast.show { transform: translateY(0); }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased">
+
+  <header class="bg-[#10243A] text-white border-b border-white/10 sticky top-0 z-40">
+    <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <a href="index.html" class="flex items-center gap-3 no-underline text-white">
+          <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Electrical &amp; Rewinding Engineering Services" class="h-11 w-auto max-w-[140px] object-contain rounded-lg bg-[#10243A]">
+          <div>
+            <div class="text-sm font-extrabold tracking-tight text-white">DE LAW MEDIA &amp; PHOTO STUDIO</div>
+            <div class="text-[11px] font-bold uppercase tracking-wider text-[#F28C28]">Engineering Asset Manager</div>
+          </div>
+        </a>
+      </div>
+      <nav class="flex flex-wrap items-center gap-2 text-xs font-bold">
+        <a href="index.html" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">Admin Hub</a>
+        <a href="../admin-orders.html" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">Job Orders</a>
+        <a href="../admin-products.html" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">Service Catalog</a>
+        <a href="../admin-reviews.html" class="px-3 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white">Reviews</a>
+        <a href="../index.html#project-gallery" class="px-3 py-2 rounded-lg bg-[#F28C28] text-[#10243A] font-extrabold">View Live Gallery</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-7xl w-full mx-auto px-4 md:px-8 py-8 flex-1 space-y-8">
+    <!-- Hero + KPIs -->
+    <section class="bg-[#10243A] text-white rounded-3xl p-6 md:p-8 shadow-sm space-y-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="space-y-2 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/10 text-[#F28C28] text-[11px] font-extrabold uppercase tracking-wider">
+            Verified Workshop Media Library
+          </div>
+          <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight">DE LAW Engineering Media &amp; Section Control</h1>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            Upload workshop photographs and solar installation reels, approve quarantined review assets, edit service categories, and bind live homepage section slots without touching code.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" id="btn-reset-media-defaults" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition">
+            <i class="fas fa-undo mr-1.5"></i>Restore Verified Catalog
+          </button>
+          <a href="../index.html" class="px-4 py-2.5 rounded-xl bg-[#F28C28] hover:bg-[#d97719] text-[#10243A] text-xs font-extrabold uppercase tracking-wider transition">
+            Open Live Storefront
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="bg-white/10 rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-300">Cataloged Assets</div>
+          <div id="kpi-total-media" class="text-2xl font-extrabold text-white mt-1">0</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-300">Published Live</div>
+          <div id="kpi-published-media" class="text-2xl font-extrabold text-emerald-400 mt-1">0</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Review / Duplicates</div>
+          <div id="kpi-review-queue" class="text-2xl font-extrabold text-[#F28C28] mt-1">0</div>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-4">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-sky-300">MP4 Field Videos</div>
+          <div id="kpi-video-count" class="text-2xl font-extrabold text-sky-300 mt-1">0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upload New Engineering Media -->
+    <section class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-5">
+      <div>
+        <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#F28C28]">Upload &amp; Classify</span>
+        <h2 class="text-xl font-extrabold text-[#10243A] mt-0.5">Add Engineering Photo or Field Video</h2>
+      </div>
+      <form id="form-media-upload" class="grid grid-cols-1 md:grid-cols-12 gap-4">
+        <div class="md:col-span-4 space-y-2">
+          <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-600">Select Image or MP4 File</label>
+          <input id="up-file-input" type="file" accept="image/jpeg,image/png,image/webp,video/mp4" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl p-2.5 text-xs font-semibold">
+          <div id="up-file-preview" class="flex items-center gap-3 min-h-[24px]"></div>
+        </div>
+        <div class="md:col-span-4 space-y-2">
+          <label for="up-src-url" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600">Or Direct Asset Path / URL</label>
+          <input id="up-src-url" type="text" placeholder="public/assets/aistudio/solar1_45f263de.jpg" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+          <label for="up-title" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600 pt-1">Asset Title *</label>
+          <input id="up-title" type="text" required placeholder="e.g. 15HP Industrial Stator Copper Rewinding" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        </div>
+        <div class="md:col-span-4 space-y-2">
+          <label for="up-category" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600">Engineering Category</label>
+          <select id="up-category" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-bold"></select>
+          <label for="up-slot" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600 pt-1">Page Section Assignment</label>
+          <select id="up-slot" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-bold">
+            <option value="gallery">Gallery &amp; Showcase Grid</option>
+            <option value="hero">Homepage Hero Backdrop</option>
+            <option value="about">About / Lead Engineer Section</option>
+            <option value="why">Why Choose DE LAW Section</option>
+            <option value="contact">Workshop &amp; Dispatch Banner</option>
+            <option value="service-card">Service Catalog Visual</option>
+            <option value="video-showcase">Video Proof Showcase</option>
+          </select>
+        </div>
+        <div class="md:col-span-6">
+          <label for="up-alt" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600 mb-1">Alt Text (Accessibility &amp; SEO)</label>
+          <input id="up-alt" type="text" placeholder="Describe exact equipment or technician work visible" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        </div>
+        <div class="md:col-span-6">
+          <label for="up-desc" class="block text-xs font-extrabold uppercase tracking-wider text-slate-600 mb-1">Technical Caption</label>
+          <input id="up-desc" type="text" placeholder="Workshop job summary, kVA / HP spec, or location" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3.5 py-2.5 text-xs font-semibold">
+        </div>
+        <div class="md:col-span-12 flex flex-wrap items-center justify-between gap-3 pt-1">
+          <label class="inline-flex items-center gap-2 text-xs font-bold text-[#10243A] cursor-pointer">
+            <input id="up-published" type="checkbox" checked class="w-4 h-4 accent-[#F28C28]">
+            <span>Publish immediately on public gallery &amp; section slots</span>
+          </label>
+          <button type="submit" id="up-submit-btn" class="px-5 py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-xs font-extrabold uppercase tracking-wider transition">
+            <i class="fas fa-cloud-upload-alt mr-1.5"></i>Save Media Asset
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Homepage Section Slot Assigner -->
+    <section class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-4">
+      <div>
+        <span class="text-[11px] font-extrabold uppercase tracking-wider text-[#F28C28]">Live Storefront Mapping</span>
+        <h2 class="text-xl font-extrabold text-[#10243A] mt-0.5">Homepage &amp; Brand Logo Section Slots</h2>
+        <p class="text-xs text-slate-500 mt-1">Select which verified workshop photograph appears in each storefront section slot (`data-delaw-slot`).</p>
+      </div>
+      <div id="studio-slot-assigner" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+
+    <!-- Filter Toolbar + Media Grid -->
+    <section class="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-5">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-extrabold text-[#10243A]">Categorised Engineering Assets</h2>
+          <p id="studio-filtered-count" class="text-xs text-slate-500 font-semibold mt-0.5">Loading media...</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" data-status-mode="all" class="px-3.5 py-2 rounded-xl text-xs font-bold border bg-[#F28C28] text-[#10243A] border-[#F28C28]">All</button>
+          <button type="button" data-status-mode="published" class="px-3.5 py-2 rounded-xl text-xs font-bold border bg-white text-slate-700 border-slate-200">Published</button>
+          <button type="button" data-status-mode="review" class="px-3.5 py-2 rounded-xl text-xs font-bold border bg-white text-slate-700 border-slate-200">Review Queue (<span id="review-pill-count">0</span>)</button>
+          <button type="button" data-status-mode="hidden" class="px-3.5 py-2 rounded-xl text-xs font-bold border bg-white text-slate-700 border-slate-200">Hidden</button>
+          <button type="button" data-status-mode="video" class="px-3.5 py-2 rounded-xl text-xs font-bold border bg-white text-slate-700 border-slate-200">Videos</button>
+        </div>
+      </div>
+
+      <div class="relative">
+        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+        <input id="studio-search-input" type="search" placeholder="Search by equipment title, motor, inverter, pump, section slot, or filename..." class="w-full bg-[#F4F6F8] border border-slate-200 rounded-xl pl-10 pr-4 py-3 text-xs font-semibold text-[#10243A] focus:bg-white focus:outline-none focus:border-[#F28C28]">
+      </div>
+
+      <div id="studio-category-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+
+      <div id="studio-media-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+      <div id="studio-media-empty" class="hidden py-12 text-center space-y-2">
+        <div class="text-lg font-extrabold text-[#10243A]">No Matching Media Found</div>
+        <p class="text-xs text-slate-500">Clear your search filter or switch categories.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edit Modal -->
+  <div id="modal-media-edit" class="studio-modal" role="dialog" aria-modal="true" aria-labelledby="modal-media-edit-title">
+    <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="px-6 py-4 bg-[#10243A] text-white flex items-center justify-between">
+        <div>
+          <span class="text-[10px] font-extrabold uppercase tracking-wider text-[#F28C28]">Edit Engineering Asset</span>
+          <h3 id="modal-media-edit-title" class="text-lg font-extrabold">Update Metadata &amp; Slot</h3>
+        </div>
+        <button type="button" data-close-media-modal class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"><i class="fas fa-times"></i></button>
+      </div>
+      <form id="form-media-edit" class="p-6 space-y-4 max-h-[80vh] overflow-y-auto">
+        <input type="hidden" id="ed-media-id">
+        <div class="flex items-center gap-4 bg-[#F4F6F8] p-3 rounded-2xl border border-slate-200">
+          <img id="ed-preview-img" src="../public/assets/aistudio/inverter__4__1f0b6220.jpg" alt="Asset preview" class="w-24 h-20 rounded-xl object-cover border border-slate-200 bg-white">
+          <div class="flex-1 min-w-0">
+            <label for="ed-title" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Asset Title</label>
+            <input id="ed-title" type="text" required class="w-full bg-white border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold">
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="ed-category" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Category</label>
+            <select id="ed-category" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold"></select>
+          </div>
+          <div>
+            <label for="ed-slot" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Section Slot</label>
+            <select id="ed-slot" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold">
+              <option value="gallery">Gallery</option>
+              <option value="hero">Hero Backdrop</option>
+              <option value="about">About Engineer</option>
+              <option value="why">Why Choose Us</option>
+              <option value="contact">Workshop Banner</option>
+              <option value="service-card">Service Card</option>
+              <option value="flyer">Company Flyer</option>
+              <option value="video-showcase">Video Showcase</option>
+              <option value="logo-light">Logo (Light)</option>
+              <option value="logo-dark">Logo (Dark)</option>
+              <option value="review-queue">Review Queue</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="ed-review-status" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Review Status</label>
+            <select id="ed-review-status" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold">
+              <option value="approved">Approved</option>
+              <option value="needs_review">Needs Review</option>
+              <option value="duplicate">Duplicate (Quarantined)</option>
+            </select>
+          </div>
+          <div>
+            <label for="ed-sort" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Sort Order</label>
+            <input id="ed-sort" type="number" min="1" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-bold">
+          </div>
+        </div>
+        <div>
+          <label for="ed-alt" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Alt Text</label>
+          <input id="ed-alt" type="text" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-semibold">
+        </div>
+        <div>
+          <label for="ed-desc" class="block text-[11px] font-extrabold uppercase text-slate-500 mb-1">Technical Description</label>
+          <textarea id="ed-desc" rows="2" class="w-full bg-[#F4F6F8] border border-slate-300 rounded-xl px-3 py-2 text-xs font-medium"></textarea>
+        </div>
+        <label class="flex items-center gap-2 text-xs font-bold text-[#10243A] cursor-pointer">
+          <input id="ed-published" type="checkbox" class="w-4 h-4 accent-[#F28C28]">
+          <span>Published on public storefront &amp; gallery</span>
+        </label>
+        <div class="flex justify-end gap-2 pt-2 border-t border-slate-100">
+          <button type="button" data-close-media-modal class="px-4 py-2.5 rounded-xl bg-slate-100 text-slate-700 text-xs font-extrabold uppercase">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-xs font-extrabold uppercase transition">Save Changes</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="studio-toast" class="studio-toast bg-[#10243A] text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-[#F28C28]/40 flex items-center gap-3 max-w-sm">
+    <i id="studio-toast-icon" class="fas fa-check-circle text-emerald-400"></i>
+    <span id="studio-toast-text" class="text-xs font-bold">Saved</span>
+  </div>
+
+  <footer class="bg-[#10243A] text-slate-300 py-6 px-4 text-center text-xs border-t border-white/10">
+    &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; 08167404788
+  </footer>
+
+  <script defer src="../assets/js/supabase-config.local.js"></script>
+  <script defer src="../assets/js/supabase-client.js"></script>
+  <script defer src="../assets/js/delaw-media.js"></script>
+  <script defer src="../assets/js/media-management-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

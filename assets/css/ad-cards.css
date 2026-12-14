@@ -1,0 +1,54 @@
+
+        .kedi-pasteable-showcase {
+          background: linear-gradient(135deg, #fdf8f4 0%, #f6eee7 100%);
+          border: 1px solid #e7d8cc;
+          border-radius: 24px;
+          padding: 24px;
+          margin: 24px 0;
+          box-shadow: 0 18px 40px rgba(77, 35, 28, .07);
+        }
+        .kedi-pasteable-showcase__head {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 16px;
+          flex-wrap: wrap;
+          margin-bottom: 18px;
+        }
+        .kedi-pasteable-showcase__title {
+          font-size: 1.1rem;
+          font-weight: 900;
+          color: #4d231c;
+          margin: 0;
+        }
+        .kedi-pasteable-showcase__title span {
+          color: #d4a017;
+        }
+        .kedi-pasteable-showcase__text {
+          color: #64748b;
+          font-size: .95rem;
+          max-width: 680px;
+          line-height: 1.6;
+          margin-top: 6px;
+        }
+        .kedi-pasteable-showcase__grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+          gap: 18px;
+        }
+        .kedi-pasteable-showcase__grid > [data-kedi-ad] {
+          display: flex;
+          justify-content: center;
+        }
+        .kedi-pasteable-showcase__grid [data-kedi-ad] {
+          width: 100%;
+        }
+        @media (max-width: 640px) {
+          .kedi-pasteable-showcase {
+            padding: 16px;
+          }
+          .kedi-pasteable-showcase__grid {
+            grid-template-columns: 1fr;
+          }
+        }
+      

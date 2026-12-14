@@ -1,0 +1,26 @@
+# DE LAW Electrical & Rewinding Engineering Services — AI Knowledge System Directory
+> Official AI-readable knowledge base for DE LAW Electrical & Rewinding Engineering Services (https://delawengineering.netlify.app)
+> Workshop: Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, Nigeria | Phone: 08167404788 | Email: delawjoseph0@gmail.com
+> Last Verified: 2026-12-13
+
+## Core Documentation
+- [Full Knowledge Base](llms-full.txt)
+- [Package README](README.md)
+
+## Markdown Knowledge Files
+- [brands](markdown/brands.md)
+- [categories](markdown/categories.md)
+- [collections](markdown/collections.md)
+- [customer-support](markdown/customer-support.md)
+- [engineering-standards](markdown/engineering-standards.md)
+- [faq](markdown/faq.md)
+- [global-market](markdown/global-market.md)
+- [glossary](markdown/glossary.md)
+- [images](markdown/images.md)
+- [motor-rewinding](markdown/motor-rewinding.md)
+- [policies](markdown/policies.md)
+- [products](markdown/products.md)
+- [search-queries](markdown/search-queries.md)
+- [seo-keywords](markdown/seo-keywords.md)
+- [solar-guides](markdown/solar-guides.md)
+- [videos](markdown/videos.md)

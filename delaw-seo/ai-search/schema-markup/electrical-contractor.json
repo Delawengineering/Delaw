@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "ElectricalContractor"
+  ],
+  "name": "DE LAW Electrical & Rewinding Engineering Services",
+  "alternateName": "DELAW Solar Engineering & Energy Service",
+  "url": "https://delawengineering.netlify.app",
+  "logo": "https://delawengineering.netlify.app/public/assets/aistudio/logo_4fbc1c26.jpg",
+  "telephone": [
+    "+2348167404788"
+  ],
+  "email": "delawjoseph0@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A",
+    "addressLocality": "Sango Ota",
+    "addressRegion": "Ogun State",
+    "addressCountry": "NG"
+  }
+}

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Developer 10% Commission Dashboard | Jude IntelliSoft Limited</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial, h1, h2, h3 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW Engineering" class="h-9 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <div>
+                        <div class="font-editorial text-base font-extrabold tracking-tight text-white">DEVELOPER <span class="text-[#F28C28]">10% COMMISSION LEDGER</span></div>
+                        <div class="text-[9px] uppercase tracking-[0.2em] text-slate-300">Admin 1 (Super-Admin): Jude IntelliSoft Limited &bull; Oladelejude@yahoo.com</div>
+                    </div>
+                </a>
+                <span id="dev-auth-badge" class="px-3 py-1 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+
+            <nav class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Admin Hub</a>
+                <a href="../admin-orders.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">Job Orders</a>
+                <a href="seo-geo-subscriptions.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200">SEO/GEO</a>
+                <a href="developer-commissions.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black">Developer Commissions</a>
+                <a href="../index.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-white">Storefront</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="dev-access-gate" class="hidden max-w-lg mx-auto my-16 bg-white rounded-3xl border border-slate-200 p-8 text-center shadow-xl space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-shield-alt"></i></div>
+        <h1 class="font-editorial text-2xl font-black text-[#10243A]">Website Developer Access Required</h1>
+        <p id="dev-gate-reason" class="text-xs text-slate-600 leading-relaxed">Sign in with the Website Developer administrator account (Oladelejude@yahoo.com) to manage 10% commission settlements and reports.</p>
+        <div class="flex flex-wrap justify-center gap-2">
+            <a href="../auth.html?redirect=admin/developer-commissions.html" class="px-5 py-2.5 rounded-xl bg-[#10243A] text-white text-xs font-black">Sign In as Developer</a>
+            <a href="../admin-orders.html#developer-commission-payments" class="px-5 py-2.5 rounded-xl bg-slate-100 text-[#10243A] text-xs font-black">Shop Owner Commission View</a>
+        </div>
+    </div>
+
+    <main id="dev-comm-shell" class="hidden flex-1 max-w-[1440px] w-full mx-auto p-4 md:p-8 space-y-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+                <p class="text-[10px] font-black uppercase tracking-[0.22em] text-[#F28C28]">Admin 1 Settlement &amp; Revenue Oversight</p>
+                <h1 class="font-editorial text-3xl font-extrabold text-[#10243A]">Developer 10% Commission Dashboard</h1>
+                <p class="text-xs text-slate-600 mt-1">Monitor 10% commissions earned on verified product orders, review Shop Owner payment proofs, confirm Paid settlements, and export monthly reports.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <button type="button" id="dev-refresh-btn" class="px-4 py-2.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-xs font-black text-[#10243A]"><i class="fas fa-sync-alt mr-1.5"></i>Refresh</button>
+                <button type="button" id="dev-trigger-reminder-btn" class="px-4 py-2.5 rounded-xl bg-[#F28C28] hover:bg-[#d97719] text-[#10243A] text-xs font-black uppercase tracking-wider"><i class="fas fa-bell mr-1.5"></i>Send Reminder Now</button>
+            </div>
+        </div>
+
+        <!-- KPIs -->
+        <div id="dev-kpis" class="grid grid-cols-2 md:grid-cols-5 gap-4"></div>
+
+        <!-- Shop Owner Payment History & Pending Verifications -->
+        <section class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <div>
+                <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Settlement Verification Queue</span>
+                <h2 class="font-editorial text-xl font-black text-[#10243A]">Shop Owner Commission Payment History</h2>
+            </div>
+            <div id="dev-settlements-list" class="space-y-3"></div>
+        </section>
+
+        <!-- Individual Commission Records -->
+        <section class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Verified Order Ledger (10% Fixed Rate)</span>
+                    <h2 class="font-editorial text-xl font-black text-[#10243A]">Individual Commission Records</h2>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 bg-slate-50 p-4 rounded-2xl border border-slate-200">
+                <input id="dev-f-order" type="search" placeholder="Search Order #, Tx Ref, Customer..." class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                <select id="dev-f-status" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-bold">
+                    <option value="all">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Overdue">Overdue</option>
+                    <option value="Paid">Paid</option>
+                    <option value="Disputed">Disputed</option>
+                </select>
+                <input id="dev-f-from" type="date" aria-label="From date" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                <input id="dev-f-to" type="date" aria-label="To date" class="bg-white border border-slate-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                <button type="button" id="dev-f-apply" class="px-4 py-2 rounded-xl bg-[#10243A] text-white text-xs font-black uppercase">Apply Filters</button>
+            </div>
+
+            <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                <table class="w-full text-left border-collapse text-xs">
+                    <thead class="bg-slate-50 border-b border-slate-200 text-[10px] font-black uppercase tracking-wider text-slate-500">
+                        <tr>
+                            <th class="py-3 px-4">Order &amp; Tx Ref</th>
+                            <th class="py-3 px-4">Customer &amp; Products</th>
+                            <th class="py-3 px-4">Product Subtotal</th>
+                            <th class="py-3 px-4">10% Earned</th>
+                            <th class="py-3 px-4">Owner 90%</th>
+                            <th class="py-3 px-4">Status</th>
+                            <th class="py-3 px-4">Settlement Ref</th>
+                            <th class="py-3 px-4 text-right">Developer Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="dev-records-tbody" class="divide-y divide-slate-100"></tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Monthly Reports & Reminder Settings -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <section class="lg:col-span-2 bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Financial Breakdown</span>
+                    <h2 class="font-editorial text-xl font-black text-[#10243A]">Monthly Commission Reports</h2>
+                </div>
+                <div class="overflow-x-auto border border-slate-200 rounded-2xl">
+                    <table class="w-full text-left border-collapse text-xs">
+                        <thead class="bg-slate-50 border-b border-slate-200 text-[10px] font-black uppercase tracking-wider text-slate-500">
+                            <tr>
+                                <th class="py-3 px-4">Month</th>
+                                <th class="py-3 px-4">Orders</th>
+                                <th class="py-3 px-4">Product Sales</th>
+                                <th class="py-3 px-4">10% Earned</th>
+                                <th class="py-3 px-4">Received</th>
+                                <th class="py-3 px-4">Outstanding</th>
+                            </tr>
+                        </thead>
+                        <tbody id="dev-monthly-tbody" class="divide-y divide-slate-100"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Automation Controls</span>
+                    <h2 class="font-editorial text-xl font-black text-[#10243A]">Reminder Schedule</h2>
+                </div>
+                <form id="dev-settings-form" class="space-y-3 text-xs">
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Mark Overdue After (Days)</label>
+                        <input id="dev-set-overdue-days" type="number" min="1" max="90" value="3" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 font-bold">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] font-black uppercase tracking-wider text-slate-500 mb-1">Reminder Frequency (Hours)</label>
+                        <input id="dev-set-freq-hours" type="number" min="1" max="720" value="24" class="w-full bg-slate-50 border border-slate-200 rounded-xl px-3 py-2 font-bold">
+                    </div>
+                    <label class="flex items-center gap-2 font-bold text-slate-700 cursor-pointer pt-1">
+                        <input id="dev-set-enabled" type="checkbox" checked class="w-4 h-4 accent-[#F28C28]">
+                        <span>Enable Automated Settlement Reminders</span>
+                    </label>
+                    <button type="submit" class="w-full py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-xs font-black uppercase tracking-wider transition">Save Reminder Settings</button>
+                </form>
+            </section>
+        </div>
+
+        <!-- Notification Audit Logs -->
+        <section class="bg-white rounded-3xl border border-slate-200 p-6 shadow-sm space-y-4">
+            <div>
+                <span class="text-[10px] font-black uppercase tracking-[0.2em] text-[#F28C28]">Deduplicated Email Dispatch History</span>
+                <h2 class="font-editorial text-xl font-black text-[#10243A]">Commission &amp; Reminder Notification Log</h2>
+            </div>
+            <div id="dev-notif-logs" class="space-y-2.5"></div>
+        </section>
+    </main>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull;
+        Website developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] font-bold underline">Jude IntelliSoft Limited</a>
+    </footer>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/commission-dashboard.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

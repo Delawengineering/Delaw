@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "principles": [
+    "Include primary service + city/state signal + trust/action hook within 60 characters.",
+    "Lead meta descriptions with exact engineering benefit + live WhatsApp quote clarity + 08167404788.",
+    "Never use generic titles or misleading static promotional prices."
+  ],
+  "patterns": {
+    "divisionPage": "{DivisionName} in Sango Ota & Lagos | DE LAW",
+    "serviceDetail": "{ServiceName} — Live Quote & Dispatch | DE LAW",
+    "geoLanding": "{ServiceName} ({StateOrCity}) | Call 08167404788"
+  },
+  "powerTriggers": [
+    "Class-F Copper Rewinding",
+    "Megger Bench-Tested",
+    "Fast Ogun & Lagos Dispatch",
+    "Live WhatsApp Quote",
+    "Zero Stale Pricing",
+    "Call 08167404788"
+  ]
+}

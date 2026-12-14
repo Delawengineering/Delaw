@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://delawengineering.netlify.app/#organization",
+      "name": "DE LAW Electrical & Rewinding Engineering Services",
+      "url": "https://delawengineering.netlify.app",
+      "email": "delawjoseph0@gmail.com",
+      "telephone": "+2348167404788",
+      "knowsAbout": [
+        "Electric Motor Rewinding",
+        "Three-Phase Stator Winding",
+        "Solar PV and Hybrid Inverter Systems",
+        "Industrial Motor Control Centers",
+        "POP Ceiling Linear LED Lighting",
+        "Borehole and Surface Water Pump Repairs",
+        "Generator Alternator Rewinding",
+        "Domestic Heating and Washing Machine Repair"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://delawengineering.netlify.app/#website",
+      "url": "https://delawengineering.netlify.app",
+      "name": "DE LAW Electrical & Rewinding Engineering Services",
+      "publisher": { "@id": "https://delawengineering.netlify.app/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://delawengineering.netlify.app/shop.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+  ]
+}

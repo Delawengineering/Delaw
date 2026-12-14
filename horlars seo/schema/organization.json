@@ -1,0 +1,14 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "ClothingStore"
+  ],
+  "name": "Horllarx Fashion Home",
+  "url": "https://horllarxfashionhome.netlify.app",
+  "telephone": [
+    "+2349137925237",
+    "+2348112967569"
+  ],
+  "email": "concierge@horllarxfashionhome.com"
+}

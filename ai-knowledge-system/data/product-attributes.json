@@ -1,0 +1,164 @@
+[
+  {
+    "id": "dl-rw-01",
+    "name": "3-Phase Industrial Electric Motor Rewinding & Load Testing",
+    "category": "Motor Rewinding & Coil Repairs",
+    "specs": "1HP – 5HP | 7.5HP – 15HP | 20HP+ Industrial Quote",
+    "materialSpec": "Class-F Thermal Enamelled Copper & Nomex Slot Insulation",
+    "application": "Factories, Mills, Cold Rooms & Industrial Plants",
+    "warrantyNote": "6-month winding workmanship warranty; keep cooling fan intake clear"
+  },
+  {
+    "id": "dl-rw-02",
+    "name": "Single-Phase Stator Coil Rewinding & Capacitor Replacement",
+    "category": "Motor Rewinding & Coil Repairs",
+    "specs": "0.5HP – 1HP | 1.5HP – 2HP | 3HP Heavy Duty",
+    "materialSpec": "High-Conductivity Pure Copper Winding",
+    "application": "Domestic Pumps, Workshop Grinders & Commercial Machines",
+    "warrantyNote": "Use rated voltage stabilizer on fluctuating mains"
+  },
+  {
+    "id": "dl-el-01",
+    "name": "Full Building Electrical Wiring & Circuitry (Surface & Conduit)",
+    "category": "Electrical Installations & Wiring",
+    "specs": "2–3 Bedroom Unit | Commercial Plaza / Shop | Site Survey Quote",
+    "materialSpec": "Pure Copper Armored & PVC Conduit Cabling",
+    "application": "New Builds, Renovations & Fault Rewiring",
+    "warrantyNote": "Annual earth resistance & breaker trip inspection"
+  },
+  {
+    "id": "dl-el-02",
+    "name": "Distribution Board (DB) Dressing, Surge Guard & Changeover Setup",
+    "category": "Electrical Installations & Wiring",
+    "specs": "Single-Phase 6-Way | Three-Phase Industrial DB",
+    "materialSpec": "Surge Guard + MCB / RCCB Breakers",
+    "application": "Homes, Offices, Churches & Shops",
+    "warrantyNote": "Verify digital under/over-voltage cutoff thresholds quarterly"
+  },
+  {
+    "id": "dl-el-03",
+    "name": "Emergency Electrical Troubleshooting & Fault Tracing Callout",
+    "category": "Electrical Installations & Wiring",
+    "specs": "Ogun / Sango Ota Zone | Lagos Metro Zone | Ekiti / Nationwide",
+    "materialSpec": "Fluke/Digital Clamp Diagnostics & Thermal Inspection",
+    "application": "Residential & Commercial Emergencies",
+    "warrantyNote": "Includes written fault root-cause summary"
+  },
+  {
+    "id": "dl-in-01",
+    "name": "Industrial Motor Control Panel Wiring & Contactor Maintenance",
+    "category": "Industrial Electrical Engineering",
+    "specs": "Single Motor Panel | Multi-Pump Control Cabinet | Factory Audit",
+    "materialSpec": "IP65 Control Enclosures & DIN Rail Contactors",
+    "application": "Water Plants, Bakeries, Factories & Farms",
+    "warrantyNote": "6-month contactor contact cleaning schedule"
+  },
+  {
+    "id": "dl-in-02",
+    "name": "Voltage Stabilizers & Power Control Systems Calibration & Repair",
+    "category": "Industrial Electrical Engineering",
+    "specs": "2kVA – 5kVA Home | 10kVA – 30kVA Three-Phase",
+    "materialSpec": "Servo Motor & Copper Toroidal Coils",
+    "application": "AC Circuits, Cold Rooms, Medical Equipment & Homes",
+    "warrantyNote": "Inspect carbon brush wear every 12 months"
+  },
+  {
+    "id": "dl-sl-01",
+    "name": "Residential 3.5kVA – 5kVA Hybrid Solar Inverter & Lithium System",
+    "category": "Solar & Inverter Systems",
+    "specs": "3.5kVA / 2.5kWh | 5kVA / 5kWh | 5kVA / 10kWh",
+    "materialSpec": "LiFePO4 Lithium Storage + MPPT Pure Sine Inverter",
+    "application": "Apartments, Duplexes, Clinics & Pharmacies",
+    "warrantyNote": "1-year workmanship guarantee + OEM manufacturer warranty"
+  },
+  {
+    "id": "dl-sl-02",
+    "name": "Rooftop Solar Panel Array Mounting & Itel / Hybrid Integration",
+    "category": "Solar & Inverter Systems",
+    "specs": "4-Panel Array | 8-Panel Array | 16-Panel Commercial",
+    "materialSpec": "Anodized Aluminum Rails & 6mm Solar PV Cable",
+    "application": "Off-Grid & Hybrid Residential Roofs",
+    "warrantyNote": "Rinse panel glass dust seasonally for peak harvest"
+  },
+  {
+    "id": "dl-sl-03",
+    "name": "Dual Felicity Hybrid Inverter & Twin LiFePO4 Tower System",
+    "category": "Solar & Inverter Systems",
+    "specs": "10kVA / 10kWh | 10kVA / 20kWh",
+    "materialSpec": "LiFePO4 Parallel Storage + Changeover DB",
+    "application": "Large Residences, Hotels & Workstations",
+    "warrantyNote": "Includes full load balancing walkthrough"
+  },
+  {
+    "id": "dl-sl-04",
+    "name": "Energy Audit, Inverter Repair & Battery Health Diagnostics",
+    "category": "Solar & Inverter Systems",
+    "specs": "Site Energy Audit | Bench Inverter Repair",
+    "materialSpec": "Battery Load Analyzer & PV String Testing",
+    "application": "Existing Solar & Inverter Owners",
+    "warrantyNote": "Receive written kW/kWh sizing & upgrade sheet"
+  },
+  {
+    "id": "dl-pm-01",
+    "name": "Surface & Submersible Pumping Machine Rewinding & Seal Overhaul",
+    "category": "Water Pumps & Pressure Systems",
+    "specs": "1HP Surface Pump | 1.5HP–2HP Borehole | Twin Booster System",
+    "materialSpec": "Ceramic Mechanical Seals & Pure Copper Coils",
+    "application": "Homes, Estates, Car Washes & Borehole Plants",
+    "warrantyNote": "Never run pump dry; install float switch protection"
+  },
+  {
+    "id": "dl-pm-02",
+    "name": "Portable Water Pump & Air Compressor Motor Servicing",
+    "category": "Water Pumps & Pressure Systems",
+    "specs": "Standard Unit Service | Full Motor + Valve Rebuild",
+    "materialSpec": "OEM Seals, Pressure Gauges & Copper Windings",
+    "application": "Construction Sites, Farms & Auto Workshops",
+    "warrantyNote": "Drain moisture trap & check suction strainer weekly"
+  },
+  {
+    "id": "dl-gn-01",
+    "name": "Gas & Petrol Generator Electrical Servicing & Alternator Rewinding",
+    "category": "Generator Repair & Servicing",
+    "specs": "2.5kVA – 4.5kVA Petrol | 5kVA – 10kVA Gas/Petrol | Alternator Rewind Quote",
+    "materialSpec": "Copper Alternator Winding & Digital AVR",
+    "application": "Residential & Small Business Generators",
+    "warrantyNote": "Check engine oil level and clean air filter every 50 operating hours"
+  },
+  {
+    "id": "dl-ap-01",
+    "name": "Electric & Gas Cooker, Microwave & Baking Oven Repair",
+    "category": "Appliance & Heating Repairs",
+    "specs": "Bench Diagnostics & Repair | Home Kitchen Callout",
+    "materialSpec": "High-Temp Heating Elements & Thermal Fuses",
+    "application": "Homes, Bakeries, Restaurants & Catering Kitchens",
+    "warrantyNote": "Use grounded surge-protected socket for induction cookers & ovens"
+  },
+  {
+    "id": "dl-ap-02",
+    "name": "Standing, Wall & Ceiling Fan + Electric Iron Coil & Capacitor Repair",
+    "category": "Appliance & Heating Repairs",
+    "specs": "Fan Coil Rewind / Repair | Electric Iron Service",
+    "materialSpec": "Pure Copper Stator Windings & Thermal Fuses",
+    "application": "Domestic Homes, Offices & Schools",
+    "warrantyNote": "Drop off at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A or request pickup"
+  },
+  {
+    "id": "dl-wm-01",
+    "name": "Front-Load & Top-Load Washing Machine Repair & Servicing",
+    "category": "Washing Machine Maintenance",
+    "specs": "Domestic Washer Service | Commercial Laundromat Bank",
+    "materialSpec": "OEM Drain Pumps, Bearings & Control Modules",
+    "application": "Apartments, Hotels & Commercial Laundries",
+    "warrantyNote": "Clean lint & coin pump filter monthly"
+  },
+  {
+    "id": "dl-wm-02",
+    "name": "Commercial Laundry Washer & Dryer Motor Maintenance Contract",
+    "category": "Washing Machine Maintenance",
+    "specs": "Up to 4 Machines | 5–10 Commercial Units",
+    "materialSpec": "Industrial Belt, Thermal & Motor Maintenance",
+    "application": "Laundromats, Hotels & Guest Houses",
+    "warrantyNote": "Includes priority 24h emergency callout"
+  }
+]

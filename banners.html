@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <meta name="theme-color" content="#0f172a">
+    <link rel="canonical" href="https://delawengineering.netlify.app/banners.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DE LAW Engineering Banner Studio &mdash; Landscape, Portrait, 3D Effects &amp; Rich Details</title>
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description" content="Create and deploy Landscape, Portrait, Square, and 3D transition banners with custom countdown timers, image placeholders, and a rich text editor for full product details across chosen pages.">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .kbn-panel { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 1.5rem; }
+        .kbn-input {
+            width: 100%; background: #f8fafc; border: 1px solid #cbd5e1;
+            border-radius: 0.65rem; padding: 0.48rem 0.7rem; font-size: 0.78rem; font-weight: 600; color: #0f172a;
+        }
+        .kbn-input:focus { outline: none; border-color: #10b981; background: #fff; box-shadow: 0 0 0 3px rgba(16,185,129,0.14); }
+        .kbn-rte-toolbar button {
+            padding: 0.35rem 0.6rem; border-radius: 0.5rem; border: 1px solid #cbd5e1;
+            background: #ffffff; color: #0f172a; font-size: 0.74rem; font-weight: 800; cursor: pointer;
+        }
+        .kbn-rte-toolbar button:hover { background: #ecfdf5; border-color: #10b981; color: #065f46; }
+        .kbn-rte-area {
+            min-height: 190px; max-height: 380px; overflow-y: auto; background: #ffffff;
+            border: 1px solid #cbd5e1; border-radius: 0.85rem; padding: 0.9rem 1rem;
+            font-size: 0.88rem; line-height: 1.65; color: #1e293b;
+        }
+        .kbn-rte-area:focus { outline: none; border-color: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,0.14); }
+        .kbn-rte-area h2, .kbn-rte-area h3 { font-weight: 900; color: #0f172a; margin: 0.6rem 0 0.35rem; }
+        .kbn-rte-area ul { list-style: disc; padding-left: 1.35rem; margin: 0.4rem 0; }
+        .kbn-rte-area ol { list-style: decimal; padding-left: 1.35rem; margin: 0.4rem 0; }
+        .kbn-rte-area blockquote { margin: 0.6rem 0; padding: 0.6rem 0.9rem; background: #ecfdf5; border-left: 4px solid #10b981; border-radius: 0.5rem; color: #064e3b; }
+        .kbn-toast {
+            position: fixed; bottom: 1.75rem; left: 1.75rem; z-index: 26000;
+            transform: translateY(140%); transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .kbn-toast.show { transform: translateY(0); }
+        input[type="checkbox"] { width: 15px; height: 15px; accent-color: #10b981; cursor: pointer; }
+    </style>
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-slate-50 antialiased text-slate-900">
+
+    <!-- ======= STICKY HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center gap-4">
+                    <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 flex items-center justify-center text-slate-800 border-0 cursor-pointer" aria-label="Open menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="flex items-center gap-2.5 no-underline"><span class="delaw-logo-frame h-10 px-1.5"><img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Logo" class="delaw-logo-img h-8 w-auto"></span><span class="hidden sm:block text-xs font-extrabold tracking-tight text-[#10243A] leading-tight">DE LAW ELECTRICAL<br><span class="text-[#F28C28] text-[10px]">ENGINEERING SERVICES</span></span></a>
+                </div>
+
+                <nav class="hidden lg:flex items-center gap-4 text-[11px] font-black uppercase tracking-widest text-slate-500">
+                    <a href="index.html" class="hover:text-emerald-600 transition no-underline text-slate-500">Home</a>
+                    <a href="shop.html" class="hover:text-emerald-600 transition no-underline text-slate-500">Catalog</a>
+                    <a href="sales-funnel.html" class="text-emerald-700 hover:text-emerald-800 transition no-underline">Funnels</a>
+                    <a href="banners.html" class="text-teal-700 border-b-2 border-teal-600 pb-1 no-underline inline-flex items-center gap-1"><i class="fas fa-images"></i>Banners</a>
+                    <a href="campaigns.html" class="text-amber-600 hover:text-amber-700 transition no-underline">Campaigns</a>
+                    <a href="advertisements.html" class="text-blue-600 hover:text-blue-700 transition no-underline">3D Ads</a>
+                    <a href="flashsale.html" class="text-rose-600 hover:text-rose-700 transition no-underline">Flash Sale</a>
+                    <a href="price-effects.html" class="text-emerald-600 hover:text-emerald-700 transition no-underline">Prices</a>
+                    <a href="order-tracking.html" class="hover:text-emerald-600 transition no-underline text-slate-500">Track Order</a>
+                    <a href="admin-orders.html" class="hover:text-amber-600 transition no-underline text-slate-500">Admin Orders</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <div class="hidden sm:flex items-center gap-1 bg-slate-100 p-1 rounded-full border border-slate-200">
+                        <button type="button" data-currency-set="NGN" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition border-0 bg-transparent cursor-pointer">&#8358;</button>
+                        <button type="button" data-currency-set="USD" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition border-0 bg-transparent cursor-pointer">$</button>
+                        <button type="button" data-currency-set="PI" class="currency-switch-btn w-8 h-8 rounded-full text-[10px] font-bold hover:bg-white transition border-0 bg-transparent cursor-pointer">&#960;</button>
+                    </div>
+                    <a href="cart.html" class="relative flex items-center justify-center w-10 h-10 rounded-full bg-slate-100 hover:bg-emerald-50 transition no-underline" aria-label="View Cart">
+                        <i class="far fa-shopping-bag text-lg text-slate-900"></i>
+                        <span id="cart-count" class="cart-count absolute -top-1 -right-1 bg-emerald-600 text-white text-[9px] font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden border-t border-slate-100 bg-white px-6 py-4 space-y-2.5 text-xs font-black uppercase tracking-widest text-slate-600">
+            <a href="index.html" class="block py-1 no-underline text-slate-700">Home</a>
+            <a href="shop.html" class="block py-1 no-underline text-slate-700">Catalog</a>
+            <a href="sales-funnel.html" class="block py-1 no-underline text-emerald-700">Sales Funnels</a>
+            <a href="banners.html" class="block py-1 no-underline text-teal-700 font-black">Banner Studio</a>
+            <a href="campaigns.html" class="block py-1 no-underline text-amber-600">Campaigns</a>
+            <a href="advertisements.html" class="block py-1 no-underline text-blue-600">3D Ads</a>
+            <a href="flashsale.html" class="block py-1 no-underline text-rose-600">Flash Sale</a>
+            <a href="price-effects.html" class="block py-1 no-underline text-emerald-600">Price Effects</a>
+            <a href="order-tracking.html" class="block py-1 no-underline text-slate-700">Track Order</a>
+            <a href="admin-orders.html" class="block py-1 no-underline text-amber-700">Admin Orders</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO ======= -->
+    <section class="bg-gradient-to-br from-slate-950 via-teal-950 to-indigo-950 text-white py-12 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+            <div class="max-w-2xl space-y-3">
+                <div class="inline-flex items-center gap-2 bg-teal-500/20 border border-teal-400/40 text-teal-200 px-3.5 py-1.5 rounded-full text-[10px] font-black uppercase tracking-[0.2em]">
+                    <span class="w-2 h-2 rounded-full bg-teal-400 animate-ping"></span>
+                    <span>Landscape &bull; Portrait &bull; 3D Transitions &bull; Rich Details</span>
+                </div>
+                <h1 class="text-3xl md:text-5xl font-black tracking-tight leading-tight m-0">
+                    Dynamic <span class="text-emerald-400">Banner Page</span> Studio
+                </h1>
+                <p class="text-slate-300 text-sm md:text-base leading-relaxed m-0">
+                    Build Landscape, Portrait, Square &amp; 3D transition banners with custom countdown timers, built-in image placeholders, and a rich text editor for large description details. Clicking any banner opens its full formatted details and takes effect immediately on your chosen webpages.
+                </p>
+            </div>
+
+            <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-3xl p-6 min-w-[300px] space-y-4">
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-total-banners" class="text-xl font-black text-emerald-400">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Banners</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-active-banners" class="text-xl font-black text-amber-300">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Active</div>
+                    </div>
+                    <div class="bg-black/25 rounded-xl p-2.5">
+                        <div id="stat-pages-targeted" class="text-xl font-black text-sky-300">0</div>
+                        <div class="text-[9px] uppercase tracking-wider text-slate-300 font-bold">Pages</div>
+                    </div>
+                </div>
+                <div class="flex gap-2">
+                    <button type="button" onclick="createBannerFromTemplate('landscape-hero')" class="flex-1 bg-emerald-400 text-slate-950 py-2.5 px-4 rounded-xl text-xs font-black uppercase tracking-wider border-0 cursor-pointer hover:bg-emerald-300 transition">
+                        <i class="fas fa-plus mr-1"></i> New Banner
+                    </button>
+                    <button type="button" onclick="resetAllBanners()" class="bg-white/15 text-white py-2.5 px-3.5 rounded-xl text-xs font-bold border-0 cursor-pointer hover:bg-white/25 transition" title="Reset defaults">
+                        <i class="fas fa-undo"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-10 space-y-10">
+
+        <!-- ======= TEMPLATE SPAWNER ======= -->
+        <section class="kbn-panel p-6 md:p-8 shadow-sm">
+            <div class="mb-5">
+                <span class="text-[10px] font-black uppercase tracking-[0.25em] text-emerald-700">Orientation &amp; 3D Templates</span>
+                <h2 class="text-2xl font-black text-slate-950 m-0 mt-1">Spawn a Landscape, Portrait, or 3D Transition Banner</h2>
+                <p class="text-xs text-slate-500 mt-1 mb-0">Pick a template below to create a banner with full template settings, custom timer, image placeholder, and formatted rich details.</p>
+            </div>
+            <div id="banner-template-gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+        </section>
+
+        <!-- ======= LIVE BANNER LIST & EDITOR WORKSPACE ======= -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+            <!-- Left Column: Banner Selector & Filter -->
+            <aside class="lg:col-span-4 space-y-4">
+                <div class="kbn-panel p-5 space-y-4 shadow-sm">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-base font-black text-slate-950 m-0">Your Banners</h3>
+                        <select id="filter-orient" onchange="renderBannerSidebar()" class="bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5 text-[11px] font-bold text-slate-700">
+                            <option value="all">All Orientations</option>
+                            <option value="landscape">Landscape</option>
+                            <option value="portrait">Portrait</option>
+                            <option value="square">Square</option>
+                        </select>
+                    </div>
+                    <div id="banner-list-sidebar" class="space-y-2.5"></div>
+                </div>
+            </aside>
+
+            <!-- Right Column: Active Banner Editor + Live Preview -->
+            <div class="lg:col-span-8 space-y-6">
+                <div id="banner-editor-host" class="kbn-panel p-6 md:p-8 shadow-sm space-y-6"></div>
+
+                <div class="kbn-panel p-6 md:p-8 shadow-sm space-y-4 bg-slate-900 border-slate-800">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <div>
+                            <span class="text-[10px] font-black uppercase tracking-widest text-emerald-400">Live Interactive Preview</span>
+                            <h3 class="text-lg font-black text-white m-0">Click Banner Below To Open Full Formatted Details Modal</h3>
+                        </div>
+                        <button type="button" onclick="openSelectedBannerDetails()" class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-black uppercase tracking-wider border-0 cursor-pointer">
+                            <i class="fas fa-expand-alt mr-1.5"></i>Test Full Details Modal
+                        </button>
+                    </div>
+                    <div id="banner-live-preview"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- ======= LIVE DEPLOYED SLOT DEMO ON THIS PAGE ======= -->
+        <section class="space-y-3">
+            <div class="flex items-center justify-between">
+                <h3 class="text-sm font-black uppercase tracking-widest text-slate-500 m-0">Live Page Slot Output (`hero-deals` &amp; `featured-protocols`)</h3>
+                <span class="text-xs text-slate-400 font-semibold">Auto-synced across chosen pages</span>
+            </div>
+            <div data-kedi-banner-slot="hero-deals"></div>
+            <div data-kedi-banner-slot="featured-protocols"></div>
+        </section>
+
+    </main>
+
+    <section id="kedi-location-map-section"></section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer class="bg-slate-950 text-white py-12 px-6 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col items-center gap-4 text-center">
+            <div class="flex flex-wrap justify-center gap-5 text-[11px] font-bold uppercase tracking-widest text-slate-400">
+                <a href="index.html" class="text-slate-300 hover:text-emerald-400 no-underline">Home</a>
+                <a href="shop.html" class="text-slate-300 hover:text-emerald-400 no-underline">Catalog</a>
+                <a href="sales-funnel.html" class="text-emerald-400 no-underline">Sales Funnels</a>
+                <a href="banners.html" class="text-teal-300 no-underline">Banner Studio</a>
+                <a href="campaigns.html" class="text-amber-400 no-underline">Campaigns</a>
+                <a href="advertisements.html" class="text-sky-400 no-underline">3D Ads</a>
+                <a href="flashsale.html" class="text-rose-400 no-underline">Flash Sale</a>
+                <a href="price-effects.html" class="text-emerald-400 no-underline">Price Effects</a>
+            </div>
+            <p class="text-[10px] text-slate-500 uppercase tracking-widest m-0">&copy; 2026 DE LAW Engineering &bull; DE LAW Engineering Support &bull; 08167404788</p>
+        </div>
+    
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-stone-400">Website developed by <a href="jude-intellisoft.html" class="text-amber-400 hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- Toast -->
+    <div id="kbn-toast" class="kbn-toast bg-slate-950 text-white px-5 py-3 rounded-2xl shadow-2xl border border-emerald-500/40 text-xs font-bold flex items-center gap-2.5">
+        <i class="fas fa-check-circle text-emerald-400"></i>
+        <span id="kbn-toast-text">Banner synced across chosen pages</span>
+    </div>
+
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/product-manager-engine.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/auth.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/mobile-wa.js"></script>
+    <script defer src="assets/js/banner-engine.js"></script>
+
+    <script>
+        let selectedBannerId = '';
+        let htmlSourceMode = false;
+        let _toastTimer = null;
+
+        function esc(v) {
+            return String(v == null ? '' : v)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById('kbn-toast');
+            const m = document.getElementById('kbn-toast-text');
+            if (!t || !m) return;
+            m.textContent = msg;
+            t.classList.add('show');
+            clearTimeout(_toastTimer);
+            _toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+        }
+
+        function toLocalDt(ms) {
+            const d = new Date(Number(ms) || (Date.now() + 86400000));
+            const pad = n => String(n).padStart(2, '0');
+            return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}T${pad(d.getHours())}:${pad(d.getMinutes())}`;
+        }
+
+        function getCfg() {
+            return window.KediBanners.getConfig();
+        }
+
+        function saveCfg(nextCfg, toastMsg) {
+            window.KediBanners.saveConfig(nextCfg);
+            updateStats();
+            renderBannerSidebar();
+            renderLivePreview();
+            if (toastMsg) showToast(toastMsg);
+        }
+
+        function getSelectedBanner() {
+            const cfg = getCfg();
+            if (!cfg.banners.length) return null;
+            return cfg.banners.find(b => b.id === selectedBannerId) || cfg.banners[0];
+        }
+
+        function updateStats() {
+            const cfg = getCfg();
+            const active = cfg.banners.filter(b => b.enabled);
+            const pages = new Set();
+            active.forEach(b => (b.pages || []).forEach(p => pages.add(p)));
+            const elT = document.getElementById('stat-total-banners');
+            const elA = document.getElementById('stat-active-banners');
+            const elP = document.getElementById('stat-pages-targeted');
+            if (elT) elT.textContent = cfg.banners.length;
+            if (elA) elA.textContent = active.length;
+            if (elP) elP.textContent = pages.size;
+        }
+
+        function renderTemplateGallery() {
+            const kb = window.KediBanners;
+            const host = document.getElementById('banner-template-gallery');
+            if (!kb || !host) return;
+            host.innerHTML = kb.TEMPLATES.map(t => `
+                <button type="button" onclick="createBannerFromTemplate('${esc(t.id)}')" class="text-left bg-slate-50 hover:bg-emerald-50 border border-slate-200 hover:border-emerald-400 rounded-2xl p-4 transition cursor-pointer flex flex-col justify-between gap-2">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <span class="text-[9px] font-black uppercase tracking-widest px-2 py-0.5 rounded-full ${t.orientation === 'portrait' ? 'bg-indigo-100 text-indigo-700' : (t.orientation === 'square' ? 'bg-amber-100 text-amber-800' : 'bg-emerald-100 text-emerald-700')}">${esc(t.orientation)}</span>
+                            <i class="fas fa-plus-circle text-slate-400"></i>
+                        </div>
+                        <div class="text-xs font-black text-slate-950">${esc(t.name)}</div>
+                        <p class="text-[11px] text-slate-500 mt-1 mb-0 leading-snug">${esc(t.desc)}</p>
+                    </div>
+                </button>
+            `).join('');
+        }
+
+        function createBannerFromTemplate(tplId) {
+            const kb = window.KediBanners;
+            const tpl = kb.TEMPLATES.find(t => t.id === tplId) || kb.TEMPLATES[0];
+            const cfg = getCfg();
+            const now = Date.now();
+            const id = 'bnr-' + now.toString(36);
+            const newBanner = {
+                id,
+                name: tpl.name + ' #' + (cfg.banners.length + 1),
+                enabled: true,
+                orientation: tpl.orientation,
+                template: tpl.id,
+                transition3d: tpl.id === '3d-flip-card' ? 'flip-y' : (tpl.id === '3d-cube-showcase' ? 'cube-spin' : 'tilt-parallax'),
+                perspectivePx: 1000,
+                tiltIntensity: 'medium',
+                autoAnimate3d: true,
+                speedSec: 6,
+                theme: 'emerald',
+                badgeText: tpl.orientation.toUpperCase() + ' BANNER • LIVE',
+                headline: 'New ' + tpl.name,
+                shortSummary: 'Click this banner to view full formatted details, dosage instructions, and direct order links.',
+                richDetailsHtml: '<h3>Banner Full Details</h3><p>Use the <strong>Rich Text Editor</strong> below to format large product descriptions, technical specifications &amp; engineering scope, bullet points, and calls to action.</p><ul><li>Supports bold, italic, headings, lists, and highlight callouts</li><li>Shows automatically when a visitor clicks this banner on any chosen page</li></ul>',
+                image: '',
+                placeholderLabel: tpl.orientation === 'portrait' ? 'Portrait Banner Placeholder (3:4)' : 'Landscape Banner Placeholder (16:9)',
+                featuredProductId: 'p1',
+                ctaText: 'View Full Details',
+                ctaUrl: 'shop.html',
+                timerEnabled: true,
+                timerLabel: 'Special Window Ends In:',
+                timerStyle: 'boxes',
+                durationMs: 24 * 3600 * 1000,
+                endAt: now + 24 * 3600 * 1000,
+                expiredBehavior: 'loop',
+                pages: ['banners.html', 'index.html', 'shop.html'],
+                sections: ['hero-deals']
+            };
+            cfg.banners.unshift(newBanner);
+            selectedBannerId = id;
+            saveCfg(cfg, 'Created ' + tpl.name);
+            renderEditor();
+        }
+
+        function resetAllBanners() {
+            const cfg = window.KediBanners.resetDefaults();
+            selectedBannerId = cfg.banners[0] ? cfg.banners[0].id : '';
+            updateStats();
+            renderBannerSidebar();
+            renderEditor();
+            renderLivePreview();
+            showToast('Reset to default banners');
+        }
+
+        function selectBanner(id) {
+            selectedBannerId = id;
+            renderBannerSidebar();
+            renderEditor();
+            renderLivePreview();
+        }
+
+        function renderBannerSidebar() {
+            const host = document.getElementById('banner-list-sidebar');
+            const filter = (document.getElementById('filter-orient')?.value || 'all');
+            if (!host) return;
+            const cfg = getCfg();
+            if (!selectedBannerId && cfg.banners.length) selectedBannerId = cfg.banners[0].id;
+
+            const items = cfg.banners.filter(b => filter === 'all' || b.orientation === filter);
+            if (!items.length) {
+                host.innerHTML = '<div class="text-xs text-slate-500 p-3 bg-slate-50 rounded-xl">No banners in this orientation. Spawn one above.</div>';
+                return;
+            }
+
+            host.innerHTML = items.map(b => {
+                const active = b.id === selectedBannerId;
+                return `
+                    <div onclick="selectBanner('${esc(b.id)}')" class="p-3.5 rounded-2xl border cursor-pointer transition ${active ? 'bg-emerald-50 border-emerald-500 ring-2 ring-emerald-500/20' : 'bg-slate-50 border-slate-200 hover:border-slate-300'}">
+                        <div class="flex items-center justify-between gap-2 mb-1">
+                            <span class="text-[9px] font-black uppercase tracking-wider px-2 py-0.5 rounded-full ${b.enabled ? 'bg-emerald-600 text-white' : 'bg-slate-300 text-slate-700'}">${b.enabled ? 'Live' : 'Paused'}</span>
+                            <span class="text-[10px] font-black uppercase text-slate-500">${esc(b.orientation)} &bull; ${esc(b.transition3d)}</span>
+                        </div>
+                        <div class="text-xs font-black text-slate-950 truncate">${esc(b.name)}</div>
+                        <div class="text-[11px] text-slate-500 truncate mt-0.5">${(b.pages || []).length} pages &bull; ${(b.sections || []).length} sections</div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderLivePreview() {
+            const kb = window.KediBanners;
+            const host = document.getElementById('banner-live-preview');
+            const b = getSelectedBanner();
+            if (!kb || !host) return;
+            if (!b) {
+                host.innerHTML = '<div class="text-xs text-slate-400">No banner selected.</div>';
+                return;
+            }
+            host.innerHTML = kb.renderBannerHtml(b);
+            kb.bindInteractiveEffects(host);
+        }
+
+        function openSelectedBannerDetails() {
+            const b = getSelectedBanner();
+            if (b) window.KediBanners.openDetails(b.id);
+        }
+
+        function mutateSelected(mutator, toastMsg, rerenderEditor) {
+            const cfg = getCfg();
+            const b = cfg.banners.find(x => x.id === selectedBannerId);
+            if (!b) return;
+            mutator(b);
+            saveCfg(cfg, toastMsg || 'Banner updated');
+            if (rerenderEditor) renderEditor();
+        }
+
+        function deleteSelectedBanner() {
+            const cfg = getCfg();
+            cfg.banners = cfg.banners.filter(x => x.id !== selectedBannerId);
+            selectedBannerId = cfg.banners[0] ? cfg.banners[0].id : '';
+            saveCfg(cfg, 'Banner deleted');
+            renderEditor();
+        }
+
+        /* ── Rich Text Editor Actions ─────────────────────────── */
+        function rteCmd(cmd, val) {
+            const area = document.getElementById('kbn-rte-editor');
+            if (!area) return;
+            area.focus();
+            document.execCommand(cmd, false, val || null);
+            syncRteToBanner();
+        }
+
+        function rteInsertCallout() {
+            const area = document.getElementById('kbn-rte-editor');
+            if (!area) return;
+            area.focus();
+            document.execCommand('insertHTML', false, '<blockquote>Engineering Note: Specify motor horsepower, voltage rating, site dispatch hours, or inspection terms here.</blockquote><p></p>');
+            syncRteToBanner();
+        }
+
+        function syncRteToBanner() {
+            const area = document.getElementById('kbn-rte-editor');
+            const srcArea = document.getElementById('kbn-rte-source');
+            const html = htmlSourceMode ? (srcArea ? srcArea.value : '') : (area ? area.innerHTML : '');
+            const clean = window.KediBanners.sanitizeRichHtml(html);
+            if (srcArea && !htmlSourceMode) srcArea.value = clean;
+            if (area && htmlSourceMode) area.innerHTML = clean;
+            mutateSelected(b => { b.richDetailsHtml = clean; }, '', false);
+        }
+
+        function toggleRteSourceMode() {
+            htmlSourceMode = !htmlSourceMode;
+            const area = document.getElementById('kbn-rte-editor');
+            const srcArea = document.getElementById('kbn-rte-source');
+            const btn = document.getElementById('kbn-rte-mode-btn');
+            if (!area || !srcArea) return;
+            if (htmlSourceMode) {
+                srcArea.value = area.innerHTML;
+                area.classList.add('hidden');
+                srcArea.classList.remove('hidden');
+                if (btn) btn.textContent = 'Visual Editor';
+            } else {
+                area.innerHTML = window.KediBanners.sanitizeRichHtml(srcArea.value);
+                srcArea.classList.add('hidden');
+                area.classList.remove('hidden');
+                if (btn) btn.textContent = 'HTML Source';
+                syncRteToBanner();
+            }
+        }
+
+        function handleBannerImageUpload(input) {
+            const file = input.files && input.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (ev) {
+                const dataUrl = String(ev.target.result || '');
+                mutateSelected(b => { b.image = dataUrl; }, 'Uploaded banner image!', true);
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function applyCustomTimerDuration() {
+            const d = Math.max(0, Number(document.getElementById('kbn-dur-d')?.value) || 0);
+            const h = Math.max(0, Number(document.getElementById('kbn-dur-h')?.value) || 0);
+            const m = Math.max(0, Number(document.getElementById('kbn-dur-m')?.value) || 0);
+            const totalMs = Math.max(60000, ((d * 24 + h) * 60 + m) * 60000);
+            mutateSelected(b => {
+                b.durationMs = totalMs;
+                b.endAt = Date.now() + totalMs;
+            }, 'Custom timer duration applied!', true);
+        }
+
+        function renderEditor() {
+            const host = document.getElementById('banner-editor-host');
+            const kb = window.KediBanners;
+            const b = getSelectedBanner();
+            if (!host || !kb) return;
+            if (!b) {
+                host.innerHTML = '<div class="text-sm text-slate-500">Click <strong>New Banner</strong> above to create a banner.</div>';
+                return;
+            }
+
+            const prods = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.KEDI_PRODUCTS || []));
+
+            host.innerHTML = `
+                <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-200">
+                    <div>
+                        <span class="text-[10px] font-black uppercase tracking-widest text-teal-700">Banner Configuration &amp; Rich Editor</span>
+                        <h2 class="text-xl font-black text-slate-950 m-0">${esc(b.name)}</h2>
+                    </div>
+                    <div class="flex items-center gap-2.5">
+                        <label class="inline-flex items-center gap-2 text-xs font-black text-slate-700 cursor-pointer bg-slate-100 px-3 py-1.5 rounded-xl">
+                            <input type="checkbox" ${b.enabled ? 'checked' : ''} onchange="mutateSelected(x => x.enabled = this.checked, 'Visibility toggled', true)">
+                            <span>Enabled</span>
+                        </label>
+                        <button type="button" onclick="deleteSelectedBanner()" class="px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-xs font-black border-0 cursor-pointer">
+                            <i class="fas fa-trash mr-1"></i>Delete
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 1. Orientation, Template & 3D Transition Settings -->
+                <div class="space-y-3">
+                    <div class="text-xs font-black uppercase tracking-wider text-slate-800">1. Orientation, Template &amp; 3D Effect Settings</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Banner Name</label>
+                            <input class="kbn-input" type="text" value="${esc(b.name)}" onchange="mutateSelected(x => x.name = this.value, 'Renamed banner', true)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Orientation</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.orientation = this.value, 'Orientation updated', true)">
+                                ${kb.ORIENTATIONS.map(o => `<option value="${esc(o.id)}" ${b.orientation === o.id ? 'selected' : ''}>${esc(o.label)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Template Layout</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.template = this.value, 'Template changed', true)">
+                                ${kb.TEMPLATES.map(t => `<option value="${esc(t.id)}" ${b.template === t.id ? 'selected' : ''}>${esc(t.name)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">3D Transition Effect</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.transition3d = this.value, '3D effect updated', true)">
+                                ${kb.TRANSITIONS_3D.map(tr => `<option value="${esc(tr.id)}" ${b.transition3d === tr.id ? 'selected' : ''}>${esc(tr.name)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Theme Palette</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.theme = this.value, 'Theme updated', true)">
+                                ${kb.THEMES.map(th => `<option value="${esc(th.id)}" ${b.theme === th.id ? 'selected' : ''}>${esc(th.name)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">3D Perspective (px)</label>
+                            <input class="kbn-input" type="number" min="500" max="2000" step="50" value="${esc(b.perspectivePx)}" onchange="mutateSelected(x => x.perspectivePx = Number(this.value) || 1000, 'Perspective updated')">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Motion Intensity</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.tiltIntensity = this.value, 'Intensity updated')">
+                                <option value="subtle" ${b.tiltIntensity === 'subtle' ? 'selected' : ''}>Subtle</option>
+                                <option value="medium" ${b.tiltIntensity === 'medium' ? 'selected' : ''}>Medium</option>
+                                <option value="dramatic" ${b.tiltIntensity === 'dramatic' ? 'selected' : ''}>Dramatic</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">3D Cycle Speed (sec)</label>
+                            <div class="flex items-center gap-2">
+                                <input class="kbn-input" type="number" min="2" max="20" value="${esc(b.speedSec)}" onchange="mutateSelected(x => x.speedSec = Number(this.value) || 6, 'Speed updated')">
+                                <label class="inline-flex items-center gap-1 text-[10px] font-black text-slate-700 whitespace-nowrap">
+                                    <input type="checkbox" ${b.autoAnimate3d ? 'checked' : ''} onchange="mutateSelected(x => x.autoAnimate3d = this.checked, 'Auto-animate updated')"> Auto
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Image & Placeholder Settings -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="text-xs font-black uppercase tracking-wider text-slate-800">2. Banner Image &amp; Placeholder</div>
+                        <button type="button" onclick="mutateSelected(x => x.image = '', 'Switched to Image Placeholder mode', true)" class="px-3 py-1 rounded-lg bg-amber-100 text-amber-900 text-[10px] font-black uppercase border-0 cursor-pointer hover:bg-amber-200">
+                            <i class="far fa-image mr-1"></i>Use Placeholder
+                        </button>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Preset Artwork</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.image = this.value, 'Banner image updated', true)">
+                                <option value="">-- Choose Preset or Placeholder --</option>
+                                ${kb.IMAGE_PRESETS.map(p => `<option value="${esc(p.url)}" ${b.image === p.url ? 'selected' : ''}>${esc(p.label)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Custom Image URL</label>
+                            <input class="kbn-input" type="text" value="${esc(b.image.startsWith('data:') ? '' : b.image)}" placeholder="public/assets/aistudio/inverter__4__1f0b6220.jpg or https://..." onchange="mutateSelected(x => x.image = this.value.trim(), 'Image URL applied', true)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Upload Local Image</label>
+                            <input class="kbn-input" type="file" accept="image/*" onchange="handleBannerImageUpload(this)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Placeholder Caption</label>
+                            <input class="kbn-input" type="text" value="${esc(b.placeholderLabel)}" onchange="mutateSelected(x => x.placeholderLabel = this.value, 'Placeholder text updated')">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Custom Timer Settings -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div class="text-xs font-black uppercase tracking-wider text-slate-800">3. Custom Countdown Timer Settings</div>
+                        <label class="inline-flex items-center gap-2 text-xs font-bold text-slate-700 cursor-pointer">
+                            <input type="checkbox" ${b.timerEnabled ? 'checked' : ''} onchange="mutateSelected(x => x.timerEnabled = this.checked, 'Timer toggled', true)">
+                            <span>Show Timer</span>
+                        </label>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Timer Label</label>
+                            <input class="kbn-input" type="text" value="${esc(b.timerLabel)}" onchange="mutateSelected(x => x.timerLabel = this.value, 'Timer label updated')">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Timer Display Style</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.timerStyle = this.value, 'Timer style updated', true)">
+                                <option value="boxes" ${b.timerStyle === 'boxes' ? 'selected' : ''}>4-Box Grid (D/H/M/S)</option>
+                                <option value="pill" ${b.timerStyle === 'pill' ? 'selected' : ''}>Compact Pill</option>
+                                <option value="inline" ${b.timerStyle === 'inline' ? 'selected' : ''}>Minimal Inline</option>
+                                <option value="progress" ${b.timerStyle === 'progress' ? 'selected' : ''}>Urgent Progress Bar</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">End Date &amp; Time</label>
+                            <input class="kbn-input" type="datetime-local" value="${toLocalDt(b.endAt)}" onchange="const ts = new Date(this.value).getTime(); if(!isNaN(ts)) mutateSelected(x => { x.endAt = ts; x.durationMs = Math.max(60000, ts - Date.now()); }, 'Target end time updated')">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">On Expiry</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.expiredBehavior = this.value, 'Expiry behavior updated')">
+                                <option value="loop" ${b.expiredBehavior === 'loop' ? 'selected' : ''}>Auto-Loop Restart</option>
+                                <option value="badge" ${b.expiredBehavior === 'badge' ? 'selected' : ''}>Show Closed Badge</option>
+                                <option value="hide" ${b.expiredBehavior === 'hide' ? 'selected' : ''}>Hide Banner</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="flex flex-wrap items-end gap-2 pt-1">
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500">Days</label>
+                            <input id="kbn-dur-d" type="number" min="0" value="2" class="kbn-input w-20">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500">Hours</label>
+                            <input id="kbn-dur-h" type="number" min="0" max="23" value="0" class="kbn-input w-20">
+                        </div>
+                        <div>
+                            <label class="block text-[9px] font-black uppercase text-slate-500">Minutes</label>
+                            <input id="kbn-dur-m" type="number" min="0" max="59" value="0" class="kbn-input w-20">
+                        </div>
+                        <button type="button" onclick="applyCustomTimerDuration()" class="px-4 py-2 rounded-xl bg-slate-950 hover:bg-emerald-600 text-white text-[11px] font-black uppercase border-0 cursor-pointer">
+                            Apply Custom Duration
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. Headline, CTA, Linked Product & Rich Text Editor -->
+                <div class="space-y-3">
+                    <div class="text-xs font-black uppercase tracking-wider text-slate-800">4. Headline, Linked Product &amp; Formatted Large Text Editor</div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Badge Text</label>
+                            <input class="kbn-input" type="text" value="${esc(b.badgeText)}" oninput="mutateSelected(x => x.badgeText = this.value)">
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Banner Headline</label>
+                            <input class="kbn-input" type="text" value="${esc(b.headline)}" oninput="mutateSelected(x => x.headline = this.value)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Linked Product</label>
+                            <select class="kbn-input" onchange="mutateSelected(x => x.featuredProductId = this.value, 'Linked product updated', true)">
+                                <option value="">None (Editorial Only)</option>
+                                ${prods.map(p => `<option value="${esc(p.id)}" ${b.featuredProductId === p.id ? 'selected' : ''}>${esc(p.name)}</option>`).join('')}
+                            </select>
+                        </div>
+                        <div class="sm:col-span-2">
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Short Card Summary</label>
+                            <input class="kbn-input" type="text" value="${esc(b.shortSummary)}" oninput="mutateSelected(x => x.shortSummary = this.value)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">CTA Button Text</label>
+                            <input class="kbn-input" type="text" value="${esc(b.ctaText)}" oninput="mutateSelected(x => x.ctaText = this.value)">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] font-black uppercase text-slate-500 mb-1">Target Action URL</label>
+                            <input class="kbn-input" type="text" value="${esc(b.ctaUrl)}" onchange="mutateSelected(x => x.ctaUrl = this.value, 'CTA URL updated')">
+                        </div>
+                    </div>
+
+                    <!-- Rich Text Editor -->
+                    <div class="space-y-2 pt-1">
+                        <div class="flex flex-wrap items-center justify-between gap-2">
+                            <label class="text-[10px] font-black uppercase text-slate-600">Full Details Rich Text Editor (Shown When User Selects Banner)</label>
+                            <button type="button" id="kbn-rte-mode-btn" onclick="toggleRteSourceMode()" class="px-2.5 py-1 rounded-lg bg-slate-200 text-slate-800 text-[10px] font-black uppercase border-0 cursor-pointer">
+                                ${htmlSourceMode ? 'Visual Editor' : 'HTML Source'}
+                            </button>
+                        </div>
+                        <div class="kbn-rte-toolbar flex flex-wrap gap-1.5">
+                            <button type="button" onclick="rteCmd('bold')" title="Bold"><i class="fas fa-bold"></i></button>
+                            <button type="button" onclick="rteCmd('italic')" title="Italic"><i class="fas fa-italic"></i></button>
+                            <button type="button" onclick="rteCmd('underline')" title="Underline"><i class="fas fa-underline"></i></button>
+                            <button type="button" onclick="rteCmd('formatBlock', 'H2')">H2</button>
+                            <button type="button" onclick="rteCmd('formatBlock', 'H3')">H3</button>
+                            <button type="button" onclick="rteCmd('formatBlock', 'P')">Paragraph</button>
+                            <button type="button" onclick="rteCmd('insertUnorderedList')"><i class="fas fa-list-ul"></i> List</button>
+                            <button type="button" onclick="rteCmd('insertOrderedList')"><i class="fas fa-list-ol"></i> Numbered</button>
+                            <button type="button" onclick="rteInsertCallout()"><i class="fas fa-quote-left"></i> Callout Box</button>
+                            <button type="button" onclick="rteCmd('removeFormat')">Clear Format</button>
+                        </div>
+                        <div id="kbn-rte-editor" class="kbn-rte-area ${htmlSourceMode ? 'hidden' : ''}" contenteditable="true" oninput="syncRteToBanner()">${b.richDetailsHtml}</div>
+                        <textarea id="kbn-rte-source" class="kbn-input font-mono text-xs min-h-[190px] ${htmlSourceMode ? '' : 'hidden'}" oninput="syncRteToBanner()">${esc(b.richDetailsHtml)}</textarea>
+                    </div>
+                </div>
+
+                <!-- 5. Specific Chosen Pages & Sections -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-slate-200">
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black uppercase tracking-wider text-slate-800">5A. Chosen Webpages (${(b.pages || []).length})</span>
+                            <button type="button" onclick="mutateSelected(x => x.pages = window.KediBanners.TARGET_PAGES.map(p => p.id), 'Targeted all pages', true)" class="text-[10px] font-black text-emerald-700 bg-transparent border-0 cursor-pointer hover:underline">Select All</button>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 max-h-52 overflow-y-auto pr-1">
+                            ${kb.TARGET_PAGES.map(pg => `
+                                <label class="flex items-center gap-2 text-[11px] font-semibold text-slate-700 cursor-pointer">
+                                    <input type="checkbox" ${(b.pages || []).includes(pg.id) ? 'checked' : ''} onchange="toggleTarget('pages', '${esc(pg.id)}', this.checked)">
+                                    <span class="truncate">${esc(pg.label)}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4 space-y-2.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black uppercase tracking-wider text-slate-800">5B. Page Sections (${(b.sections || []).length})</span>
+                            <button type="button" onclick="mutateSelected(x => x.sections = ['hero-deals', 'above-footer'], 'Reset sections', true)" class="text-[10px] font-black text-indigo-700 bg-transparent border-0 cursor-pointer hover:underline">Default Slots</button>
+                        </div>
+                        <div class="space-y-1.5 max-h-52 overflow-y-auto pr-1">
+                            ${kb.TARGET_SECTIONS.map(sec => `
+                                <label class="flex items-center gap-2 text-[11px] font-semibold text-slate-700 cursor-pointer">
+                                    <input type="checkbox" ${(b.sections || []).includes(sec.id) ? 'checked' : ''} onchange="toggleTarget('sections', '${esc(sec.id)}', this.checked)">
+                                    <span>${esc(sec.label)}</span>
+                                </label>
+                            `).join('')}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        function toggleTarget(field, val, checked) {
+            mutateSelected(b => {
+                const set = new Set(Array.isArray(b[field]) ? b[field] : []);
+                if (checked) set.add(val);
+                else set.delete(val);
+                b[field] = Array.from(set);
+            }, 'Updated ' + field + ' targeting', true);
+        }
+
+        document.addEventListener('DOMContentLoaded', function () {
+            const btn = document.getElementById('mobile-menu-btn');
+            const drawer = document.getElementById('mobile-nav-drawer');
+            if (btn && drawer) btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+
+            const cfg = getCfg();
+            if (cfg.banners.length) selectedBannerId = cfg.banners[0].id;
+            renderTemplateGallery();
+            updateStats();
+            renderBannerSidebar();
+            renderEditor();
+            renderLivePreview();
+        });
+    </script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            let gate = { ok: false, reason: 'verification-failed' };
+            try {
+                gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            } catch (_) {
+                gate = { ok: false, reason: 'verification-failed' };
+            }
+            if (!gate.ok) {
+                const msg = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with an authorized administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase authentication must be configured for admin access on this site.'
+                        : (gate.reason === 'verification-failed'
+                            ? 'Administrator verification failed. Access blocked.'
+                            : 'Your account does not have administrator privileges.'));
+                document.body.innerHTML = '<main class="min-h-screen flex items-center justify-center bg-[#faf8f5] p-6"><div class="max-w-xl w-full bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' + msg + '</p><a href="auth.html?redirect=' + encodeURIComponent('banners.html') + '" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div></main>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

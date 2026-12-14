@@ -1,0 +1,41 @@
+{
+  "version": "1.0.0",
+  "divisions": {
+    "motor-rewinding": {
+      "ctrTitle": "Motor Rewinding & Coil Repair Sango Ota | DE LAW",
+      "ctrDescription": "Burned 1-phase or 3-phase motor? Get Class-F copper rewinding, varnish curing & Megger load testing in Sango Ota & Lagos. WhatsApp 08167404788."
+    },
+    "electrical-installations": {
+      "ctrTitle": "Licensed Electrical Wiring & ATS Panels | DE LAW",
+      "ctrDescription": "Safe conduit & surface building wiring, earthing & changeover boards across Ogun, Lagos & Ekiti. Book inspection & live WhatsApp quote: 08167404788."
+    },
+    "architectural-pop-lighting": {
+      "ctrTitle": "POP Ceiling Linear LED & Chandelier Wiring | DE LAW",
+      "ctrDescription": "Clean concealed POP linear LED strips, cove lighting & TV console backlighting wired safely in Ogun & Lagos. Request quote: 08167404788."
+    },
+    "industrial-engineering": {
+      "ctrTitle": "Industrial MCC Panels & 100A Switchgear | DE LAW",
+      "ctrDescription": "Factory motor control troubleshooting, 100A 3-phase isolators, contactors & overload relays with rapid industrial dispatch. Call 08167404788."
+    },
+    "solar-inverter-systems": {
+      "ctrTitle": "Solar PV & Hybrid Inverter Setup | DELAW Solar",
+      "ctrDescription": "Load-audited hybrid inverters, solar panels & LiFePO4 batteries installed in Ogun, Lagos, Ekiti & remote sizing worldwide. WhatsApp 08167404788."
+    },
+    "water-pumps-motors": {
+      "ctrTitle": "Water Pump & Compressor Motor Repair | DE LAW",
+      "ctrDescription": "Fix humming borehole or surface pumps fast: mechanical seals, capacitors, bearings & coil rewinding at Sango Ota workshop. Call 08167404788."
+    },
+    "generator-servicing": {
+      "ctrTitle": "Generator Alternator Rewinding & AVR Fix | DE LAW",
+      "ctrDescription": "No-voltage petrol/gas generator repair, alternator copper rewinding & AVR calibration across Sango Ota, Lagos & Ogun. WhatsApp 08167404788."
+    },
+    "appliance-heating-repairs": {
+      "ctrTitle": "Microwave, Oven, Cooker & Fan Repair | DE LAW",
+      "ctrDescription": "Bench-tested microwave, baking oven, electric cooker, air fryer & fan repairs in Sango Ota with live quote approval. Call 08167404788."
+    },
+    "washing-machine-service": {
+      "ctrTitle": "Washing Machine Drain, Spin & PCB Repair | DE LAW",
+      "ctrDescription": "Front-load & top-load washing machine drain pump, belt, spin motor & PCB fault diagnosis in Ogun & Lagos. WhatsApp 08167404788."
+    }
+  }
+}

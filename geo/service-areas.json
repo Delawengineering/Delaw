@@ -1,0 +1,53 @@
+{
+  "version": "1.0.0",
+  "headquarters": {
+    "name": "DE LAW Electrical & Rewinding Engineering Services — Sango Ota Workshop",
+    "streetAddress": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A",
+    "locality": "Sango Ota",
+    "region": "Ogun State",
+    "country": "NG",
+    "latitude": 6.7072,
+    "longitude": 3.2496,
+    "geoRegionCode": "NG-OG",
+    "phone": "+2348167404788",
+    "whatsapp": "08167404788",
+    "email": "delawjoseph0@gmail.com"
+  },
+  "serviceAreas": [
+    {
+      "id": "ogun-sango-ota",
+      "name": "Sango Ota & Ogun State Industrial Corridor",
+      "type": "State",
+      "localities": ["Owode Ijako", "Sango Ota", "Ifo", "Agbara", "Abeokuta", "Mowe", "Ibafo", "Sagamu"],
+      "geoRegion": "NG-OG",
+      "coordinates": { "latitude": 6.7072, "longitude": 3.2496 },
+      "dispatchMode": "Workshop Bench & Same-Day Field Engineers"
+    },
+    {
+      "id": "lagos-state",
+      "name": "Lagos State",
+      "type": "State",
+      "localities": ["Ikeja", "Alimosho", "Abule Egba", "Isolo", "Apapa", "Victoria Island", "Lekki", "Ikorodu"],
+      "geoRegion": "NG-LA",
+      "coordinates": { "latitude": 6.5244, "longitude": 3.3792 },
+      "dispatchMode": "Mobile Electrical, Solar & Industrial Field Dispatch"
+    },
+    {
+      "id": "ekiti-state",
+      "name": "Ekiti State",
+      "type": "State",
+      "localities": ["Ado-Ekiti", "Ikere-Ekiti", "Ido-Osi", "Oye-Ekiti", "Ikole-Ekiti"],
+      "geoRegion": "NG-EK",
+      "coordinates": { "latitude": 7.7190, "longitude": 5.3110 },
+      "dispatchMode": "Scheduled Engineering Mobilization & Solar Setup"
+    },
+    {
+      "id": "worldwide-remote",
+      "name": "Worldwide Remote Solar & Engineering Consultation",
+      "type": "Global",
+      "localities": ["Diaspora Residential Projects in Nigeria", "International Remote Solar Sizing"],
+      "geoRegion": "GLOBAL",
+      "dispatchMode": "Video Load Audit, Schematic Planning & Turnkey Nigerian Execution"
+    }
+  ]
+}

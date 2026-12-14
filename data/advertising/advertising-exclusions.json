@@ -1,0 +1,19 @@
+{
+  "excludedPages": [
+    "auth.html",
+    "cart.html",
+    "checkout.html",
+    "account.html",
+    "admin-orders.html",
+    "admin-products.html",
+    "admin-reviews.html",
+    "price-effects.html",
+    "404.html",
+    "admin/advertising.html"
+  ],
+  "excludedSections": [
+    "header",
+    "footer"
+  ],
+  "policyNote": "Sensitive pages (login, registration, checkout, cart, account, admin consoles, 404) are excluded by default to comply with Google Publisher Policies and Better Ads Standards."
+}

@@ -1,0 +1,24 @@
+{
+  "primaryHub": {
+    "city": "Lagos",
+    "state": "Lagos State",
+    "country": "NG",
+    "coordinates": {
+      "lat": 6.5244,
+      "lng": 3.3792
+    }
+  },
+  "dispatchCorridors": [
+    "Lagos Island & Lekki",
+    "Ikeja & Mainland",
+    "Sango-Otta & Ogun State",
+    "Abuja FCT",
+    "Port Harcourt",
+    "Ibadan",
+    "Global DHL/FedEx"
+  ],
+  "phones": [
+    "09137925237",
+    "08112967569"
+  ]
+}

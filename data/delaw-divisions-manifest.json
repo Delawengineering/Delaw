@@ -1,0 +1,164 @@
+{
+  "businessName": "DE LAW ELECTRICAL & REWINDING ENGINEERING SERVICES",
+  "domain": "https://delawengineering.netlify.app",
+  "address": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, Nigeria",
+  "phone": "08167404788",
+  "email": "delawjoseph0@gmail.com",
+  "serviceStates": [
+    "Ekiti State",
+    "Lagos State",
+    "Ogun State",
+    "Worldwide Remote Solar Consultation"
+  ],
+  "updatedAt": "2026-12-13",
+  "totalDivisions": 9,
+  "divisions": [
+    {
+      "id": "motor-rewinding",
+      "name": "Motor Rewinding & Coil Repairs",
+      "subtitle": "Single & Three-Phase Stator, Rotor & Armature Rewinding",
+      "bannerImg": "public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg",
+      "accent": "#10243A",
+      "badge": "Core Specialty",
+      "layoutStyle": "grid",
+      "desc": "Precision copper coil rewinding, varnish baking, insulation testing, bearing replacement, and load balancing for industrial and domestic electric motors.",
+      "serviceCount": 2,
+      "directoryPath": "categories/motor-rewinding/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=motor-rewinding"
+    },
+    {
+      "id": "electrical-installations",
+      "name": "Electrical Installations & Wiring",
+      "subtitle": "Surface & Conduit Wiring, Changeover Panels & Load Audits",
+      "bannerImg": "public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg",
+      "accent": "#1B3654",
+      "badge": "Field Wiring",
+      "layoutStyle": "editorial",
+      "desc": "Safe residential, commercial, and factory surface/conduit electrical wiring, distribution board installation, earthing, NEPA bypass, and changeover switchgear.",
+      "serviceCount": 4,
+      "directoryPath": "categories/electrical-installations/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=electrical-installations"
+    },
+    {
+      "id": "architectural-pop-lighting",
+      "name": "Architectural & POP LED Lighting",
+      "subtitle": "Linear POP Profiles, Cove Strips, Chandeliers & Track Lights",
+      "bannerImg": "public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg",
+      "accent": "#F28C28",
+      "badge": "Lighting Finishing",
+      "layoutStyle": "showcase",
+      "desc": "Custom POP ceiling linear strip lighting, concealed warm/cool cove illumination, backlit TV walls, crystal chandeliers, vanity mirrors, and under-cabinet LEDs.",
+      "serviceCount": 3,
+      "directoryPath": "categories/architectural-pop-lighting/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=architectural-pop-lighting"
+    },
+    {
+      "id": "industrial-engineering",
+      "name": "Industrial Electrical Engineering",
+      "subtitle": "100A Switchgear, Control Panels, Contactors & 3-Phase Plants",
+      "bannerImg": "public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg",
+      "accent": "#F28C28",
+      "badge": "Industrial Power",
+      "layoutStyle": "showcase",
+      "desc": "Motor control center (MCC) troubleshooting, 100A 3-phase knife isolators, contactor/overload relay replacements, voltage stabilizers, and factory automation panels.",
+      "serviceCount": 4,
+      "directoryPath": "categories/industrial-engineering/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=industrial-engineering"
+    },
+    {
+      "id": "solar-inverter-systems",
+      "name": "Solar & Inverter Systems",
+      "subtitle": "Hybrid Inverters, LiFePO4 Power Walls & Multi-Bank Arrays",
+      "bannerImg": "public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg",
+      "accent": "#10243A",
+      "badge": "Clean Energy",
+      "layoutStyle": "cards",
+      "desc": "Complete DELAW Solar Engineering sizing, rooftop solar panel mounting, hybrid inverter setup, LiFePO4/Gel battery banks, fire suppression balls, and energy audits.",
+      "serviceCount": 11,
+      "directoryPath": "categories/solar-inverter-systems/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=solar-inverter-systems"
+    },
+    {
+      "id": "water-pumps-motors",
+      "name": "Water Pumps & Pressure Systems",
+      "subtitle": "Surface Pumps, Submersible Motors & Air Compressors",
+      "bannerImg": "public/assets/aistudio/pumping_machhine__2__8c468c1e.jpg",
+      "accent": "#0369A1",
+      "badge": "Pump Specialists",
+      "layoutStyle": "grid",
+      "desc": "Mechanical seal replacement, capacitor diagnostics, motor rewinding, and pressure switch calibration for surface pumps, borehole pumps, and compressors.",
+      "serviceCount": 2,
+      "directoryPath": "categories/water-pumps-motors/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=water-pumps-motors"
+    },
+    {
+      "id": "generator-servicing",
+      "name": "Generator Repair & Servicing",
+      "subtitle": "Gas & Petrol Generator Alternators, AVR & Electrical Faults",
+      "bannerImg": "public/assets/aistudio/IMG-20261212-WA0038_8255627a.jpg",
+      "accent": "#B45309",
+      "badge": "Power Backup",
+      "layoutStyle": "split",
+      "desc": "Gas and petrol generator diagnostics, alternator copper rewinding, AVR voltage regulation, starter circuits, and preventive engine servicing.",
+      "serviceCount": 1,
+      "directoryPath": "categories/generator-servicing/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=generator-servicing"
+    },
+    {
+      "id": "appliance-heating-repairs",
+      "name": "Appliance & Heating Repairs",
+      "subtitle": "Cookers, Microwaves, Baking Ovens, Air Fryers, Fans & Irons",
+      "bannerImg": "public/assets/aistudio/zoshua-colah-KGDAMKJZ0G8-unsplash_824d8667.jpg",
+      "accent": "#334155",
+      "badge": "Precision Bench",
+      "layoutStyle": "grid",
+      "desc": "Workshop and on-site repair for electric & gas cookers, microwave & baking ovens, air fryers, induction cookers, toasters, standing/ceiling fans, and electric irons.",
+      "serviceCount": 2,
+      "directoryPath": "categories/appliance-heating-repairs/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=appliance-heating-repairs"
+    },
+    {
+      "id": "washing-machine-service",
+      "name": "Washing Machine Maintenance",
+      "subtitle": "Domestic & Commercial Laundry Drum, Motor & PCB Repair",
+      "bannerImg": "public/assets/aistudio/washing_machine_repair_be9c140c.webp",
+      "accent": "#0F172A",
+      "badge": "Appliance Care",
+      "layoutStyle": "cards",
+      "desc": "Complete troubleshooting of front-load and top-load washing machines: drain pumps, drive belts, spin motors, door locks, and control boards.",
+      "serviceCount": 2,
+      "directoryPath": "categories/washing-machine-service/",
+      "catalogUrl": "https://delawengineering.netlify.app/shop.html?cat=washing-machine-service"
+    }
+  ],
+  "collections": [
+    {
+      "id": "motor-rewinding-workshop",
+      "title": "Electric Motor Rewinding & Diagnostics",
+      "subtitle": "Class-F Copper Rewinding, Voltage Stabilizers & Workshop Testing",
+      "img": "public/assets/aistudio/IMG-20261212-WA0037_1e3e48d5.jpg",
+      "category": "Motor Rewinding & Coil Repairs"
+    },
+    {
+      "id": "solar-inverter-power",
+      "title": "DELAW Fire-Safe Solar & Lithium Systems",
+      "subtitle": "MPPT Inverters, LiFePO4 Batteries & Commercial Power Walls",
+      "img": "public/assets/aistudio/IMG-20261212-WA0043_8abe3e04.jpg",
+      "category": "Solar & Inverter Systems"
+    },
+    {
+      "id": "architectural-lighting",
+      "title": "Architectural POP Ceiling & Linear LED Lighting",
+      "subtitle": "Layered Recessed POP Profiles, Cove Strips & Chandeliers",
+      "img": "public/assets/aistudio/IMG-20261212-WA0040_66452b7c.jpg",
+      "category": "Architectural & POP LED Lighting"
+    },
+    {
+      "id": "appliance-workshop",
+      "title": "Commercial Washers, Dryers & Appliances",
+      "subtitle": "Laundromat, Kitchen & Residential Diagnostics Across 3 States",
+      "img": "public/assets/aistudio/markus-kammermann-8Mys18pKTfI-unsplash_7ead8df3.jpg",
+      "category": "Washing Machine Maintenance"
+    }
+  ]
+}

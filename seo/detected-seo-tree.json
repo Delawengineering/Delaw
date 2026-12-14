@@ -1,0 +1,1294 @@
+{
+  "generatedAt": "2026-12-13T19:33:12.963Z",
+  "totalFiles": 203,
+  "tree": [
+    {
+      "category": "AEO (Answer Engine Optimization)",
+      "folder": "aeo/",
+      "desc": "Featured snippets, FAQ answers, HowTo guides & Speakable voice schema",
+      "files": [
+        {
+          "name": "faq-answers.json",
+          "path": "aeo/faq-answers.json",
+          "type": "json",
+          "size": 6408
+        },
+        {
+          "name": "how-to-guides.json",
+          "path": "aeo/how-to-guides.json",
+          "type": "json",
+          "size": 2794
+        },
+        {
+          "name": "README.md",
+          "path": "aeo/README.md",
+          "type": "md",
+          "size": 563
+        },
+        {
+          "name": "speakable.json",
+          "path": "aeo/speakable.json",
+          "type": "json",
+          "size": 881
+        },
+        {
+          "name": "aeo-schema.js",
+          "path": "assets/js/aeo-schema.js",
+          "type": "js",
+          "size": 4585
+        }
+      ]
+    },
+    {
+      "category": "GEO (Generative & Local SEO)",
+      "folder": "geo/",
+      "desc": "Regional Sango Ota / Ogun / Lagos / Ekiti service areas, local entities & citability facts",
+      "files": [
+        {
+          "name": "geo-seo-engine.js",
+          "path": "assets/js/geo-seo-engine.js",
+          "type": "js",
+          "size": 25426
+        },
+        {
+          "name": "geo-nigeria-states.md",
+          "path": "delaw-seo/ai-search/geo-nigeria-states.md",
+          "type": "md",
+          "size": 452
+        },
+        {
+          "name": "ekiti-state-engineering-services.md",
+          "path": "delaw-seo/content/geo-guides/ekiti-state-engineering-services.md",
+          "type": "md",
+          "size": 407
+        },
+        {
+          "name": "lagos-state-dispatch.md",
+          "path": "delaw-seo/content/geo-guides/lagos-state-dispatch.md",
+          "type": "md",
+          "size": 445
+        },
+        {
+          "name": "sango-ota-ogun-state-engineering.md",
+          "path": "delaw-seo/content/geo-guides/sango-ota-ogun-state-engineering.md",
+          "type": "md",
+          "size": 502
+        },
+        {
+          "name": "worldwide-remote-solar-consultation.md",
+          "path": "delaw-seo/content/geo-guides/worldwide-remote-solar-consultation.md",
+          "type": "md",
+          "size": 366
+        },
+        {
+          "name": "geo-regions.json",
+          "path": "delaw-seo/metadata/geo-regions.json",
+          "type": "json",
+          "size": 545
+        },
+        {
+          "name": "citability-facts.json",
+          "path": "geo/citability-facts.json",
+          "type": "json",
+          "size": 1541
+        },
+        {
+          "name": "local-entities.json",
+          "path": "geo/local-entities.json",
+          "type": "json",
+          "size": 1496
+        },
+        {
+          "name": "README.md",
+          "path": "geo/README.md",
+          "type": "md",
+          "size": 582
+        },
+        {
+          "name": "service-areas.json",
+          "path": "geo/service-areas.json",
+          "type": "json",
+          "size": 1988
+        },
+        {
+          "name": "geo-regions.json",
+          "path": "seo/geo-regions.json",
+          "type": "json",
+          "size": 545
+        }
+      ]
+    },
+    {
+      "category": "LLMO (LLM Optimization)",
+      "folder": "llmo/",
+      "desc": "Canonical LLM profile, entity graph, anti-hallucination rules & llms.txt feeds",
+      "files": [
+        {
+          "name": "brands.csv",
+          "path": "ai-knowledge-system/csv/brands.csv",
+          "type": "csv",
+          "size": 485
+        },
+        {
+          "name": "categories.csv",
+          "path": "ai-knowledge-system/csv/categories.csv",
+          "type": "csv",
+          "size": 3467
+        },
+        {
+          "name": "collections.csv",
+          "path": "ai-knowledge-system/csv/collections.csv",
+          "type": "csv",
+          "size": 1049
+        },
+        {
+          "name": "engineering-standards.csv",
+          "path": "ai-knowledge-system/csv/engineering-standards.csv",
+          "type": "csv",
+          "size": 570
+        },
+        {
+          "name": "faq.csv",
+          "path": "ai-knowledge-system/csv/faq.csv",
+          "type": "csv",
+          "size": 1382
+        },
+        {
+          "name": "glossary.csv",
+          "path": "ai-knowledge-system/csv/glossary.csv",
+          "type": "csv",
+          "size": 788
+        },
+        {
+          "name": "images.csv",
+          "path": "ai-knowledge-system/csv/images.csv",
+          "type": "csv",
+          "size": 24870
+        },
+        {
+          "name": "product-attributes.csv",
+          "path": "ai-knowledge-system/csv/product-attributes.csv",
+          "type": "csv",
+          "size": 5361
+        },
+        {
+          "name": "products.csv",
+          "path": "ai-knowledge-system/csv/products.csv",
+          "type": "csv",
+          "size": 15160
+        },
+        {
+          "name": "search-queries.csv",
+          "path": "ai-knowledge-system/csv/search-queries.csv",
+          "type": "csv",
+          "size": 656
+        },
+        {
+          "name": "seo-keywords.csv",
+          "path": "ai-knowledge-system/csv/seo-keywords.csv",
+          "type": "csv",
+          "size": 2423
+        },
+        {
+          "name": "solar-guides.csv",
+          "path": "ai-knowledge-system/csv/solar-guides.csv",
+          "type": "csv",
+          "size": 729
+        },
+        {
+          "name": "subcategories.csv",
+          "path": "ai-knowledge-system/csv/subcategories.csv",
+          "type": "csv",
+          "size": 2003
+        },
+        {
+          "name": "videos.csv",
+          "path": "ai-knowledge-system/csv/videos.csv",
+          "type": "csv",
+          "size": 5352
+        },
+        {
+          "name": "brands.json",
+          "path": "ai-knowledge-system/data/brands.json",
+          "type": "json",
+          "size": 656
+        },
+        {
+          "name": "categories.json",
+          "path": "ai-knowledge-system/data/categories.json",
+          "type": "json",
+          "size": 4318
+        },
+        {
+          "name": "collections.json",
+          "path": "ai-knowledge-system/data/collections.json",
+          "type": "json",
+          "size": 1373
+        },
+        {
+          "name": "engineering-standards.json",
+          "path": "ai-knowledge-system/data/engineering-standards.json",
+          "type": "json",
+          "size": 832
+        },
+        {
+          "name": "faq.json",
+          "path": "ai-knowledge-system/data/faq.json",
+          "type": "json",
+          "size": 1725
+        },
+        {
+          "name": "glossary.json",
+          "path": "ai-knowledge-system/data/glossary.json",
+          "type": "json",
+          "size": 989
+        },
+        {
+          "name": "images.json",
+          "path": "ai-knowledge-system/data/images.json",
+          "type": "json",
+          "size": 32163
+        },
+        {
+          "name": "product-attributes.json",
+          "path": "ai-knowledge-system/data/product-attributes.json",
+          "type": "json",
+          "size": 7761
+        },
+        {
+          "name": "products.json",
+          "path": "ai-knowledge-system/data/products.json",
+          "type": "json",
+          "size": 20387
+        },
+        {
+          "name": "search-queries.json",
+          "path": "ai-knowledge-system/data/search-queries.json",
+          "type": "json",
+          "size": 941
+        },
+        {
+          "name": "seo-keywords.json",
+          "path": "ai-knowledge-system/data/seo-keywords.json",
+          "type": "json",
+          "size": 3991
+        },
+        {
+          "name": "solar-guides.json",
+          "path": "ai-knowledge-system/data/solar-guides.json",
+          "type": "json",
+          "size": 922
+        },
+        {
+          "name": "subcategories.json",
+          "path": "ai-knowledge-system/data/subcategories.json",
+          "type": "json",
+          "size": 4332
+        },
+        {
+          "name": "videos.json",
+          "path": "ai-knowledge-system/data/videos.json",
+          "type": "json",
+          "size": 7083
+        },
+        {
+          "name": "llms-full.txt",
+          "path": "ai-knowledge-system/llms-full.txt",
+          "type": "txt",
+          "size": 20191
+        },
+        {
+          "name": "llms.txt",
+          "path": "ai-knowledge-system/llms.txt",
+          "type": "txt",
+          "size": 1165
+        },
+        {
+          "name": "brands.md",
+          "path": "ai-knowledge-system/markdown/brands.md",
+          "type": "md",
+          "size": 583
+        },
+        {
+          "name": "categories.md",
+          "path": "ai-knowledge-system/markdown/categories.md",
+          "type": "md",
+          "size": 3430
+        },
+        {
+          "name": "collections.md",
+          "path": "ai-knowledge-system/markdown/collections.md",
+          "type": "md",
+          "size": 632
+        },
+        {
+          "name": "customer-support.md",
+          "path": "ai-knowledge-system/markdown/customer-support.md",
+          "type": "md",
+          "size": 328
+        },
+        {
+          "name": "engineering-standards.md",
+          "path": "ai-knowledge-system/markdown/engineering-standards.md",
+          "type": "md",
+          "size": 689
+        },
+        {
+          "name": "faq.md",
+          "path": "ai-knowledge-system/markdown/faq.md",
+          "type": "md",
+          "size": 1289
+        },
+        {
+          "name": "global-market.md",
+          "path": "ai-knowledge-system/markdown/global-market.md",
+          "type": "md",
+          "size": 318
+        },
+        {
+          "name": "glossary.md",
+          "path": "ai-knowledge-system/markdown/glossary.md",
+          "type": "md",
+          "size": 836
+        },
+        {
+          "name": "images.md",
+          "path": "ai-knowledge-system/markdown/images.md",
+          "type": "md",
+          "size": 10572
+        },
+        {
+          "name": "motor-rewinding.md",
+          "path": "ai-knowledge-system/markdown/motor-rewinding.md",
+          "type": "md",
+          "size": 330
+        },
+        {
+          "name": "policies.md",
+          "path": "ai-knowledge-system/markdown/policies.md",
+          "type": "md",
+          "size": 465
+        },
+        {
+          "name": "products.md",
+          "path": "ai-knowledge-system/markdown/products.md",
+          "type": "md",
+          "size": 13173
+        },
+        {
+          "name": "search-queries.md",
+          "path": "ai-knowledge-system/markdown/search-queries.md",
+          "type": "md",
+          "size": 715
+        },
+        {
+          "name": "seo-keywords.md",
+          "path": "ai-knowledge-system/markdown/seo-keywords.md",
+          "type": "md",
+          "size": 274
+        },
+        {
+          "name": "solar-guides.md",
+          "path": "ai-knowledge-system/markdown/solar-guides.md",
+          "type": "md",
+          "size": 763
+        },
+        {
+          "name": "videos.md",
+          "path": "ai-knowledge-system/markdown/videos.md",
+          "type": "md",
+          "size": 560
+        },
+        {
+          "name": "README.md",
+          "path": "ai-knowledge-system/README.md",
+          "type": "md",
+          "size": 712
+        },
+        {
+          "name": "breadcrumb.json",
+          "path": "ai-knowledge-system/schema/breadcrumb.json",
+          "type": "json",
+          "size": 392
+        },
+        {
+          "name": "collection.json",
+          "path": "ai-knowledge-system/schema/collection.json",
+          "type": "json",
+          "size": 364
+        },
+        {
+          "name": "image.json",
+          "path": "ai-knowledge-system/schema/image.json",
+          "type": "json",
+          "size": 310
+        },
+        {
+          "name": "organization.json",
+          "path": "ai-knowledge-system/schema/organization.json",
+          "type": "json",
+          "size": 667
+        },
+        {
+          "name": "product.json",
+          "path": "ai-knowledge-system/schema/product.json",
+          "type": "json",
+          "size": 667
+        },
+        {
+          "name": "README.md",
+          "path": "ai-knowledge-system/schema/README.md",
+          "type": "md",
+          "size": 153
+        },
+        {
+          "name": "video.json",
+          "path": "ai-knowledge-system/schema/video.json",
+          "type": "json",
+          "size": 124
+        },
+        {
+          "name": "website.json",
+          "path": "ai-knowledge-system/schema/website.json",
+          "type": "json",
+          "size": 173
+        },
+        {
+          "name": "llms.txt",
+          "path": "delaw-seo/ai-search/llms.txt",
+          "type": "txt",
+          "size": 3065
+        },
+        {
+          "name": "llms.txt",
+          "path": "delaw-seo/technical-seo/llms.txt",
+          "type": "txt",
+          "size": 3065
+        },
+        {
+          "name": "entity-graph.json",
+          "path": "llmo/entity-graph.json",
+          "type": "json",
+          "size": 1346
+        },
+        {
+          "name": "llm-profile.json",
+          "path": "llmo/llm-profile.json",
+          "type": "json",
+          "size": 2770
+        },
+        {
+          "name": "prompts-and-intents.json",
+          "path": "llmo/prompts-and-intents.json",
+          "type": "json",
+          "size": 1410
+        },
+        {
+          "name": "README.md",
+          "path": "llmo/README.md",
+          "type": "md",
+          "size": 626
+        },
+        {
+          "name": "llms.txt",
+          "path": "llms.txt",
+          "type": "txt",
+          "size": 3688
+        }
+      ]
+    },
+    {
+      "category": "AIO (AI Overview Optimization)",
+      "folder": "aio/",
+      "desc": "40–60 word AI Overview summaries, division takeaways & AI crawler policies",
+      "files": [
+        {
+          "name": "ai-crawler-policy.json",
+          "path": "aio/ai-crawler-policy.json",
+          "type": "json",
+          "size": 712
+        },
+        {
+          "name": "ai-overview-snippets.json",
+          "path": "aio/ai-overview-snippets.json",
+          "type": "json",
+          "size": 2627
+        },
+        {
+          "name": "key-takeaways.json",
+          "path": "aio/key-takeaways.json",
+          "type": "json",
+          "size": 1424
+        },
+        {
+          "name": "README.md",
+          "path": "aio/README.md",
+          "type": "md",
+          "size": 520
+        },
+        {
+          "name": "ai-training-data.md",
+          "path": "delaw-seo/ai-search/ai-training-data.md",
+          "type": "md",
+          "size": 505
+        },
+        {
+          "name": "ai.txt",
+          "path": "delaw-seo/ai-search/ai.txt",
+          "type": "txt",
+          "size": 360
+        },
+        {
+          "name": "engineering-knowledge-base.md",
+          "path": "delaw-seo/ai-search/engineering-knowledge-base.md",
+          "type": "md",
+          "size": 3389
+        },
+        {
+          "name": "rewinding-technical-guides.md",
+          "path": "delaw-seo/ai-search/rewinding-technical-guides.md",
+          "type": "md",
+          "size": 440
+        },
+        {
+          "name": "electrical-contractor.json",
+          "path": "delaw-seo/ai-search/schema-markup/electrical-contractor.json",
+          "type": "json",
+          "size": 691
+        },
+        {
+          "name": "faq.json",
+          "path": "delaw-seo/ai-search/schema-markup/faq.json",
+          "type": "json",
+          "size": 1333
+        },
+        {
+          "name": "local-business-geo.json",
+          "path": "delaw-seo/ai-search/schema-markup/local-business-geo.json",
+          "type": "json",
+          "size": 834
+        },
+        {
+          "name": "service-catalog.json",
+          "path": "delaw-seo/ai-search/schema-markup/service-catalog.json",
+          "type": "json",
+          "size": 20308
+        },
+        {
+          "name": "solar-sizing-guides.md",
+          "path": "delaw-seo/ai-search/solar-sizing-guides.md",
+          "type": "md",
+          "size": 445
+        }
+      ]
+    },
+    {
+      "category": "E-E-A-T (Trust & Authority)",
+      "folder": "eeat/",
+      "desc": "Workshop credentials, Class-F copper standards, editorial policy & trust signals",
+      "files": [
+        {
+          "name": "credentials.json",
+          "path": "eeat/credentials.json",
+          "type": "json",
+          "size": 1949
+        },
+        {
+          "name": "editorial-policy.json",
+          "path": "eeat/editorial-policy.json",
+          "type": "json",
+          "size": 875
+        },
+        {
+          "name": "README.md",
+          "path": "eeat/README.md",
+          "type": "md",
+          "size": 644
+        },
+        {
+          "name": "trust-signals.json",
+          "path": "eeat/trust-signals.json",
+          "type": "json",
+          "size": 722
+        }
+      ]
+    },
+    {
+      "category": "SERP & Rich Snippets",
+      "folder": "serp/",
+      "desc": "Page title/meta registries, Breadcrumb/FAQ/Product rich results & SearchBox schema",
+      "files": [
+        {
+          "name": "categories-metadata.json",
+          "path": "delaw-seo/metadata/categories-metadata.json",
+          "type": "json",
+          "size": 4504
+        },
+        {
+          "name": "pages-metadata.json",
+          "path": "delaw-seo/metadata/pages-metadata.json",
+          "type": "json",
+          "size": 1639
+        },
+        {
+          "name": "categories-metadata.json",
+          "path": "seo/categories-metadata.json",
+          "type": "json",
+          "size": 4504
+        },
+        {
+          "name": "pages-metadata.json",
+          "path": "seo/pages-metadata.json",
+          "type": "json",
+          "size": 1639
+        },
+        {
+          "name": "page-titles-meta.json",
+          "path": "serp/page-titles-meta.json",
+          "type": "json",
+          "size": 7806
+        },
+        {
+          "name": "README.md",
+          "path": "serp/README.md",
+          "type": "md",
+          "size": 596
+        },
+        {
+          "name": "rich-results-config.json",
+          "path": "serp/rich-results-config.json",
+          "type": "json",
+          "size": 741
+        },
+        {
+          "name": "sitelinks-searchbox.json",
+          "path": "serp/sitelinks-searchbox.json",
+          "type": "json",
+          "size": 1421
+        }
+      ]
+    },
+    {
+      "category": "CTR Optimization",
+      "folder": "ctr/",
+      "desc": "SERP title formulas, division CTR meta hooks & high-intent quote CTAs",
+      "files": [
+        {
+          "name": "meta-hooks.json",
+          "path": "ctr/meta-hooks.json",
+          "type": "json",
+          "size": 2515
+        },
+        {
+          "name": "README.md",
+          "path": "ctr/README.md",
+          "type": "md",
+          "size": 523
+        },
+        {
+          "name": "title-formulas.json",
+          "path": "ctr/title-formulas.json",
+          "type": "json",
+          "size": 745
+        },
+        {
+          "name": "utm-and-cta-map.json",
+          "path": "ctr/utm-and-cta-map.json",
+          "type": "json",
+          "size": 495
+        }
+      ]
+    },
+    {
+      "category": "Technical SEO",
+      "folder": "Technical SEO",
+      "desc": "Sitemaps, robots.txt, crawl directives, and deployment headers",
+      "files": [
+        {
+          "name": "BingSiteAuth.xml",
+          "path": "BingSiteAuth.xml",
+          "type": "xml",
+          "size": 85
+        },
+        {
+          "name": "ai-resources-sitemap.xml",
+          "path": "delaw-seo/sitemap/ai-resources-sitemap.xml",
+          "type": "xml",
+          "size": 572
+        },
+        {
+          "name": "categories-sitemap.xml",
+          "path": "delaw-seo/sitemap/categories-sitemap.xml",
+          "type": "xml",
+          "size": 1213
+        },
+        {
+          "name": "geo-sitemap.xml",
+          "path": "delaw-seo/sitemap/geo-sitemap.xml",
+          "type": "xml",
+          "size": 705
+        },
+        {
+          "name": "images-sitemap.xml",
+          "path": "delaw-seo/sitemap/images-sitemap.xml",
+          "type": "xml",
+          "size": 16503
+        },
+        {
+          "name": "pages-sitemap.xml",
+          "path": "delaw-seo/sitemap/pages-sitemap.xml",
+          "type": "xml",
+          "size": 3493
+        },
+        {
+          "name": "promo-sitemap.xml",
+          "path": "delaw-seo/sitemap/promo-sitemap.xml",
+          "type": "xml",
+          "size": 1412
+        },
+        {
+          "name": "seo-pillars-sitemap.xml",
+          "path": "delaw-seo/sitemap/seo-pillars-sitemap.xml",
+          "type": "xml",
+          "size": 2425
+        },
+        {
+          "name": "services-sitemap.xml",
+          "path": "delaw-seo/sitemap/services-sitemap.xml",
+          "type": "xml",
+          "size": 3692
+        },
+        {
+          "name": "social-sitemap.xml",
+          "path": "delaw-seo/sitemap/social-sitemap.xml",
+          "type": "xml",
+          "size": 6010
+        },
+        {
+          "name": "video-sitemap.xml",
+          "path": "delaw-seo/sitemap/video-sitemap.xml",
+          "type": "xml",
+          "size": 18907
+        },
+        {
+          "name": "netlify.toml",
+          "path": "delaw-seo/technical-seo/netlify.toml",
+          "type": "toml",
+          "size": 2039
+        },
+        {
+          "name": "robots.txt",
+          "path": "delaw-seo/technical-seo/robots.txt",
+          "type": "txt",
+          "size": 218
+        },
+        {
+          "name": "netlify.toml",
+          "path": "netlify.toml",
+          "type": "toml",
+          "size": 2759
+        },
+        {
+          "name": "promo-sitemap.xml",
+          "path": "promo-sitemap.xml",
+          "type": "xml",
+          "size": 1412
+        },
+        {
+          "name": "robots.txt",
+          "path": "robots.txt",
+          "type": "txt",
+          "size": 707
+        },
+        {
+          "name": "sitemap-index.xml",
+          "path": "sitemap-index.xml",
+          "type": "xml",
+          "size": 1326
+        },
+        {
+          "name": "sitemap.xml",
+          "path": "sitemap.xml",
+          "type": "xml",
+          "size": 3493
+        },
+        {
+          "name": "social-sitemap.xml",
+          "path": "social-sitemap.xml",
+          "type": "xml",
+          "size": 6010
+        },
+        {
+          "name": "video-sitemap.xml",
+          "path": "video-sitemap.xml",
+          "type": "xml",
+          "size": 18907
+        }
+      ]
+    },
+    {
+      "category": "Programmatic SEO",
+      "folder": "Programmatic SEO",
+      "desc": "Keyword datasets, division HTML pages, category/product JSON feeds & CSVs",
+      "files": [
+        {
+          "name": "index.html",
+          "path": "categories/appliance-heating-repairs/index.html",
+          "type": "html",
+          "size": 20015
+        },
+        {
+          "name": "README.md",
+          "path": "categories/appliance-heating-repairs/README.md",
+          "type": "md",
+          "size": 1458
+        },
+        {
+          "name": "index.html",
+          "path": "categories/architectural-pop-lighting/index.html",
+          "type": "html",
+          "size": 22610
+        },
+        {
+          "name": "README.md",
+          "path": "categories/architectural-pop-lighting/README.md",
+          "type": "md",
+          "size": 1692
+        },
+        {
+          "name": "index.html",
+          "path": "categories/electrical-installations/index.html",
+          "type": "html",
+          "size": 25162
+        },
+        {
+          "name": "README.md",
+          "path": "categories/electrical-installations/README.md",
+          "type": "md",
+          "size": 1942
+        },
+        {
+          "name": "index.html",
+          "path": "categories/generator-servicing/index.html",
+          "type": "html",
+          "size": 17236
+        },
+        {
+          "name": "README.md",
+          "path": "categories/generator-servicing/README.md",
+          "type": "md",
+          "size": 1112
+        },
+        {
+          "name": "index.html",
+          "path": "categories/industrial-engineering/index.html",
+          "type": "html",
+          "size": 25112
+        },
+        {
+          "name": "README.md",
+          "path": "categories/industrial-engineering/README.md",
+          "type": "md",
+          "size": 1960
+        },
+        {
+          "name": "index.html",
+          "path": "categories/motor-rewinding/index.html",
+          "type": "html",
+          "size": 20371
+        },
+        {
+          "name": "README.md",
+          "path": "categories/motor-rewinding/README.md",
+          "type": "md",
+          "size": 1344
+        },
+        {
+          "name": "index.html",
+          "path": "categories/solar-inverter-systems/index.html",
+          "type": "html",
+          "size": 43380
+        },
+        {
+          "name": "README.md",
+          "path": "categories/solar-inverter-systems/README.md",
+          "type": "md",
+          "size": 3963
+        },
+        {
+          "name": "index.html",
+          "path": "categories/washing-machine-service/index.html",
+          "type": "html",
+          "size": 19835
+        },
+        {
+          "name": "README.md",
+          "path": "categories/washing-machine-service/README.md",
+          "type": "md",
+          "size": 1366
+        },
+        {
+          "name": "index.html",
+          "path": "categories/water-pumps-motors/index.html",
+          "type": "html",
+          "size": 19821
+        },
+        {
+          "name": "README.md",
+          "path": "categories/water-pumps-motors/README.md",
+          "type": "md",
+          "size": 1340
+        },
+        {
+          "name": "delaw-divisions-manifest.json",
+          "path": "data/delaw-divisions-manifest.json",
+          "type": "json",
+          "size": 8107
+        },
+        {
+          "name": "delaw-media-manifest.json",
+          "path": "data/delaw-media-manifest.json",
+          "type": "json",
+          "size": 56148
+        },
+        {
+          "name": "delaw-services-catalog.json",
+          "path": "data/delaw-services-catalog.json",
+          "type": "json",
+          "size": 45441
+        },
+        {
+          "name": "appliance-heating-repairs.md",
+          "path": "delaw-seo/content/category-guides/appliance-heating-repairs.md",
+          "type": "md",
+          "size": 1184
+        },
+        {
+          "name": "architectural-pop-lighting.md",
+          "path": "delaw-seo/content/category-guides/architectural-pop-lighting.md",
+          "type": "md",
+          "size": 1364
+        },
+        {
+          "name": "electrical-installations.md",
+          "path": "delaw-seo/content/category-guides/electrical-installations.md",
+          "type": "md",
+          "size": 1586
+        },
+        {
+          "name": "generator-servicing.md",
+          "path": "delaw-seo/content/category-guides/generator-servicing.md",
+          "type": "md",
+          "size": 853
+        },
+        {
+          "name": "industrial-engineering.md",
+          "path": "delaw-seo/content/category-guides/industrial-engineering.md",
+          "type": "md",
+          "size": 1600
+        },
+        {
+          "name": "motor-rewinding.md",
+          "path": "delaw-seo/content/category-guides/motor-rewinding.md",
+          "type": "md",
+          "size": 1057
+        },
+        {
+          "name": "solar-inverter-systems.md",
+          "path": "delaw-seo/content/category-guides/solar-inverter-systems.md",
+          "type": "md",
+          "size": 3404
+        },
+        {
+          "name": "washing-machine-service.md",
+          "path": "delaw-seo/content/category-guides/washing-machine-service.md",
+          "type": "md",
+          "size": 1069
+        },
+        {
+          "name": "water-pumps-motors.md",
+          "path": "delaw-seo/content/category-guides/water-pumps-motors.md",
+          "type": "md",
+          "size": 1055
+        },
+        {
+          "name": "dispatch-and-payment-faq.csv",
+          "path": "delaw-seo/faq/dispatch-and-payment-faq.csv",
+          "type": "csv",
+          "size": 336
+        },
+        {
+          "name": "engineering-faq.csv",
+          "path": "delaw-seo/faq/engineering-faq.csv",
+          "type": "csv",
+          "size": 936
+        },
+        {
+          "name": "motor-rewinding-and-solar-faq.csv",
+          "path": "delaw-seo/faq/motor-rewinding-and-solar-faq.csv",
+          "type": "csv",
+          "size": 395
+        },
+        {
+          "name": "engineering-keywords.json",
+          "path": "delaw-seo/keywords/engineering-keywords.json",
+          "type": "json",
+          "size": 4333
+        },
+        {
+          "name": "long-tail-keywords.csv",
+          "path": "delaw-seo/keywords/long-tail-keywords.csv",
+          "type": "csv",
+          "size": 667
+        },
+        {
+          "name": "nigeria-geo-engineering-trends.csv",
+          "path": "delaw-seo/keywords/nigeria-geo-engineering-trends.csv",
+          "type": "csv",
+          "size": 1477
+        },
+        {
+          "name": "paa.csv",
+          "path": "delaw-seo/keywords/paa.csv",
+          "type": "csv",
+          "size": 936
+        },
+        {
+          "name": "master-SEO-README.md",
+          "path": "delaw-seo/master-SEO-README.md",
+          "type": "md",
+          "size": 1195
+        },
+        {
+          "name": "README.md",
+          "path": "delaw-seo/README.md",
+          "type": "md",
+          "size": 423
+        },
+        {
+          "name": "deployment-README.md",
+          "path": "delaw-seo/technical-seo/deployment-README.md",
+          "type": "md",
+          "size": 260
+        },
+        {
+          "name": "categories.csv",
+          "path": "seo/categories.csv",
+          "type": "csv",
+          "size": 3400
+        },
+        {
+          "name": "categories.json",
+          "path": "seo/categories.json",
+          "type": "json",
+          "size": 10008
+        },
+        {
+          "name": "long-tail-keywords.csv",
+          "path": "seo/long-tail-keywords.csv",
+          "type": "csv",
+          "size": 667
+        },
+        {
+          "name": "manifest.json",
+          "path": "seo/manifest.json",
+          "type": "json",
+          "size": 3122
+        },
+        {
+          "name": "master-SEO-README.md",
+          "path": "seo/master-SEO-README.md",
+          "type": "md",
+          "size": 1195
+        },
+        {
+          "name": "paa.csv",
+          "path": "seo/paa.csv",
+          "type": "csv",
+          "size": 936
+        },
+        {
+          "name": "products.json",
+          "path": "seo/products.json",
+          "type": "json",
+          "size": 31216
+        },
+        {
+          "name": "README.md",
+          "path": "seo/README.md",
+          "type": "md",
+          "size": 508
+        },
+        {
+          "name": "seo-keywords.csv",
+          "path": "seo/seo-keywords.csv",
+          "type": "csv",
+          "size": 1477
+        },
+        {
+          "name": "seo-keywords.json",
+          "path": "seo/seo-keywords.json",
+          "type": "json",
+          "size": 4333
+        },
+        {
+          "name": "social-media.json",
+          "path": "seo/social-media.json",
+          "type": "json",
+          "size": 2238
+        }
+      ]
+    },
+    {
+      "category": "Structured Data",
+      "folder": "Structured Data",
+      "desc": "Schema.org JSON-LD entities, Organization, Service & Video schemas",
+      "files": [
+        {
+          "name": "breadcrumb-schema.json",
+          "path": "delaw-seo/schema/breadcrumb-schema.json",
+          "type": "json",
+          "size": 393
+        },
+        {
+          "name": "breadcrumb.json",
+          "path": "delaw-seo/schema/breadcrumb.json",
+          "type": "json",
+          "size": 392
+        },
+        {
+          "name": "collection.json",
+          "path": "delaw-seo/schema/collection.json",
+          "type": "json",
+          "size": 364
+        },
+        {
+          "name": "faq-schema.json",
+          "path": "delaw-seo/schema/faq-schema.json",
+          "type": "json",
+          "size": 1333
+        },
+        {
+          "name": "image.json",
+          "path": "delaw-seo/schema/image.json",
+          "type": "json",
+          "size": 310
+        },
+        {
+          "name": "local-business-geo-schema.json",
+          "path": "delaw-seo/schema/local-business-geo-schema.json",
+          "type": "json",
+          "size": 834
+        },
+        {
+          "name": "organization.json",
+          "path": "delaw-seo/schema/organization.json",
+          "type": "json",
+          "size": 691
+        },
+        {
+          "name": "product-list-schema.json",
+          "path": "delaw-seo/schema/product-list-schema.json",
+          "type": "json",
+          "size": 20308
+        },
+        {
+          "name": "product.json",
+          "path": "delaw-seo/schema/product.json",
+          "type": "json",
+          "size": 782
+        },
+        {
+          "name": "README.md",
+          "path": "delaw-seo/schema/README.md",
+          "type": "md",
+          "size": 154
+        },
+        {
+          "name": "video.json",
+          "path": "delaw-seo/schema/video.json",
+          "type": "json",
+          "size": 7751
+        },
+        {
+          "name": "website.json",
+          "path": "delaw-seo/schema/website.json",
+          "type": "json",
+          "size": 173
+        },
+        {
+          "name": "breadcrumb-schema.json",
+          "path": "seo/breadcrumb-schema.json",
+          "type": "json",
+          "size": 393
+        },
+        {
+          "name": "breadcrumb.json",
+          "path": "seo/breadcrumb.json",
+          "type": "json",
+          "size": 392
+        },
+        {
+          "name": "collection.json",
+          "path": "seo/collection.json",
+          "type": "json",
+          "size": 364
+        },
+        {
+          "name": "faq-schema.json",
+          "path": "seo/faq-schema.json",
+          "type": "json",
+          "size": 1333
+        },
+        {
+          "name": "image.json",
+          "path": "seo/image.json",
+          "type": "json",
+          "size": 310
+        },
+        {
+          "name": "local-business-geo-schema.json",
+          "path": "seo/local-business-geo-schema.json",
+          "type": "json",
+          "size": 834
+        },
+        {
+          "name": "organization.json",
+          "path": "seo/organization.json",
+          "type": "json",
+          "size": 691
+        },
+        {
+          "name": "product-list-schema.json",
+          "path": "seo/product-list-schema.json",
+          "type": "json",
+          "size": 20308
+        },
+        {
+          "name": "product.json",
+          "path": "seo/product.json",
+          "type": "json",
+          "size": 782
+        },
+        {
+          "name": "video.json",
+          "path": "seo/video.json",
+          "type": "json",
+          "size": 7915
+        },
+        {
+          "name": "website.json",
+          "path": "seo/website.json",
+          "type": "json",
+          "size": 173
+        },
+        {
+          "name": "schema.sql",
+          "path": "supabase/schema.sql",
+          "type": "sql",
+          "size": 27758
+        }
+      ]
+    }
+  ]
+}

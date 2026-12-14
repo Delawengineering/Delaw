@@ -1,0 +1,69 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://delawengineering.netlify.app/#organization",
+      "name": "DE LAW Electrical & Rewinding Engineering Services",
+      "url": "https://delawengineering.netlify.app",
+      "logo": "https://delawengineering.netlify.app/public/assets/aistudio/logo_4fbc1c26.jpg",
+      "telephone": "+234-816-740-4788",
+      "email": "delawjoseph0@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A",
+        "addressLocality": "Sango Ota",
+        "addressRegion": "Ogun State",
+        "addressCountry": "NG"
+      },
+      "sameAs": [
+        "https://wa.me/2348167404788"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "WhatsApp Engineering & Live Quotation Desk",
+          "telephone": "+234-816-740-4788",
+          "url": "https://wa.me/2348167404788",
+          "availableLanguage": ["English", "Yoruba", "Pidgin"]
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "DE LAW Social Share & Community Hubs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "WhatsApp Direct Engineering & Quote Desk",
+          "url": "https://wa.me/2348167404788"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Verified Client Feedback & Social Showcase",
+          "url": "https://delawengineering.netlify.app/home-3.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Engineering Video Reels & Advertisements",
+          "url": "https://delawengineering.netlify.app/advertisements.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Partner & Referral Program",
+          "url": "https://delawengineering.netlify.app/refer-and-earn.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Live Campaign Hub",
+          "url": "https://delawengineering.netlify.app/campaigns.html"
+        }
+      ]
+    }
+  ]
+}

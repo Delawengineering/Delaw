@@ -1,0 +1,73 @@
+# Verified Field & Workshop Photography (71 Unique Assets)
+
+- **Engineer Wiring Industrial Control Panel & Pump Motors** (Industrial Electrical Engineering): `public/assets/aistudio/pumping_machhine__5__4ebb3477.jpg`
+- **DE LAW Lead Engineer & Founder Hard-Hat Operations Banner** (Technicians & Engineering Operations): `public/assets/aistudio/IMG-20261212-WA0065_fc6ec61a.jpg`
+- **Triple Commercial Inverters & 4-Column LiFePO4 Battery Bank** (Completed Engineering Projects): `public/assets/aistudio/inverter__1__9a0427b6.jpg`
+- **DE LAW Electrical & Rewinding Carved Timber Brand Plaque** (Company Flyers & Branding): `public/assets/aistudio/IMG-20261212-WA0048_287b572b.jpg`
+- **Field Technician Servicing Sumry Inverter & Digital Monitor** (Technicians & Engineering Operations): `public/assets/aistudio/inverter__11__e72c40cc.jpg`
+- **Deye Inverter, Battery & Trunked Changeover Distribution Board** (Electrical Panels & Distribution Boards): `public/assets/aistudio/inverter__12__2b892944.jpg`
+- **100A Three-Phase Knife Isolator Switch & Copper Busbar Panel** (Electrical Panels & Distribution Boards): `public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg`
+- **Itel Hybrid Inverter With Labeled Changeover & NEPA Bypass DB** (Electrical Panels & Distribution Boards): `public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg`
+- **Twin Centrifugal Pump Motors & Pressure Gauge Assembly** (Water Pumps & Pump Motors): `public/assets/aistudio/pumping_machhine__2__8c468c1e.jpg`
+- **Industrial Vertical Electric Motor & Conduit Installation** (Electric Motors): `public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg`
+- **Portable Engine-Driven Surface Water Pump Unit** (Water Pumps & Pump Motors): `public/assets/aistudio/pumping_machhine__3__e3230a5c.jpg`
+- **Dual Recessed POP Linear Strip LED & Warm Cove Ceiling Lighting** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0045_3944d64d.jpg`
+- **Stepped Grey POP Ceiling, Square Recessed LED & Geometric Chandelier** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0050_b0f0c4b6.jpg`
+- **Double-Frame Linear LED & Warm Gold Cove Ceiling Wiring** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0040_66452b7c.jpg`
+- **Double-Square POP LED Ceiling, Spotlights & Crystal Chandelier** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg`
+- **Living Room Square POP Ceiling, Warm LED Cove & Globe Chandelier** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0054_2054a50b.jpg`
+- **Hallway Architectural L-Shape Linear LED & Cove Illumination** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0042_49a430f9.jpg`
+- **Master Lounge Stepped Linear LED Ceiling & Dual AC Power Points** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0046_1__1_0224d63a.jpg`
+- **Fluted Timber & Marble TV Console Wall Backlit LED Strip Wiring** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0047_a059266d.jpg`
+- **Boutique Vanity Mirror Backlight, Shelf LEDs & Track Spotlights** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0056_6b154685.jpg`
+- **Kitchen Under-Cabinet Recessed LED Downlights & Cooker Wiring** (Architectural & POP LED Lighting): `public/assets/aistudio/IMG-20261212-WA0060_abdd49f2.jpg`
+- **Commercial 6-Inverter Multi-Bank Hybrid Power Station** (Completed Engineering Projects): `public/assets/aistudio/IMG-20261212-WA0070_74d0477e.jpg`
+- **Turnkey Living Room Media Wall, Floor Strip LED & AC Commissioning** (Completed Engineering Projects): `public/assets/aistudio/IMG-20261212-WA0051_618cda3e.jpg`
+- **Dual Felicity Solar Inverters & Triple LiFePO4 Battery Tower Bank** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg`
+- **Africell Twin Wall Lithium Batteries, Inverter & Fire Suppression Balls** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0043_8abe3e04.jpg`
+- **LuxPowerTek Hybrid Inverter & Lvtopsun 51.2V LiFePO4 Power Wall** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0058_bb211c8d.jpg`
+- **Dual iPower Inverters, Heavy Isolator & Upright Battery Cabinet** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0035_80d42ad4.jpg`
+- **Euronet Hybrid Inverter, Blue Protection DB & Twin Lithium Cabinets** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0039_50083be4.jpg`
+- **Felicity Solar Wall Inverter, Wall Lithium Battery & Fire Safety Ball** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0052_e5950434.jpg`
+- **Felicity Solar Inverter & Cworth Energy Wheeled Mobile Battery Cabinet** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0041_a815cc53.jpg`
+- **Codi Energy Hybrid Inverter, MCB Box & MUST Wall Lithium Battery** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0044_aaa5003b.jpg`
+- **Itel Hybrid Inverter & Digital Voltage-Current Display DB Box** (Electrical Installations): `public/assets/aistudio/IMG-20261212-WA0036_2e413c06.jpg`
+- **Cworth Energy 12.8V 1kWh LiFePO4 & Upright Battery Cabinet Stock** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0049_3c2f1bbf.jpg`
+- **SAKO 3000W Hybrid Inverter, Charge Controller & Mopower Unit** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0064_267d3892.jpg`
+- **MPPT Charge Controller, Compact Inverter & 220Ah Tubular Battery** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0062_e7fbb034.jpg`
+- **Jarrett 2000W Inverter, RAGGIE MPPT & RAGGIE 12V 200Ah Gel Battery** (Solar & Inverter Systems): `public/assets/aistudio/IMG-20261212-WA0055_66587cf6.jpg`
+- **Felicity Solar Inverter & Wall-Mounted Lithium Battery System** (Solar & Inverter Systems): `public/assets/aistudio/inverter__20__1a4d1b9b.jpg`
+- **Ecolion Hybrid Inverter & Hzsolar 25.6V 100Ah Lithium Battery** (Solar & Inverter Systems): `public/assets/aistudio/inverter__5__a660e573.jpg`
+- **Lucan Inverter & APower Battery Bank Installation** (Solar & Inverter Systems): `public/assets/aistudio/inverter__6__cb94a119.jpg`
+- **Sumry Green Inverter & Hzsolar Lithium Setup** (Solar & Inverter Systems): `public/assets/aistudio/inverter__7__0c6eb450.jpg`
+- **Roof Solar Panel Array & Itel Inverter Protection Box** (Solar & Inverter Systems): `public/assets/aistudio/solar-panel__2__5c6426bd.jpg`
+- **Itel Hybrid Inverter & Dual Surge Guard Installation** (Electrical Installations): `public/assets/aistudio/inverter__19__fb494a39.jpg`
+- **Bestcom Hybrid Inverter & Wall Storage Installation** (Solar & Inverter Systems): `public/assets/aistudio/inverter__13__a973ec06.jpg`
+- **Ecolion 5kWh Lithium Battery & Inverter Assembly** (Solar & Inverter Systems): `public/assets/aistudio/inverter__14__eb1088e0.jpg`
+- **Multi-Unit Inverter & Lithium Wall Bank Installation** (Completed Engineering Projects): `public/assets/aistudio/inverter__15__b7af1298.jpg`
+- **Hybrid Solar Inverter, DC Isolator & Breaker Panel** (Electrical Panels & Distribution Boards): `public/assets/aistudio/inverter__2__fe0c8ae0.jpg`
+- **Commercial Solar Panel Supply & Array Inventory** (Electrical Tools & Equipment): `public/assets/aistudio/solar-panel__1__b3df6c50.jpg`
+- **PowerZen Hybrid MPPT Inverters (1500W – 6500W)** (Solar & Inverter Systems): `public/assets/aistudio/inverter__4__1f0b6220.jpg`
+- **Luxwatt 25.6V 3kWh LiFePO4 Lithium Battery Unit** (Solar & Inverter Systems): `public/assets/aistudio/inverter__8__7df3c8ee.jpg`
+- **Africell AFHD-4.2KVA-PL Pure Sine Wave Hybrid Inverter** (Solar & Inverter Systems): `public/assets/aistudio/inverter__9__8b824caa.jpg`
+- **Hybrid Inverter DC Breaker & Terminal Assembly** (Electrical Panels & Distribution Boards): `public/assets/aistudio/inverter__10__2d567975.jpg`
+- **Felicity Solar Gel Battery Bank Series** (Solar & Inverter Systems): `public/assets/aistudio/inverter__22__01f715f9.jpg`
+- **Entelechy Wall-Mount LiFePO4 PowerWall Units** (Solar & Inverter Systems): `public/assets/aistudio/inverter__3__f09befa2.jpg`
+- **Vami Mobile Lithium Energy Storage Cabinet** (Solar & Inverter Systems): `public/assets/aistudio/solar1_45f263de.jpg`
+- **Felicity Solar Inverter Hardware Supply** (Solar & Inverter Systems): `public/assets/aistudio/solar3_f0c4400a.jpg`
+- **Cworth Energy 12V 100Ah LiFePO4 Battery Unit** (Solar & Inverter Systems): `public/assets/aistudio/solar4_dabd6238.jpg`
+- **Lithium Battery Pack & Solar Module Kit** (Solar & Inverter Systems): `public/assets/aistudio/solar5_96fae09e.jpg`
+- **Washing Machine Fault Diagnostics & Drum Service** (Home & Commercial Appliances): `public/assets/aistudio/washing_machine_repair_be9c140c.webp`
+- **Commercial Laundromat Washer Bank Maintenance** (Home & Commercial Appliances): `public/assets/aistudio/oli-woodman-nUL_PP69IPA-unsplash_4031c358.jpg`
+- **Stacked Commercial Washers & Thermal Dryers** (Home & Commercial Appliances): `public/assets/aistudio/markus-kammermann-8Mys18pKTfI-unsplash_7ead8df3.jpg`
+- **Home Washing Machine Installation & Balancing** (Home & Commercial Appliances): `public/assets/aistudio/planetcare-5cpBWEl6y6c-unsplash_679fce39.jpg`
+- **Microwave Ovens, Baking Ovens & Countertop Heating Appliances** (Home & Commercial Appliances): `public/assets/aistudio/zoshua-colah-KGDAMKJZ0G8-unsplash_824d8667.jpg`
+- **Washing Machine Service Graphic** (Home & Commercial Appliances): `public/assets/aistudio/washing_repair_9b5d5050.webp`
+- **Appliance Diagnostics Graphic** (Home & Commercial Appliances): `public/assets/aistudio/machine_repair_5d592acb.webp`
+- **DE LAW Green & Gold Services Flyer (Engineer & Equipment)** (Company Flyers & Branding): `public/assets/aistudio/IMG-20261212-WA0038_8255627a.jpg`
+- **DE LAW Blue & White Tools, Multimeter & Appliances Flyer** (Company Flyers & Branding): `public/assets/aistudio/IMG-20261212-WA0037_1e3e48d5.jpg`
+- **DE LAW Official Engineering Services Flyer** (Company Flyers & Branding): `public/assets/aistudio/delaw_1e1f39e6.jpg`
+- **DELAW Solar Engineering Sango Ota Workshop Flyer** (Company Flyers & Branding): `public/assets/aistudio/de-law_2daf9216.jpg`
+- **DELAW Solar & Energy Global Service Flyer** (Company Flyers & Branding): `public/assets/aistudio/De_law_2f1d2483.jpg`
+- **DE LAW Official Logo (Light Background)** (Company Flyers & Branding): `public/assets/aistudio/logo_4fbc1c26.jpg`
+- **DE LAW Official Logo (Dark Background)** (Company Flyers & Branding): `public/assets/aistudio/de-logo_18245a87.jpg`

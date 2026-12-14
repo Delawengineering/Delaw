@@ -1,0 +1,61 @@
+horlars seo/
+├── ai-search/
+│   ├── ai.txt
+│   ├── ai-training-data.md
+│   ├── fabric-guides.md
+│   ├── fashion-knowledge-base.md
+│   ├── fire.md
+│   ├── geo-nigeria-cities.md
+│   ├── llms.txt
+│   ├── style-guides.md
+│   └── schema-markup/
+│       ├── clothing-store.json
+│       ├── faq.json
+│       ├── local-business-geo.json
+│       └── product-catalog.json
+├── content/
+│   ├── category-guides/
+│   │   ├── agbada-collections.md
+│   │   ├── ankara-clothing.md
+│   │   ├── baggy-jeans.md
+│   │   ├── dansiki-clothes.md
+│   │   ├── joggers.md
+│   │   ├── jonkoso-materials.md
+│   │   ├── native-clothes-materials.md
+│   │   ├── senator-materials.md
+│   │   ├── t-shirts.md
+│   │   └── vintage-clothes-materials.md
+│   └── geo-guides/
+│       ├── abuja-agbada-senator.md
+│       ├── diaspora-uk-us-fashion-orders.md
+│       ├── lagos-fashion-boutique.md
+│       ├── ogun-sango-ikeja-deliveries.md
+│       └── port-harcourt-ibadan-shipping.md
+├── deployment/
+│   ├── netlify.toml
+│   └── README.md
+├── faq/
+│   ├── fashion-faq.csv
+│   ├── shipping-and-payment-faq.csv
+│   └── sizing-and-tailoring-faq.csv
+├── keywords/
+│   ├── fashion-keywords.json
+│   ├── long-tail-keywords.csv
+│   ├── nigeria-geo-fashion-trends.csv
+│   └── paa.csv
+├── metadata/
+│   ├── categories-metadata.json
+│   ├── geo-regions.json
+│   └── pages-metadata.json
+├── schemas/
+│   ├── breadcrumb-schema.json
+│   ├── clothing-store-schema.json
+│   ├── faq-schema.json
+│   ├── local-business-geo-schema.json
+│   └── product-list-schema.json
+└── sitemap/
+    ├── ai-resources-sitemap.xml
+    ├── categories-sitemap.xml
+    ├── geo-sitemap.xml
+    ├── images-sitemap.xml
+    └── pages-sitemap.xml

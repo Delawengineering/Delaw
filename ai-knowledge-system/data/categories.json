@@ -1,0 +1,74 @@
+[
+  {
+    "id": "motor-rewinding",
+    "name": "Motor Rewinding & Coil Repairs",
+    "subtitle": "Single & Three-Phase Stator, Rotor & Armature Rewinding",
+    "badge": "Core Specialty",
+    "desc": "Precision copper coil rewinding, varnish baking, insulation testing, bearing replacement, and load balancing for industrial and domestic electric motors.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg"
+  },
+  {
+    "id": "electrical-installations",
+    "name": "Electrical Installations & Wiring",
+    "subtitle": "Surface & Conduit Wiring, Changeover Panels & Load Audits",
+    "badge": "Field Wiring",
+    "desc": "Safe residential, commercial, and factory surface/conduit electrical wiring, distribution board installation, earthing, NEPA bypass, and changeover switchgear.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg"
+  },
+  {
+    "id": "architectural-pop-lighting",
+    "name": "Architectural & POP LED Lighting",
+    "subtitle": "Linear POP Profiles, Cove Strips, Chandeliers & Track Lights",
+    "badge": "Lighting Finishing",
+    "desc": "Custom POP ceiling linear strip lighting, concealed warm/cool cove illumination, backlit TV walls, crystal chandeliers, vanity mirrors, and under-cabinet LEDs.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg"
+  },
+  {
+    "id": "industrial-engineering",
+    "name": "Industrial Electrical Engineering",
+    "subtitle": "100A Switchgear, Control Panels, Contactors & 3-Phase Plants",
+    "badge": "Industrial Power",
+    "desc": "Motor control center (MCC) troubleshooting, 100A 3-phase knife isolators, contactor/overload relay replacements, voltage stabilizers, and factory automation panels.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg"
+  },
+  {
+    "id": "solar-inverter-systems",
+    "name": "Solar & Inverter Systems",
+    "subtitle": "Hybrid Inverters, LiFePO4 Power Walls & Multi-Bank Arrays",
+    "badge": "Clean Energy",
+    "desc": "Complete DELAW Solar Engineering sizing, rooftop solar panel mounting, hybrid inverter setup, LiFePO4/Gel battery banks, fire suppression balls, and energy audits.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg"
+  },
+  {
+    "id": "water-pumps-motors",
+    "name": "Water Pumps & Pressure Systems",
+    "subtitle": "Surface Pumps, Submersible Motors & Air Compressors",
+    "badge": "Pump Specialists",
+    "desc": "Mechanical seal replacement, capacitor diagnostics, motor rewinding, and pressure switch calibration for surface pumps, borehole pumps, and compressors.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/pumping_machhine__2__8c468c1e.jpg"
+  },
+  {
+    "id": "generator-servicing",
+    "name": "Generator Repair & Servicing",
+    "subtitle": "Gas & Petrol Generator Alternators, AVR & Electrical Faults",
+    "badge": "Power Backup",
+    "desc": "Gas and petrol generator diagnostics, alternator copper rewinding, AVR voltage regulation, starter circuits, and preventive engine servicing.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/IMG-20261212-WA0038_8255627a.jpg"
+  },
+  {
+    "id": "appliance-heating-repairs",
+    "name": "Appliance & Heating Repairs",
+    "subtitle": "Cookers, Microwaves, Baking Ovens, Air Fryers, Fans & Irons",
+    "badge": "Precision Bench",
+    "desc": "Workshop and on-site repair for electric & gas cookers, microwave & baking ovens, air fryers, induction cookers, toasters, standing/ceiling fans, and electric irons.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/zoshua-colah-KGDAMKJZ0G8-unsplash_824d8667.jpg"
+  },
+  {
+    "id": "washing-machine-service",
+    "name": "Washing Machine Maintenance",
+    "subtitle": "Domestic & Commercial Laundry Drum, Motor & PCB Repair",
+    "badge": "Appliance Care",
+    "desc": "Complete troubleshooting of front-load and top-load washing machines: drain pumps, drive belts, spin motors, door locks, and control boards.",
+    "image": "https://delawengineering.netlify.app/public/assets/aistudio/washing_machine_repair_be9c140c.webp"
+  }
+]

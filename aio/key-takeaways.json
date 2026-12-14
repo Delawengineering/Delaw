@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "divisionTakeaways": {
+    "motor-rewinding": ["Class-F enamelled copper wire", "Nomex slot insulation & varnish curing", "Megger insulation resistance verification"],
+    "electrical-installations": ["Surface & concealed conduit wiring", "NEPA/Generator/Solar ATS changeover", "Earth resistance & breaker protection"],
+    "architectural-pop-lighting": ["Aluminum POP linear LED channels", "Concealed cove & TV wall illumination", "Chandeliers, track spots & mirror backlighting"],
+    "industrial-engineering": ["100A 3-phase knife switches", "Contactor & thermal overload MCC panels", "Factory phase-failure protection"],
+    "solar-inverter-systems": ["Load audit before array sizing", "Hybrid inverters + LiFePO4/Gel storage", "SPD surge arrestors & fire-ball safety"],
+    "water-pumps-motors": ["Mechanical seal & bearing overhaul", "Capacitor & impeller pressure calibration", "Surface & submersible stator rewinding"],
+    "generator-servicing": ["Alternator stator/rotor rewinding", "AVR voltage regulation & brush service", "Starter circuit & load testing"],
+    "appliance-heating-repairs": ["Microwave magnetron & diode bench testing", "Baking oven & cooker heating elements", "Air fryer, fan & iron thermostatic repair"],
+    "washing-machine-service": ["Drain pump & spin motor repair", "Drive belt, bearing & drum shock service", "Front-load & top-load control board faults"]
+  }
+}

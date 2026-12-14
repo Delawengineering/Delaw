@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://delawengineering.netlify.app/aeo/faq-answers.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/aeo/how-to-guides.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/aeo/speakable.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/geo/service-areas.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/geo/local-entities.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/geo/citability-facts.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/llmo/llm-profile.json</loc><priority>0.85</priority></url>
+  <url><loc>https://delawengineering.netlify.app/llmo/entity-graph.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/llmo/prompts-and-intents.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/aio/ai-overview-snippets.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/aio/key-takeaways.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/aio/ai-crawler-policy.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/eeat/credentials.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/eeat/editorial-policy.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/eeat/trust-signals.json</loc><priority>0.8</priority></url>
+  <url><loc>https://delawengineering.netlify.app/serp/page-titles-meta.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/serp/rich-results-config.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/serp/sitelinks-searchbox.json</loc><priority>0.75</priority></url>
+  <url><loc>https://delawengineering.netlify.app/ctr/title-formulas.json</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/ctr/meta-hooks.json</loc><priority>0.7</priority></url>
+  <url><loc>https://delawengineering.netlify.app/ctr/utm-and-cta-map.json</loc><priority>0.7</priority></url>
+</urlset>

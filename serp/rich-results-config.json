@@ -1,0 +1,32 @@
+{
+  "version": "1.0.0",
+  "richResults": {
+    "breadcrumbs": {
+      "enabled": true,
+      "rootName": "Home",
+      "rootUrl": "/index.html"
+    },
+    "faqRichResult": {
+      "enabled": true,
+      "source": "/aeo/faq-answers.json",
+      "maxQuestionsPerPage": 5
+    },
+    "howToRichResult": {
+      "enabled": true,
+      "source": "/aeo/how-to-guides.json"
+    },
+    "localBusinessRichResult": {
+      "enabled": true,
+      "source": "/geo/local-entities.json"
+    },
+    "productOfferRichResult": {
+      "enabled": true,
+      "pricingMode": "PriceSpecification-QuoteOnRequest"
+    },
+    "videoObjectRichResult": {
+      "enabled": true,
+      "sitemap": "/video-sitemap.xml",
+      "schemaFile": "/seo/video.json"
+    }
+  }
+}

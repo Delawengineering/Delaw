@@ -1,0 +1,161 @@
+{
+  "version": "1.0.0",
+  "siteName": "DE LAW Electrical & Rewinding Engineering Services",
+  "pages": [
+    {
+      "path": "/index.html",
+      "title": "DE LAW Motor Rewinding, Electrical & Solar Engineering",
+      "description": "Electric motor rewinding, industrial panels, solar inverters, pumps & appliance repair across Ogun, Lagos & Ekiti. Get a WhatsApp quote: 08167404788.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/pumping_machhine__5__4ebb3477.jpg"
+    },
+    {
+      "path": "/home-2.html",
+      "title": "9 Engineering Service Divisions | DE LAW Sango Ota",
+      "description": "Browse 9 electrical engineering, coil rewinding, POP LED lighting, solar hybrid & appliance repair divisions. Request fast dispatch via 08167404788.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg"
+    },
+    {
+      "path": "/home-3.html",
+      "title": "Industrial Control & Motor Matrix | DE LAW Engineering",
+      "description": "Three-phase motor rewinding specs, 100A MCC control panels, switchgear & factory fault diagnostics in Ogun & Lagos. Call DE LAW on 08167404788.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg"
+    },
+    {
+      "path": "/home-4.html",
+      "title": "Workshop & Field Dispatch Hub | DE LAW Engineering",
+      "description": "Same-day field electrical dispatch from Owode Ijako, Sango Ota to Lagos, Ogun & Ekiti States. Book bench rewinding or site inspection now.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0053_e3129490.jpg"
+    },
+    {
+      "path": "/home-5.html",
+      "title": "Solar & Hybrid Inverter Builder | DELAW Solar Energy",
+      "description": "Size your hybrid solar inverter, LiFePO4 battery bank & solar panels with DELAW Solar Engineering. Worldwide remote sizing & Nigerian setup.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg"
+    },
+    {
+      "path": "/shop.html",
+      "title": "31 Electrical & Solar Services Catalog | DE LAW",
+      "description": "Explore 31 certified electrical wiring, motor rewinding, solar inverter, pump, generator & appliance services. Request live WhatsApp pricing today.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/inverter__4__1f0b6220.jpg"
+    },
+    {
+      "path": "/shop-single.html",
+      "title": "Service Specifications & WhatsApp Quote | DE LAW",
+      "description": "Inspect technical specifications, warranty coverage, and request a live WhatsApp market quotation for your DE LAW engineering job.",
+      "robots": "index, follow",
+      "ogType": "product",
+      "ogImage": "public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg"
+    },
+    {
+      "path": "/about.html",
+      "title": "About DE LAW Electrical & Rewinding Engineers Sango Ota",
+      "description": "Meet DE LAW Engineering at Owode Ijako, Sango Ota: Class-F motor rewinding, conduit wiring, solar PV & industrial panels across Ogun, Lagos & Ekiti.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/logo_4fbc1c26.jpg"
+    },
+    {
+      "path": "/contact.html",
+      "title": "Contact DE LAW Engineering | Sango Ota Workshop & Dispatch",
+      "description": "Visit Owode Ijako, Sango Ota Road, Kuburatu Alawa Street No. 29A or WhatsApp 08167404788 for electrical, rewinding & solar dispatch.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/logo_4fbc1c26.jpg"
+    },
+    {
+      "path": "/Ai-Ask.html",
+      "title": "DE LAW AI Fault Desk & Engineering Mentor",
+      "description": "Diagnose electrical, solar, pump, generator & motor faults with the DE LAW AI Engineering Mentor and request instant WhatsApp quotes.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0037_1e3e48d5.jpg"
+    },
+    {
+      "path": "/advertisements.html",
+      "title": "DE LAW Engineering Video & 3D Project Showcase",
+      "description": "Watch real Sango Ota workshop motor rewinding, POP LED lighting, solar array installations & appliance repair reels from DE LAW Engineering.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0066_77e2ef40.jpg"
+    },
+    {
+      "path": "/sales-funnel.html",
+      "title": "Turnkey Electrical & Solar Packages | DE LAW Quotes",
+      "description": "Compare turnkey solar, industrial rewinding & residential wiring packages. Request a custom live market quote on WhatsApp 08167404788.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0068_fee812e8.jpg"
+    },
+    {
+      "path": "/order-tracking.html",
+      "title": "Track Workshop Job & Field Dispatch | DE LAW",
+      "description": "Check live bench progress, rewinding completion, or field technician dispatch status using your DE LAW order code.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/logo_4fbc1c26.jpg"
+    },
+    {
+      "path": "/refer-and-earn.html",
+      "title": "Refer Engineering Clients & Earn Rewards | DE LAW",
+      "description": "Earn wallet rewards or store credit by referring residential, factory & solar engineering clients to DE LAW Electrical & Rewinding.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/logo_4fbc1c26.jpg"
+    },
+    {
+      "path": "/partner-with-horlars-fashion-home.html",
+      "title": "B2B Contractor & Estate Partnerships | DE LAW",
+      "description": "Partner with DE LAW for estate wiring, POP linear lighting, factory motor maintenance & multi-site solar rollouts in Nigeria.",
+      "robots": "index, follow",
+      "ogType": "website",
+      "ogImage": "public/assets/aistudio/IMG-20261212-WA0059_f711180f.jpg"
+    },
+    {
+      "path": "/privacy-policy.html",
+      "title": "Privacy Policy | DE LAW Electrical & Rewinding",
+      "description": "Read how DE LAW Electrical & Rewinding Engineering Services handles client dispatch coordinates, quotes & privacy protections.",
+      "robots": "index, follow",
+      "ogType": "website"
+    },
+    {
+      "path": "/refund-policy.html",
+      "title": "Workmanship Warranty & Refund Policy | DE LAW",
+      "description": "Review DE LAW's 6-month motor winding workmanship warranty, bench test verification & client refund policy.",
+      "robots": "index, follow",
+      "ogType": "website"
+    },
+    {
+      "path": "/shipping-policy.html",
+      "title": "Field Dispatch & Equipment Pickup Policy | DE LAW",
+      "description": "Understand dispatch coverage, motor pickup & delivery scheduling across Ogun, Lagos & Ekiti States from Sango Ota.",
+      "robots": "index, follow",
+      "ogType": "website"
+    },
+    {
+      "path": "/cookie-policy.html",
+      "title": "Cookie & Consent Policy | DE LAW Engineering",
+      "description": "Manage cookie, session cart & preference storage settings on DE LAW Electrical & Rewinding Engineering Services.",
+      "robots": "index, follow",
+      "ogType": "website"
+    },
+    {
+      "path": "/terms-and-licensing.html",
+      "title": "Terms of Service & Licensing | DE LAW Engineering",
+      "description": "Review official engineering service terms, quote acceptance rules & platform licensing for DE LAW Engineering.",
+      "robots": "index, follow",
+      "ogType": "website"
+    }
+  ]
+}

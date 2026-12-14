@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "intentRoutes": [
+    {
+      "intent": "motor_rewinding_fault",
+      "keywords": ["motor", "rewind", "coil", "stator", "rotor", "3-phase", "single-phase", "burnout"],
+      "recommendedUrl": "/categories/motor-rewinding/",
+      "catalogUrl": "/shop.html?cat=motor-rewinding",
+      "assistantAction": "WhatsApp Quote 08167404788"
+    },
+    {
+      "intent": "solar_hybrid_sizing",
+      "keywords": ["solar", "inverter", "battery", "lifepo4", "panel", "kwh", "kva", "load audit"],
+      "recommendedUrl": "/categories/solar-inverter-systems/",
+      "catalogUrl": "/shop.html?cat=solar-inverter-systems",
+      "assistantAction": "Open Solar Builder (/home-5.html) or Ask AI Mentor (/Ai-Ask.html)"
+    },
+    {
+      "intent": "building_wiring_switchgear",
+      "keywords": ["wiring", "conduit", "surface", "changeover", "earthing", "breaker", "db", "pop", "led"],
+      "recommendedUrl": "/categories/electrical-installations/",
+      "catalogUrl": "/shop.html?cat=electrical-installations",
+      "assistantAction": "Schedule Site Inspection via /contact.html"
+    },
+    {
+      "intent": "pumps_generators_appliances",
+      "keywords": ["pump", "borehole", "generator", "avr", "washing machine", "microwave", "oven", "cooker", "fan"],
+      "recommendedUrl": "/shop.html",
+      "catalogUrl": "/shop.html",
+      "assistantAction": "Request Live WhatsApp Quote"
+    }
+  ]
+}

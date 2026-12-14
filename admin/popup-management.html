@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popup Management System | DE LAW Electrical &amp; Rewinding Engineering</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="../public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/fontawesome.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; }
+        .font-editorial { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        @keyframes hfhFade { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes hfhFadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes hfhZoomIn { from { opacity: 0; transform: scale(0.9); } to { opacity: 1; transform: scale(1); } }
+        @keyframes hfhSlideRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes hfhSlideBottom { from { opacity: 0; transform: translateY(48px); } to { opacity: 1; transform: translateY(0); } }
+        .anim-fade { animation: hfhFade 0.35s ease forwards; }
+        .anim-fade-up { animation: hfhFadeUp 0.4s cubic-bezier(.16,1,.3,1) forwards; }
+        .anim-zoom-in { animation: hfhZoomIn 0.35s cubic-bezier(.16,1,.3,1) forwards; }
+        .anim-slide-right { animation: hfhSlideRight 0.4s cubic-bezier(.16,1,.3,1) forwards; }
+        .anim-slide-bottom { animation: hfhSlideBottom 0.4s cubic-bezier(.16,1,.3,1) forwards; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <header class="bg-[#10243A] text-white border-b border-[#F28C28]/30 sticky top-0 z-40">
+        <div class="max-w-[1440px] mx-auto px-4 md:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+                <a href="index.html" class="flex items-center gap-2.5 no-underline">
+                    <img src="../public/assets/aistudio/de-logo_18245a87.jpg" alt="DE LAW" class="h-8 w-auto max-w-[110px] object-contain rounded bg-white/5 p-0.5 border border-[#F28C28]/50">
+                    <span class="font-editorial text-lg font-extrabold tracking-tight text-white">DE LAW <span class="text-[#F28C28]">POPUP STUDIO</span></span>
+                </a>
+                <span id="popup-auth-badge" class="px-2.5 py-0.5 rounded-full bg-[#F28C28]/20 text-[#F28C28] text-[10px] font-black uppercase tracking-widest">Checking Access...</span>
+            </div>
+
+            <nav aria-label="Centralized Website Management" class="flex flex-wrap items-center gap-1.5 text-[11px] font-bold">
+                <a href="index.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-th-large mr-1"></i>Admin Hub</a>
+                <a href="media-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-photo-video mr-1"></i>Media</a>
+                <a href="advertising.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-ad mr-1"></i>Advertising</a>
+                <a href="email-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-envelope mr-1"></i>Email</a>
+                <a href="popup-management.html" class="px-3 py-1.5 rounded-lg bg-[#F28C28] text-[#10243A] font-black shadow-sm"><i class="fas fa-window-restore mr-1"></i>Popups</a>
+                <a href="newsletter-management.html" class="px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 transition"><i class="fas fa-newspaper mr-1"></i>Newsletter</a>
+                <a href="../index.html" class="px-3 py-1.5 rounded-lg border border-white/15 hover:bg-white/10 text-white transition ml-1">Website</a>
+            </nav>
+        </div>
+    </header>
+
+    <div id="popup-access-gate" class="hidden max-w-lg mx-auto my-16 bg-white rounded-3xl border border-stone-200 p-8 text-center shadow-xl space-y-4">
+        <div class="w-14 h-14 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-shield-alt"></i></div>
+        <h1 class="font-editorial text-2xl font-black text-stone-950">Administrator Access Required</h1>
+        <p id="popup-gate-reason" class="text-xs text-stone-600">Sign in with an administrator account to manage popups.</p>
+        <a href="../auth.html?redirect=admin/popup-management.html" class="inline-block px-5 py-2.5 rounded-xl bg-[#0b0d12] text-white text-xs font-black">Sign In</a>
+    </div>
+
+    <div id="popup-admin-shell" class="flex-1 max-w-[1440px] w-full mx-auto flex flex-col lg:flex-row gap-6 p-4 md:p-6">
+
+        <!-- Left Sidebar: Popup Campaigns -->
+        <aside class="w-full lg:w-72 shrink-0 bg-white rounded-2xl border border-stone-200 p-4 shadow-sm flex flex-col gap-3 h-fit">
+            <div class="flex items-center justify-between">
+                <div class="text-[10px] font-black uppercase tracking-[0.2em] text-stone-400">Popup Campaigns</div>
+                <button id="btn-new-popup" type="button" class="px-2.5 py-1 rounded-lg bg-[#0b0d12] text-white text-[11px] font-bold hover:bg-stone-800"><i class="fas fa-plus mr-1"></i>New</button>
+            </div>
+            <div id="popup-list" class="space-y-2"></div>
+        </aside>
+
+        <!-- Center & Right: Visual Editor + Live Animated Preview -->
+        <main class="flex-1 grid grid-cols-1 xl:grid-cols-12 gap-6 min-w-0">
+
+            <!-- Visual Popup Editor -->
+            <section class="xl:col-span-7 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm space-y-5">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-stone-100 pb-3">
+                    <div>
+                        <p class="text-[10px] font-black uppercase tracking-[0.22em] text-[#F28C28]">Visual Popup Editor</p>
+                        <h1 id="pop-header-name" class="font-editorial text-2xl font-black text-stone-950">Free Load &amp; Motor Diagnostic Request</h1>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <label class="flex items-center gap-2 px-3 py-1.5 rounded-xl border border-stone-200 bg-stone-50 text-xs font-bold cursor-pointer">
+                            <input id="pop-active" type="checkbox" class="w-4 h-4 accent-emerald-600">
+                            <span>Active</span>
+                        </label>
+                        <button id="btn-delete-popup" type="button" class="px-3 py-2 rounded-xl border border-rose-200 text-rose-700 hover:bg-rose-50 text-xs font-bold"><i class="fas fa-trash"></i></button>
+                        <button id="btn-save-popup" type="button" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-black"><i class="fas fa-save mr-1.5"></i>Save Popup</button>
+                    </div>
+                </div>
+
+                <!-- Content & Lead Capture -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Campaign Name</label>
+                        <input id="pop-name" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Popup Type</label>
+                        <select id="pop-type" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                            <option value="newsletter">Newsletter Lead Capture</option>
+                            <option value="promo">Engineering Inspection Offer</option>
+                            <option value="announcement">Workshop / Field Service Notice</option>
+                            <option value="exit_intent">Exit-Intent Quote Prompt</option>
+                            <option value="custom">Custom</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Headline</label>
+                        <input id="pop-title" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Subtitle / Eyebrow</label>
+                        <input id="pop-subtitle" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200">
+                    </div>
+                    <div class="md:col-span-2">
+                        <label class="block font-bold text-stone-600 mb-1">Body Copy</label>
+                        <textarea id="pop-body" rows="2" class="w-full px-3 py-2 rounded-xl border border-stone-200"></textarea>
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">CTA Button Text</label>
+                        <input id="pop-cta-text" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Image URL (Optional)</label>
+                        <input id="pop-image" type="url" class="w-full px-3 py-2 rounded-xl border border-stone-200">
+                    </div>
+                    <div class="md:col-span-2 flex flex-wrap gap-4 pt-1">
+                        <label class="flex items-center gap-2 font-bold cursor-pointer"><input id="pop-collect-email" type="checkbox" class="w-4 h-4 accent-amber-600"><span>Collect Email (Saves to Newsletter Subscribers)</span></label>
+                        <label class="flex items-center gap-2 font-bold cursor-pointer"><input id="pop-collect-name" type="checkbox" class="w-4 h-4 accent-amber-600"><span>Collect Full Name</span></label>
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Consent Checkbox Label</label>
+                        <input id="pop-consent-label" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-stone-600 mb-1">Welcome Email Template (System 2)</label>
+                        <select id="pop-welcome-tpl" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                            <option value="welcome">Welcome Email (welcome)</option>
+                            <option value="custom_transactional">Custom Transactional (custom_transactional)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Styling & Animations -->
+                <div class="pt-4 border-t border-stone-100 space-y-3 text-xs">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-stone-400">Appearance &amp; Animation</div>
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-3">
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Card Bg</label>
+                            <input id="pop-bg-color" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Text Color</label>
+                            <input id="pop-text-color" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Accent / CTA</label>
+                            <input id="pop-accent-color" type="color" class="w-full h-9 rounded-lg border border-stone-200 cursor-pointer">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Position</label>
+                            <select id="pop-position" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 font-bold">
+                                <option value="center">Center Modal</option>
+                                <option value="bottom-right">Bottom Right</option>
+                                <option value="bottom-left">Bottom Left</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Animation</label>
+                            <select id="pop-animation" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 font-bold">
+                                <option value="fade-up">Fade Up</option>
+                                <option value="zoom-in">Zoom In</option>
+                                <option value="slide-right">Slide Right</option>
+                                <option value="slide-bottom">Slide Bottom</option>
+                                <option value="fade">Fade</option>
+                                <option value="none">None</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Page Targeting & Triggers -->
+                <div class="pt-4 border-t border-stone-100 space-y-3 text-xs">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-stone-400">Page Targeting &amp; Triggers</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Include Pages (comma-separated, or <code>*</code>)</label>
+                            <input id="pop-include-pages" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-mono" placeholder="*, index.html, shop.html">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Exclude Pages (comma-separated)</label>
+                            <input id="pop-exclude-pages" type="text" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-mono" placeholder="checkout.html, auth.html, admin">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Trigger Mode</label>
+                            <select id="pop-trigger" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                                <option value="delay">Time Delay</option>
+                                <option value="scroll">Scroll Depth (%)</option>
+                                <option value="exit_intent">Exit Intent (Desktop Mouse Leave)</option>
+                            </select>
+                        </div>
+                        <div class="grid grid-cols-3 gap-2">
+                            <div>
+                                <label class="block font-bold text-stone-600 mb-1">Delay (s)</label>
+                                <input id="pop-delay" type="number" min="0" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 font-bold">
+                            </div>
+                            <div>
+                                <label class="block font-bold text-stone-600 mb-1">Scroll %</label>
+                                <input id="pop-scroll" type="number" min="0" max="100" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 font-bold">
+                            </div>
+                            <div>
+                                <label class="block font-bold text-stone-600 mb-1">Freq (Days)</label>
+                                <input id="pop-freq" type="number" min="0" class="w-full px-2.5 py-2 rounded-xl border border-stone-200 font-bold">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Device Target</label>
+                            <select id="pop-device" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                                <option value="all">All Devices</option>
+                                <option value="desktop">Desktop Only</option>
+                                <option value="mobile">Mobile Only</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Priority (Lower = First)</label>
+                            <input id="pop-priority" type="number" min="1" class="w-full px-3 py-2 rounded-xl border border-stone-200 font-bold">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scheduling -->
+                <div class="pt-4 border-t border-stone-100 space-y-3 text-xs">
+                    <div class="text-[10px] font-black uppercase tracking-wider text-stone-400">Schedule Window (Optional)</div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">Start Date &amp; Time</label>
+                            <input id="pop-sched-start" type="datetime-local" class="w-full px-3 py-2 rounded-xl border border-stone-200">
+                        </div>
+                        <div>
+                            <label class="block font-bold text-stone-600 mb-1">End Date &amp; Time</label>
+                            <input id="pop-sched-end" type="datetime-local" class="w-full px-3 py-2 rounded-xl border border-stone-200">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Live Animated Preview -->
+            <section class="xl:col-span-5 bg-white rounded-2xl border border-stone-200 p-5 shadow-sm flex flex-col gap-4 h-fit sticky top-20">
+                <div class="flex items-center justify-between border-b border-stone-100 pb-3">
+                    <div>
+                        <div class="text-xs font-black text-stone-900">Live Popup Preview</div>
+                        <div class="text-[11px] text-stone-500" id="pop-metrics-line">Impressions: 0 • Conversions: 0</div>
+                    </div>
+                    <button id="btn-replay-anim" type="button" class="px-3 py-1.5 rounded-lg bg-[#0b0d12] text-white text-[11px] font-bold"><i class="fas fa-play mr-1"></i>Replay Animation</button>
+                </div>
+                <div id="popup-preview-stage" class="relative bg-stone-900/75 rounded-2xl p-6 min-h-[460px] flex items-center justify-center overflow-hidden"></div>
+            </section>
+        </main>
+    </div>
+
+    <div id="popup-toast" class="fixed bottom-5 right-5 z-50 hidden bg-stone-950 text-white px-4 py-3 rounded-xl shadow-2xl text-xs font-bold border border-amber-500/40"></div>
+
+    <script defer src="../assets/js/supabase-config.local.js"></script>
+    <script defer src="../assets/js/supabase-client.js"></script>
+    <script defer src="../assets/js/popup-management-dashboard.js"></script>
+
+    <footer class="bg-[#10243A] text-slate-300 py-5 px-4 border-t border-white/10 text-center text-[11px]">
+        DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull; Developed by <a href="../jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a>
+    </footer>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

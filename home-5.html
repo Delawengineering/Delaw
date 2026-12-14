@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Solar, Inverter &amp; Engineering Package Builder Stage | DE LAW Engineering</title>
+    <meta name="description" content="Interactive 5-stage engineering package builder for DE LAW Solar &amp; Inverter sizing, electric motor rewinding, industrial switchgear, and POP LED lighting installations.">
+    <meta name="robots" content="index, follow">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="System Builder Stage | DE LAW Electrical &amp; Rewinding">
+    <meta property="og:description" content="Select a power or workshop stage, customize protection modules, and add turnkey builds to your DE LAW quote cart.">
+    <meta property="og:image" content="public/assets/aistudio/IMG-20261212-WA0058_bb211c8d.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/currency-switch-btn.css">
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="stylesheet" href="assets/css/site-directory.css">
+    <style>
+        .active-currency { background: #ffffff !important; color: #10243A !important; font-weight: 800 !important; }
+        .h-nav-dd:hover .h-nav-dd-menu, .h-nav-dd:focus-within .h-nav-dd-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+        .h-nav-dd-menu { opacity: 0; visibility: hidden; transform: translateY(6px); transition: all 0.18s ease; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="bg-[#F4F6F8] text-slate-900 antialiased">
+
+    <!-- Top Bar Contract -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex items-center justify-between gap-8">
+            <a href="index.html" class="flex items-center gap-3 no-underline shrink-0 whitespace-nowrap">
+                <div class="delaw-logo-frame h-10 w-12">
+                    <img src="public/assets/aistudio/logo_4fbc1c26.jpg" data-delaw-slot="logo-light" alt="DE LAW Logo" class="delaw-logo-img" referrerPolicy="no-referrer">
+                </div>
+                <span class="font-display text-base md:text-lg font-extrabold tracking-tight text-[#10243A]">DE LAW Engineering</span>
+            </a>
+
+            <nav class="hidden lg:flex items-center gap-6 text-xs font-semibold text-slate-600">
+                <a href="index.html" class="hover:text-[#10243A] hover:underline underline-offset-4 whitespace-nowrap shrink-0">Home</a>
+                <a href="shop.html" class="hover:text-[#10243A] hover:underline underline-offset-4 whitespace-nowrap shrink-0">Services</a>
+                <div class="relative h-nav-dd">
+                    <button type="button" class="inline-flex items-center gap-1.5 text-[#10243A] font-bold underline underline-offset-4 decoration-[#F28C28] decoration-2 py-2 whitespace-nowrap shrink-0">
+                        <span>Showcases</span>
+                        <i class="fas fa-chevron-down text-[9px]"></i>
+                    </button>
+                    <div class="h-nav-dd-menu absolute left-0 top-full w-60 bg-white rounded-xl shadow-2xl border border-slate-200 p-2 space-y-1 z-50">
+                        <a href="home-2.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-700 font-semibold text-xs">Division Showcase (Home 2)</a>
+                        <a href="home-3.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-700 font-semibold text-xs">Spec Matrix (Home 3)</a>
+                        <a href="home-4.html" class="block px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-700 font-semibold text-xs">Workshop Bento (Home 4)</a>
+                        <a href="home-5.html" aria-current="page" class="block px-3 py-2 rounded-lg bg-orange-50 text-[#10243A] font-bold text-xs">System Builder (Home 5)</a>
+                    </div>
+                </div>
+                <a href="order-tracking.html" class="hover:text-[#10243A] hover:underline underline-offset-4 whitespace-nowrap shrink-0">Track Job</a>
+                <a href="about.html" class="hover:text-[#10243A] hover:underline underline-offset-4 whitespace-nowrap shrink-0">About Us</a>
+                <a href="contact.html" class="hover:text-[#10243A] hover:underline underline-offset-4 whitespace-nowrap shrink-0">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2.5 shrink-0">
+                <a href="auth.html" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-lg bg-slate-100 hover:bg-[#10243A] hover:text-white text-[#10243A] text-xs font-bold transition whitespace-nowrap shrink-0">
+                    <i class="far fa-user"></i>
+                    <span>Portal</span>
+                </a>
+                <button id="h5-mobile-btn" type="button" class="lg:hidden w-10 h-10 rounded-lg border border-slate-200 text-[#10243A] flex items-center justify-center" aria-label="Toggle Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <a href="cart.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-bold transition whitespace-nowrap shrink-0">
+                    <i class="fas fa-clipboard-list"></i>
+                    <span>Quote Cart</span>
+                    <span class="cart-count font-mono tabular-nums text-[#F28C28]">0</span>
+                </a>
+            </div>
+        </div>
+
+        <div id="h5-mobile-drawer" class="hidden lg:hidden border-t border-slate-200 px-4 py-3 bg-white grid grid-cols-2 gap-2 text-xs font-semibold">
+            <a href="index.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Main Home</a>
+            <a href="shop.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">All Services</a>
+            <a href="home-2.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Division Showcase</a>
+            <a href="home-3.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Spec Matrix</a>
+            <a href="home-4.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Workshop Bento</a>
+            <a href="home-5.html" aria-current="page" class="px-3 py-2 rounded-lg bg-[#10243A] text-white">System Builder</a>
+            <a href="order-tracking.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Track Job</a>
+            <a href="about.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">About Us</a>
+            <a href="contact.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Contact</a>
+            <a href="auth.html" class="px-3 py-2 rounded-lg bg-orange-50 text-[#10243A]">Client Portal</a>
+            <a href="Ai-Ask.html" class="px-3 py-2 rounded-lg bg-slate-100 text-[#10243A]">Fault Finder</a>
+            <a href="cart.html" class="px-3 py-2 rounded-lg bg-orange-50 text-[#10243A]">Quote Cart</a>
+        </div>
+    </header>
+
+    <!-- Interactive System & Engineering Stage -->
+    <section class="bg-[#10243A] text-white border-b border-white/10 py-12">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 space-y-8">
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="text-xs font-semibold text-[#F28C28]">Turnkey Engineering Configurator &middot; Instant Package Quote</div>
+                    <h1 class="font-display text-3xl sm:text-4xl font-extrabold leading-tight" style="text-wrap: balance;">
+                        Build &amp; Price Your Complete Power or Rewinding Package.
+                    </h1>
+                </div>
+                <div class="flex items-center gap-1 bg-white/10 p-1 rounded-lg border border-white/15 self-start">
+                    <button type="button" data-currency-set="NGN" class="currency-switch-btn px-2.5 py-1 rounded text-xs font-bold text-white">&#8358;</button>
+                    <button type="button" data-currency-set="USD" class="currency-switch-btn px-2.5 py-1 rounded text-xs font-bold text-white">$</button>
+                    <button type="button" data-currency-set="PI" class="currency-switch-btn px-2.5 py-1 rounded text-xs font-bold text-white">&#960;</button>
+                </div>
+            </div>
+
+            <!-- 5 Stage Tabs -->
+            <div id="h5-stage-tabs" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2 p-1.5 bg-[#0B1827] rounded-xl border border-white/10"></div>
+
+            <!-- Stage Workspace -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch bg-[#0B1827] rounded-xl border border-white/15 p-5 md:p-7">
+                <div class="lg:col-span-6 flex flex-col justify-between space-y-4">
+                    <div id="h5-stage-media" class="rounded-lg overflow-hidden border border-white/15 bg-black aspect-video"></div>
+                    <div class="space-y-1.5">
+                        <div id="h5-stage-kicker" class="text-xs font-semibold text-[#F28C28]"></div>
+                        <h2 id="h5-stage-title" class="font-display text-2xl font-extrabold text-white"></h2>
+                        <p id="h5-stage-desc" class="text-xs sm:text-sm text-slate-300 leading-relaxed"></p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6 flex flex-col justify-between space-y-6 border-t lg:border-t-0 lg:border-l border-white/10 pt-6 lg:pt-0 lg:pl-8">
+                    <div class="space-y-4">
+                        <div class="text-xs font-bold text-slate-300">Select Protection &amp; Engineering Add-Ons</div>
+                        <div id="h5-addons-list" class="space-y-2.5"></div>
+                    </div>
+
+                    <div class="bg-[#10243A] rounded-xl border border-white/15 p-5 space-y-4">
+                        <div class="flex items-baseline justify-between gap-4">
+                            <span class="text-xs text-slate-300">Package Pricing</span>
+                            <span id="h5-stage-total" class="text-sm font-extrabold text-emerald-300">Live Quote via WhatsApp</span>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <button id="h5-add-bundle-btn" type="button" class="flex-1 px-5 py-3 rounded-lg bg-[#1E7E48] hover:bg-[#166539] text-white text-xs font-bold transition whitespace-nowrap inline-flex items-center justify-center gap-2"><i class="fab fa-whatsapp"></i> Request Package Quote via WhatsApp</button>
+                            <a id="h5-view-spec-link" href="shop.html" class="px-4 py-3 rounded-lg bg-white/10 hover:bg-white/20 text-white text-xs font-bold transition whitespace-nowrap">Inspect Base Spec</a>
+                        </div>
+                        <div id="h5-bundle-toast" class="hidden text-xs font-semibold text-emerald-300"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Turnkey Packages Comparison & Solar ROI Video Proof -->
+    <main class="max-w-7xl mx-auto px-4 md:px-8 py-14 space-y-14">
+        <section class="space-y-5">
+            <div class="flex flex-wrap items-end justify-between gap-4">
+                <div>
+                    <div class="text-xs font-semibold text-[#F28C28]">Turnkey Collection Solutions</div>
+                    <h2 class="font-display text-2xl font-extrabold text-[#10243A] mt-0.5">All 4 Flagship Engineering Suites</h2>
+                </div>
+                <a href="shop.html" class="text-xs font-bold text-[#10243A] hover:text-[#F28C28] whitespace-nowrap shrink-0">Browse Full Catalog &rarr;</a>
+            </div>
+            <div id="h5-collections-row" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+        </section>
+
+        <!-- Solar ROI + Courtyard Twin-Bank Video Split -->
+        <section class="bg-white rounded-xl border border-slate-200 p-6 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-5 space-y-3">
+                <div class="text-xs font-semibold text-[#F28C28]">Cost Comparison &amp; Multi-Bank Sizing</div>
+                <h2 class="font-display text-2xl font-extrabold text-[#10243A]">Why Properly Sized Solar Storage Pays Back Fast</h2>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Every system built at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A is load-audited with surge protection, breakers, and AFO fire safety—eliminating frequent generator refueling and unstable utility tariff spikes.
+                </p>
+                <div class="pt-2">
+                    <a href="contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-bold transition">Schedule Site Load Audit</a>
+                </div>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <figure class="rounded-xl overflow-hidden border border-slate-200 bg-[#0B1827] text-white">
+                    <video controls preload="metadata" class="w-full aspect-video object-cover bg-black">
+                        <source src="public/assets/aistudio/VID-20261212-WA0093_31e7f323.mp4#t=0.5" type="video/mp4">
+                    </video>
+                    <figcaption class="p-3 text-xs font-semibold">Solar Power vs Grid Electricity Cost Explainer</figcaption>
+                </figure>
+                <figure class="rounded-xl overflow-hidden border border-slate-200 bg-[#0B1827] text-white">
+                    <video controls preload="metadata" class="w-full aspect-video object-cover bg-black">
+                        <source src="public/assets/aistudio/VID-20261212-WA0077_f6b75b9c.mp4#t=0.5" type="video/mp4">
+                    </video>
+                    <figcaption class="p-3 text-xs font-semibold">Courtyard Dual Lithium Banks &amp; Rooftop Array</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <section id="kedi-location-map-section"></section>
+
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html" aria-current="page">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html">Track Service Job</a></li>
+                        <li><a href="auth.html">Client Sign In / Register</a></li>
+                        <li><a href="account.html">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <footer class="bg-[#08121E] text-slate-300 py-8 px-4 md:px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs">
+            <div>
+                <div class="font-bold text-white">DE LAW ELECTRICAL &amp; REWINDING ENGINEERING SERVICES</div>
+                <div class="text-slate-400 mt-1">Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &middot; 08167404788 &middot; delawjoseph0@gmail.com</div>
+            </div>
+            <div class="flex flex-wrap gap-5 font-semibold">
+                <a href="index.html" class="hover:text-white">Main Home</a>
+                <a href="shop.html" class="hover:text-white">Services</a>
+                <a href="home-2.html" class="hover:text-white">Showcase</a>
+                <a href="home-3.html" class="hover:text-white">Spec Matrix</a>
+                <a href="home-4.html" class="hover:text-white">Workshop Bento</a>
+                <a href="about.html" class="hover:text-white">About</a>
+                <a href="contact.html" class="text-[#F28C28] hover:underline">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="assets/js/delaw-media.js"></script>
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+    <script defer src="assets/js/boutique-ui.js"></script>
+    <script defer src="assets/js/consultant-map-widget.js"></script>
+    <script defer src="assets/js/aeo-schema.js"></script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+
+    <script>
+        (function () {
+            const STAGES = [
+                {
+                    id: 'stage-compact',
+                    tab: '01. Home Backup',
+                    kicker: 'Compact Residential · 2kVA – 3.5kVA Hybrid',
+                    title: 'Energy Tech / Itel Hybrid Inverter & LiFePO4 Wall Pack',
+                    desc: 'Ideal for 1–2 bedroom flats, smart TVs, routers, fans, LED lighting, and fridge efficiency—wired inside neat PVC trunking with surge protection.',
+                    baseProductId: 'dl-sl-03',
+                    basePrice: 450000,
+                    img: 'public/assets/aistudio/IMG-20261212-WA0058_bb211c8d.jpg',
+                    video: 'public/assets/aistudio/VID-20261212-WA0085_71faa633.mp4',
+                    addons: [
+                        { id: 'addon-ats', label: 'Posmith Automatic Transfer Switch (ATS)', price: 45000, checked: true },
+                        { id: 'addon-afo', label: 'AFO Automatic Fire-Suppression Safety Ball', price: 28000, checked: true },
+                        { id: 'addon-surge', label: 'Digital Voltage & Surge Protector DB', price: 32000, checked: false }
+                    ]
+                },
+                {
+                    id: 'stage-duplex',
+                    tab: '02. Duplex Solar',
+                    kicker: 'Full Duplex Hybrid · Dual LiFePO4 Towers',
+                    title: 'Lvtopsun / Felicity 5kVA–10kVA & Twin Lithium Battery Towers',
+                    desc: 'Built for family duplexes running multiple freezers, pumping machine loads, and inverter ACs with full AC/DC isolator switchgear.',
+                    baseProductId: 'dl-sl-01',
+                    basePrice: 850000,
+                    img: 'public/assets/aistudio/IMG-20261212-WA0043_8abe3e04.jpg',
+                    video: 'public/assets/aistudio/VID-20261212-WA0073_e2bc9356.mp4',
+                    addons: [
+                        { id: 'addon-panels', label: '4x High-Output Monocrystalline Roof Modules', price: 340000, checked: true },
+                        { id: 'addon-afo2', label: 'Twin AFO Automatic Fire Safety Balls', price: 52000, checked: true },
+                        { id: 'addon-earth', label: 'Dedicated Copper Earth Pit & Lightning Arrestor', price: 65000, checked: false }
+                    ]
+                },
+                {
+                    id: 'stage-industrial',
+                    tab: '03. 3-Phase Plant',
+                    kicker: 'Commercial & Factory · Multi-Bank Switchgear',
+                    title: '11kW–30kVA Multi-Inverter Bank & 100A 3-Phase Isolation',
+                    desc: 'Heavy-duty commercial backup engineered for clinics, factories, cold rooms, and production lines with 100A knife isolators and copper busbars.',
+                    baseProductId: 'dl-sl-04',
+                    basePrice: 2450000,
+                    img: 'public/assets/aistudio/IMG-20261212-WA0070_74d0477e.jpg',
+                    video: 'public/assets/aistudio/VID-20261212-WA0071_f1fe03d8.mp4',
+                    addons: [
+                        { id: 'addon-iso', label: '100A 3-Phase Knife Isolator & Busbar Board', price: 145000, checked: true },
+                        { id: 'addon-audit', label: 'Phase Balancing & Industrial Load Audit', price: 55000, checked: true },
+                        { id: 'addon-sla', label: '12-Month Preventive Maintenance SLA', price: 120000, checked: false }
+                    ]
+                },
+                {
+                    id: 'stage-rewinding',
+                    tab: '04. Motor Rewinding',
+                    kicker: 'Workshop Bench · 3-Phase Stators & Water Pumps',
+                    title: 'Class-F Copper Motor Rewinding & Pump Overhaul',
+                    desc: 'Complete coil stripping, Class-F enamelled copper winding, insulating varnish oven curing, sealed SKF-grade bearings, and Megger testing.',
+                    baseProductId: 'dl-rw-01',
+                    basePrice: 85000,
+                    img: 'public/assets/aistudio/pumping_machhine__1__fba0dacf.jpg',
+                    video: 'public/assets/aistudio/VID-20261212-WA0074_e566c218.mp4',
+                    addons: [
+                        { id: 'addon-bearings', label: 'Heavy-Duty Front & Rear Shaft Bearings', price: 18000, checked: true },
+                        { id: 'addon-seal', label: 'Mechanical Shaft Seal & Impeller Balancing', price: 15000, checked: false },
+                        { id: 'addon-pickup', label: 'Workshop Pickup & Re-Commissioning (Ogun/Lagos)', price: 25000, checked: false }
+                    ]
+                },
+                {
+                    id: 'stage-pop',
+                    tab: '05. POP & Wiring',
+                    kicker: 'Architectural Finishing · Linear LEDs & Building Conduit',
+                    title: 'POP Linear LED Profiles, Chandeliers & Whole-Building Wiring',
+                    desc: 'Concealed conduit electrical rough-in, labeled NEPA bypass distribution board, and custom linear POP ceiling & backlit TV feature wall lighting.',
+                    baseProductId: 'dl-el-01',
+                    basePrice: 150000,
+                    img: 'public/assets/aistudio/IMG-20261212-WA0045_3944d64d.jpg',
+                    video: 'public/assets/aistudio/VID-20261212-WA0082_23575be8.mp4',
+                    addons: [
+                        { id: 'addon-cove', label: 'Warm/Cool Dual-Zone POP Linear LED Drivers', price: 68000, checked: true },
+                        { id: 'addon-db', label: 'Labeled Changeover & NEPA Bypass DB Dressing', price: 65000, checked: true },
+                        { id: 'addon-track', label: 'Spotlight Track & Chandelier Dimmer Switching', price: 42000, checked: false }
+                    ]
+                }
+            ];
+
+            let activeIdx = 0;
+
+            function esc(v) {
+                return String(v == null ? '' : v)
+                    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+            function fmt(ngn) {
+                if (window.CurrencyManager && typeof window.CurrencyManager.format === 'function') {
+                    return window.CurrencyManager.format(ngn);
+                }
+                return '\u20A6' + Math.round(Number(ngn) || 0).toLocaleString();
+            }
+
+            function renderStage() {
+                const st = STAGES[activeIdx];
+                const tabsEl = document.getElementById('h5-stage-tabs');
+                if (tabsEl) {
+                    tabsEl.innerHTML = STAGES.map((s, i) => `
+                        <button type="button" data-h5-idx="${i}" class="px-3 py-2.5 rounded-lg text-xs font-bold transition whitespace-nowrap ${i === activeIdx ? 'bg-[#F28C28] text-white' : 'text-slate-300 hover:bg-white/10 hover:text-white'}">${esc(s.tab)}</button>
+                    `).join('');
+                }
+
+                const mediaEl = document.getElementById('h5-stage-media');
+                if (mediaEl) {
+                    mediaEl.innerHTML = `<video key="${esc(st.id)}" controls preload="metadata" class="w-full h-full object-cover bg-black"><source src="${esc(st.video)}#t=0.5" type="video/mp4"></video>`;
+                }
+
+                document.getElementById('h5-stage-kicker').textContent = st.kicker;
+                document.getElementById('h5-stage-title').textContent = st.title;
+                document.getElementById('h5-stage-desc').textContent = st.desc;
+                document.getElementById('h5-view-spec-link').href = 'shop-single.html?id=' + encodeURIComponent(st.baseProductId);
+
+                const addonsEl = document.getElementById('h5-addons-list');
+                if (addonsEl) {
+                    addonsEl.innerHTML = st.addons.map((a, aIdx) => `
+                        <label class="flex items-center justify-between gap-3 p-3 rounded-lg border border-white/10 bg-[#10243A] cursor-pointer hover:border-[#F28C28]/60 transition">
+                            <span class="flex items-center gap-3 text-xs font-semibold text-white">
+                                <input type="checkbox" data-h5-addon="${aIdx}" ${a.checked ? 'checked' : ''} class="w-4 h-4 accent-[#F28C28]">
+                                <span>${esc(a.label)}</span>
+                            </span>
+                            <span class="text-[11px] font-bold text-[#F28C28] shrink-0">${a.checked ? 'Selected' : 'Optional'}</span>
+                        </label>
+                    `).join('');
+                }
+
+                updateTotal();
+            }
+
+            function updateTotal() {
+                const st = STAGES[activeIdx];
+                const cnt = st.addons.filter(a => a.checked).length;
+                const el = document.getElementById('h5-stage-total');
+                if (el) {
+                    el.textContent = cnt ? `Custom Bundle (${cnt} Add-On${cnt === 1 ? '' : 's'}) · Live Quote` : 'Base Spec · Live Quote';
+                }
+            }
+
+            function renderCollections() {
+                const host = document.getElementById('h5-collections-row');
+                if (!host) return;
+                const cols = window.DELAW_COLLECTIONS || [];
+                host.innerHTML = cols.map(c => `
+                    <a href="shop.html?cat=${encodeURIComponent(c.category)}" class="bg-white rounded-xl border border-slate-200 overflow-hidden flex flex-col hover:border-[#F28C28] transition">
+                        <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+                            <img src="${esc(c.img)}" alt="${esc(c.title)}" loading="lazy" class="w-full h-full object-cover" referrerPolicy="no-referrer">
+                        </div>
+                        <div class="p-4 flex-1 flex flex-col justify-between gap-2">
+                            <div>
+                                <div class="text-xs text-[#F28C28] font-semibold">${esc(c.category)}</div>
+                                <h3 class="font-display text-sm font-extrabold text-[#10243A] mt-0.5">${esc(c.title)}</h3>
+                                <p class="text-xs text-slate-600 mt-1">${esc(c.subtitle)}</p>
+                            </div>
+                            <span class="text-xs font-bold text-[#10243A] mt-1">Open Division &rarr;</span>
+                        </div>
+                    </a>
+                `).join('');
+            }
+
+            document.addEventListener('DOMContentLoaded', function () {
+                const btn = document.getElementById('h5-mobile-btn');
+                const drawer = document.getElementById('h5-mobile-drawer');
+                if (btn && drawer) btn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+
+                renderStage();
+                renderCollections();
+
+                document.getElementById('h5-stage-tabs')?.addEventListener('click', e => {
+                    const b = e.target.closest('[data-h5-idx]');
+                    if (!b) return;
+                    activeIdx = Number(b.getAttribute('data-h5-idx')) || 0;
+                    document.getElementById('h5-bundle-toast')?.classList.add('hidden');
+                    renderStage();
+                });
+
+                document.getElementById('h5-addons-list')?.addEventListener('change', e => {
+                    const cb = e.target.closest('[data-h5-addon]');
+                    if (!cb) return;
+                    const idx = Number(cb.getAttribute('data-h5-addon'));
+                    if (STAGES[activeIdx].addons[idx]) {
+                        STAGES[activeIdx].addons[idx].checked = cb.checked;
+                        updateTotal();
+                    }
+                });
+
+                document.getElementById('h5-add-bundle-btn')?.addEventListener('click', () => {
+                    const st = STAGES[activeIdx];
+                    const selected = st.addons.filter(a => a.checked).map(a => a.label);
+                    const bundleTitle = st.title + (selected.length ? ' + ' + selected.length + ' Add-On(s)' : '');
+                    if (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.openQuoteModal === 'function') {
+                        window.DelawQuoteEngine.openQuoteModal({
+                            id: st.baseProductId || st.id,
+                            name: bundleTitle,
+                            category: st.tab,
+                            img: st.img,
+                            size: selected.length ? selected.join(', ') : 'Base Engineering Spec',
+                            color: 'Turnkey System Bundle',
+                            notes: selected.length ? ('Included engineering add-ons: ' + selected.join('; ')) : ''
+                        });
+                    }
+                });
+
+                window.addEventListener('auraCurrencyChanged', updateTotal);
+            });
+        })();
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+</body>
+</html>

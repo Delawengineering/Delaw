@@ -1,0 +1,19 @@
+{
+  "sections": [
+    { "id": "header", "label": "Header", "group": "Global Layout", "enabled": false, "maxAds": 1, "notes": "Use compact horizontal unit; never imitate navigation controls." },
+    { "id": "below-navigation", "label": "Below navigation", "group": "Global Layout", "enabled": true, "maxAds": 1, "notes": "Ideal for Leaderboard (728x90) or Mobile Banner (320x50)." },
+    { "id": "hero", "label": "Hero section", "group": "Storefront", "enabled": false, "maxAds": 1, "notes": "Ensure hero CTA remains visible above the fold." },
+    { "id": "below-hero", "label": "Below hero section", "group": "Storefront", "enabled": true, "maxAds": 1, "notes": "High-visibility slot after primary hero showcase." },
+    { "id": "main-content", "label": "Main content", "group": "Content", "enabled": true, "maxAds": 2, "notes": "Standard content zone for responsive or native units." },
+    { "id": "between-sections", "label": "Between content sections", "group": "Content", "enabled": true, "maxAds": 2, "notes": "Balanced spacing between storefront/content blocks." },
+    { "id": "sidebar", "label": "Sidebar", "group": "Navigation & Layout", "enabled": true, "maxAds": 2, "notes": "Suitable for 300x250, 300x600, or 160x600 skyscraper." },
+    { "id": "before-footer", "label": "Before footer", "group": "Global Layout", "enabled": true, "maxAds": 1, "notes": "Pre-footer billboard or responsive banner." },
+    { "id": "footer", "label": "Footer", "group": "Global Layout", "enabled": false, "maxAds": 1, "notes": "Keep clear separation from footer links." },
+    { "id": "article-beginning", "label": "Article beginning", "group": "Editorial & Blog", "enabled": true, "maxAds": 1, "notes": "Top of editorial/about content." },
+    { "id": "between-paragraphs", "label": "Between article paragraphs", "group": "Editorial & Blog", "enabled": true, "maxAds": 2, "notes": "In-article native or responsive unit." },
+    { "id": "article-ending", "label": "Article ending", "group": "Editorial & Blog", "enabled": true, "maxAds": 1, "notes": "Recommended-content or related-content unit." },
+    { "id": "product-listing", "label": "Product listing", "group": "E-Commerce", "enabled": true, "maxAds": 1, "notes": "Above or alongside product catalog grid." },
+    { "id": "between-products", "label": "Between product cards", "group": "E-Commerce", "enabled": true, "maxAds": 2, "notes": "In-feed native product recommendation card." },
+    { "id": "product-details", "label": "Product details page", "group": "E-Commerce", "enabled": true, "maxAds": 1, "notes": "Below product specifications or related items." }
+  ]
+}

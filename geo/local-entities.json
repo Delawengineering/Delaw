@@ -1,0 +1,42 @@
+{
+  "@context": "https://schema.org",
+  "@type": ["Electrician", "LocalBusiness", "ProfessionalService"],
+  "@id": "https://delawengineering.netlify.app/#sango-ota-workshop",
+  "name": "DE LAW Electrical & Rewinding Engineering Services",
+  "alternateName": ["DE LAW Engineering", "DELAW Solar Engineering & Energy Service"],
+  "url": "https://delawengineering.netlify.app",
+  "telephone": ["+2348167404788"],
+  "email": "delawjoseph0@gmail.com",
+  "priceRange": "₦₦ (Quote on Request)",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A",
+    "addressLocality": "Sango Ota",
+    "addressRegion": "Ogun State",
+    "addressCountry": "NG"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 6.7072,
+    "longitude": 3.2496
+  },
+  "hasMap": "https://maps.google.com/?q=Owode+Ijako+Sango+Ota+Ogun+State+Nigeria",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:00",
+      "closes": "19:00"
+    }
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Sango Ota" },
+    { "@type": "AdministrativeArea", "name": "Ogun State" },
+    { "@type": "AdministrativeArea", "name": "Lagos State" },
+    { "@type": "AdministrativeArea", "name": "Ekiti State" },
+    { "@type": "Country", "name": "Nigeria" }
+  ],
+  "sameAs": [
+    "https://wa.me/2348167404788"
+  ]
+}

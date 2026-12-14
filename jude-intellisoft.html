@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jude IntelliSoft Limited | 3D Freelance Web Development &amp; Digital Marketing Studio</title>
+    <meta name="description" content="Jude IntelliSoft Limited — Full-Stack Web Development, 3D Interactive Experiences, AI Chatbots & Digital Marketing Studio. Contact 09015092132 or Oladelejude@yahoo.com.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+    <style>
+        :root {
+            color-scheme: dark;
+        }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background: #05070e;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+        .font-display {
+            font-family: 'Space Grotesk', 'Inter', sans-serif;
+        }
+        #bg-3d-canvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+        }
+        .glass-panel {
+            background: rgba(13, 18, 32, 0.72);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .card-3d-wrap {
+            perspective: 1100px;
+        }
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
+        }
+        .card-3d:hover {
+            box-shadow: 0 25px 60px -15px rgba(56, 189, 248, 0.25), 0 0 30px rgba(245, 158, 11, 0.12);
+            border-color: rgba(56, 189, 248, 0.45);
+        }
+        .card-3d-inner {
+            transform: translateZ(24px);
+        }
+        .glow-orb {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(90px);
+            pointer-events: none;
+            z-index: 0;
+        }
+        .star-btn {
+            transition: transform 0.15s ease, color 0.15s ease;
+        }
+        .star-btn:hover {
+            transform: scale(1.2) translateY(-2px);
+        }
+        .chatbot-float {
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65), 0 0 35px rgba(14, 165, 233, 0.28);
+        }
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotateX(0deg); }
+            50% { transform: translateY(-8px) rotateX(2deg); }
+        }
+        .float-3d {
+            animation: floatSlow 5.5s ease-in-out infinite;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/site-directory.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <meta name="robots" content="index, follow">
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-slate-950">
+    <!-- Interactive 3D WebGL Background -->
+    <canvas id="bg-3d-canvas" aria-hidden="true"></canvas>
+
+    <!-- Ambient Glows -->
+    <div class="glow-orb w-96 h-96 bg-sky-500/20 -top-24 -left-24"></div>
+    <div class="glow-orb w-96 h-96 bg-amber-500/15 top-1/3 -right-24"></div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 glass-panel border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 h-20 flex items-center justify-between gap-4">
+            <a href="jude-intellisoft.html" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-sky-400 via-indigo-500 to-amber-400 p-[2px] shadow-lg shadow-sky-500/20 group-hover:scale-105 transition">
+                    <div class="w-full h-full rounded-[14px] bg-slate-950 flex items-center justify-center font-display font-bold text-white text-lg">JI</div>
+                </div>
+                <div>
+                    <div class="font-display text-lg md:text-xl font-bold tracking-tight text-white">Jude IntelliSoft <span class="text-sky-400">Limited</span></div>
+                    <div class="text-[10px] font-bold uppercase tracking-[0.24em] text-amber-400">3D Freelance &amp; Digital Marketing</div>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-wider text-slate-300">
+                <a href="#skills" class="hover:text-sky-400 transition">Skills</a>
+                <a href="#gallery" class="hover:text-sky-400 transition">3D Gallery</a>
+                <a href="#reviews" class="hover:text-sky-400 transition">Rate &amp; Reviews</a>
+                <a href="#request" class="hover:text-sky-400 transition">Start a Project</a>
+                <a href="index.html" class="px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-amber-300 transition">
+                    <i class="fas fa-arrow-left mr-1.5"></i>Back to DE LAW
+                </a>
+            </nav>
+
+            <div class="flex items-center gap-2.5">
+                <button type="button" onclick="toggleJudeBot(true)" class="px-4 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black uppercase tracking-wider text-[11px] transition flex items-center gap-2 shadow-lg shadow-sky-500/25">
+                    <i class="fas fa-robot"></i>
+                    <span class="hidden sm:inline">AI Chat</span>
+                </button>
+                <a href="https://wa.me/2349015092132?text=Hello%20Jude%20IntelliSoft%20Limited%2C%20I%20visited%20your%203D%20freelance%20studio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black uppercase tracking-wider text-[11px] transition flex items-center gap-1.5">
+                    <i class="fab fa-whatsapp text-sm"></i>
+                    <span class="hidden sm:inline">WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+        <!-- HERO SECTION -->
+        <section class="max-w-7xl mx-auto px-4 md:px-8 pt-14 pb-20 lg:pt-20 lg:pb-24">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel border border-sky-400/30 text-[11px] font-bold uppercase tracking-widest text-sky-300">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Available for Freelance &amp; Agency Projects
+                    </div>
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.08] tracking-tight text-white">
+                        Engineering <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-cyan-300 to-amber-400">3D Web Experiences</span> &amp; High-Growth Digital Marketing
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Welcome to <strong class="text-white">Jude IntelliSoft Limited</strong>. We build luxury e-commerce platforms, interactive 3D websites, AI chatbots, and full-funnel SEO &amp; digital marketing systems that turn visitors into loyal clients.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-3.5 pt-2">
+                        <a href="#request" class="px-7 py-4 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white font-black uppercase tracking-widest text-xs shadow-xl shadow-sky-500/25 transition">
+                            <i class="fas fa-rocket mr-2"></i>Create Project Request
+                        </a>
+                        <a href="#gallery" class="px-7 py-4 rounded-2xl glass-panel hover:bg-white/10 text-white font-black uppercase tracking-widest text-xs transition">
+                            <i class="fas fa-cubes mr-2 text-amber-400"></i>Explore 3D Gallery
+                        </a>
+                        <a href="mailto:Oladelejude@yahoo.com?subject=Project%20Inquiry%20-%20Jude%20IntelliSoft%20Limited" class="px-5 py-4 rounded-2xl glass-panel hover:border-amber-400/50 text-amber-300 font-bold text-xs transition">
+                            <i class="fas fa-envelope mr-2"></i>Oladelejude@yahoo.com
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-3 gap-4 pt-4 max-w-lg">
+                        <div class="glass-panel rounded-2xl p-4 text-center">
+                            <div class="font-display text-2xl font-bold text-white">40+</div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">Web &amp; Funnel Builds</div>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-4 text-center">
+                            <div class="font-display text-2xl font-bold text-amber-400" id="hero-avg-rating">4.9/5</div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">Stunningness Score</div>
+                        </div>
+                        <div class="glass-panel rounded-2xl p-4 text-center">
+                            <div class="font-display text-2xl font-bold text-emerald-400">24/7</div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400 mt-1">WhatsApp &amp; Email</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3D Interactive Studio Card -->
+                <div class="lg:col-span-5 card-3d-wrap">
+                    <div class="card-3d float-3d glass-panel rounded-[2rem] p-7 md:p-8 border border-sky-400/25 relative overflow-hidden" data-tilt="true">
+                        <div class="absolute -top-16 -right-16 w-44 h-44 bg-sky-500/20 rounded-full blur-2xl"></div>
+                        <div class="card-3d-inner space-y-5">
+                            <div class="flex items-center justify-between">
+                                <span class="px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/30 text-[10px] font-black uppercase tracking-widest text-sky-300">Studio Identity</span>
+                                <span class="text-xs font-bold text-emerald-400"><i class="fas fa-circle text-[8px] mr-1"></i>Online</span>
+                            </div>
+                            <div>
+                                <h2 class="font-display text-2xl font-bold text-white">Oladele Jude</h2>
+                                <p class="text-xs text-amber-300 font-bold uppercase tracking-widest mt-1">Founder &bull; Jude IntelliSoft Limited</p>
+                            </div>
+                            <div class="space-y-3 text-xs text-slate-300 bg-slate-950/60 rounded-2xl p-4 border border-white/10">
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-400">WhatsApp / Phone</span>
+                                    <a href="https://wa.me/2349015092132" target="_blank" rel="noopener" class="font-bold text-emerald-400 hover:underline">09015092132</a>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-400">Direct Email</span>
+                                    <a href="mailto:Oladelejude@yahoo.com" class="font-bold text-sky-300 hover:underline">Oladelejude@yahoo.com</a>
+                                </div>
+                                <div class="flex items-center justify-between gap-2">
+                                    <span class="text-slate-400">Core Focus</span>
+                                    <span class="font-bold text-white">3D Web, E-Commerce &amp; SEO</span>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <a href="tel:+2349015092132" class="py-3 rounded-xl bg-white/10 hover:bg-white/20 text-center text-xs font-bold text-white transition">
+                                    <i class="fas fa-phone-alt mr-1.5 text-amber-400"></i>Call Now
+                                </a>
+                                <button type="button" onclick="toggleJudeBot(true)" class="py-3 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 text-center text-xs font-black transition">
+                                    <i class="fas fa-comments mr-1.5"></i>Ask Chatbot
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FREELANCE & DIGITAL MARKETING SKILLS -->
+        <section id="skills" class="max-w-7xl mx-auto px-4 md:px-8 py-16 border-t border-white/10">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-[11px] font-black uppercase tracking-[0.26em] text-sky-400">Capabilities &amp; Stack</span>
+                <h2 class="font-display text-3xl md:text-4xl font-bold text-white mt-2">Freelance &amp; Digital Marketing Skills</h2>
+                <p class="text-sm text-slate-400 mt-3">Hover any card for 3D depth. Full-cycle engineering paired with measurable digital growth.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card-3d-wrap">
+                    <div class="card-3d glass-panel rounded-3xl p-7 h-full" data-tilt="true">
+                        <div class="card-3d-inner space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 text-xl">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h3 class="font-display text-xl font-bold text-white">Full-Stack Web &amp; E-Commerce</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Custom storefronts, multi-currency checkouts (NGN, USD, Pi Network &amp; Crypto), Paystack integration, Supabase backends, and Netlify serverless APIs.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-sky-300">HTML5 / Tailwind</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-sky-300">JavaScript / React</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-sky-300">Supabase</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-sky-300">Node / Netlify</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d-wrap">
+                    <div class="card-3d glass-panel rounded-3xl p-7 h-full" data-tilt="true">
+                        <div class="card-3d-inner space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 text-xl">
+                                <i class="fas fa-cubes"></i>
+                            </div>
+                            <h3 class="font-display text-xl font-bold text-white">3D Web &amp; AI Automation</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Interactive Three.js WebGL scenes, 3D product showcases, context-aware AI concierge chatbots, and automated WhatsApp &amp; email order workflows.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-amber-300">Three.js / WebGL</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-amber-300">AI Chatbots</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-amber-300">WhatsApp APIs</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-amber-300">UI/UX Motion</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-3d-wrap">
+                    <div class="card-3d glass-panel rounded-3xl p-7 h-full" data-tilt="true">
+                        <div class="card-3d-inner space-y-4">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 flex items-center justify-center text-emerald-400 text-xl">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h3 class="font-display text-xl font-bold text-white">Digital Marketing &amp; SEO/GEO</h3>
+                            <p class="text-xs text-slate-300 leading-relaxed">
+                                Technical SEO, Local &amp; GEO targeting, AEO/LLM knowledge systems, Meta &amp; Google Ads, sales funnels, email campaigns, and conversion rate optimization.
+                            </p>
+                            <div class="flex flex-wrap gap-2 pt-2">
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-emerald-300">Technical SEO</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-emerald-300">GEO &amp; AEO</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-emerald-300">Meta / Google Ads</span>
+                                <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[10px] font-bold text-emerald-300">Sales Funnels</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3D PROJECT GALLERY -->
+        <section id="gallery" class="max-w-7xl mx-auto px-4 md:px-8 py-16 border-t border-white/10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+                <div>
+                    <span class="text-[11px] font-black uppercase tracking-[0.26em] text-amber-400">Interactive Showcase</span>
+                    <h2 class="font-display text-3xl md:text-4xl font-bold text-white mt-2">3D Project Gallery</h2>
+                </div>
+                <div class="flex flex-wrap gap-2" id="gallery-filters">
+                    <button type="button" data-filter="all" class="filter-btn px-4 py-2 rounded-xl bg-sky-500 text-slate-950 text-xs font-black uppercase tracking-wider transition">All Projects</button>
+                    <button type="button" data-filter="web" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs font-bold uppercase tracking-wider transition">Web &amp; E-Commerce</button>
+                    <button type="button" data-filter="marketing" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs font-bold uppercase tracking-wider transition">SEO &amp; Marketing</button>
+                    <button type="button" data-filter="ai" class="filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs font-bold uppercase tracking-wider transition">3D &amp; AI Systems</button>
+                </div>
+            </div>
+
+            <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        </section>
+
+        <!-- RATE PROJECT & SUBMIT REVIEW -->
+        <section id="reviews" class="max-w-7xl mx-auto px-4 md:px-8 py-16 border-t border-white/10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Review Form -->
+                <div class="lg:col-span-5 glass-panel rounded-[2rem] p-7 md:p-8 border border-amber-400/20">
+                    <span class="text-[11px] font-black uppercase tracking-[0.22em] text-amber-400">Client Feedback</span>
+                    <h2 class="font-display text-2xl md:text-3xl font-bold text-white mt-1.5">Rate How Stunning Our Project Was</h2>
+                    <p class="text-xs text-slate-400 mt-2 mb-6">Share your experience or rate any project from our gallery.</p>
+
+                    <form id="jude-review-form" class="space-y-4">
+                        <div>
+                            <label for="rev-project" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Select Project</label>
+                            <select id="rev-project" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                <option value="DE LAW Engineering Services Platform">DE LAW Engineering Services Platform</option>
+                                <option value="3D AI Concierge & Technical Fault Desk">3D AI Concierge &amp; Technical Fault Desk</option>
+                                <option value="Service Booking & Quotation Engine">Service Booking &amp; Quotation Engine</option>
+                                <option value="GEO & Technical SEO Growth System">GEO &amp; Technical SEO Growth System</option>
+                                <option value="Custom Freelance Web Build">Custom Freelance Web Build</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <span class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-2">Stunningness Rating</span>
+                            <div class="flex items-center gap-2" id="star-picker">
+                                <button type="button" data-star="1" class="star-btn text-2xl text-amber-400" aria-label="1 star"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="2" class="star-btn text-2xl text-amber-400" aria-label="2 stars"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="3" class="star-btn text-2xl text-amber-400" aria-label="3 stars"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="4" class="star-btn text-2xl text-amber-400" aria-label="4 stars"><i class="fas fa-star"></i></button>
+                                <button type="button" data-star="5" class="star-btn text-2xl text-amber-400" aria-label="5 stars"><i class="fas fa-star"></i></button>
+                                <span id="star-label" class="ml-2 text-xs font-bold text-amber-300">5/5 — Pure Masterpiece!</span>
+                            </div>
+                            <input type="hidden" id="rev-rating" value="5">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="rev-name" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Your Name *</label>
+                                <input id="rev-name" type="text" required placeholder="e.g. Tunde Adeyemi" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                            </div>
+                            <div>
+                                <label for="rev-role" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Company / Role</label>
+                                <input id="rev-role" type="text" placeholder="e.g. Brand Founder" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="rev-comment" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Your Review *</label>
+                            <textarea id="rev-comment" rows="3" required placeholder="Tell us what stood out about the design, speed, or marketing impact..." class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black uppercase tracking-widest text-xs transition shadow-lg">
+                            Submit Review &amp; Rating
+                        </button>
+                    </form>
+
+                    <div id="review-thank-you" class="hidden mt-4 p-4 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-xs space-y-3">
+                        <div class="font-black text-emerald-300 uppercase tracking-wider"><i class="fas fa-check-circle mr-1.5"></i>Thank You for Your Review!</div>
+                        <p class="text-slate-300">Your rating has been published below. Want to send a copy directly to Jude?</p>
+                        <div class="flex flex-wrap gap-2">
+                            <a id="rev-wa-link" href="#" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-lg bg-emerald-500 text-slate-950 font-black text-[11px]"><i class="fab fa-whatsapp mr-1"></i>Send to WhatsApp</a>
+                            <a id="rev-email-link" href="#" class="px-3.5 py-2 rounded-lg bg-sky-500 text-slate-950 font-black text-[11px]"><i class="fas fa-envelope mr-1"></i>Send to Email</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Live Reviews List -->
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="flex flex-wrap items-center justify-between gap-4">
+                        <div>
+                            <h3 class="font-display text-2xl font-bold text-white">Verified Project Reviews</h3>
+                            <p class="text-xs text-slate-400" id="reviews-summary-text">Loading ratings...</p>
+                        </div>
+                        <div class="glass-panel px-4 py-2.5 rounded-2xl text-right">
+                            <div class="text-lg font-black text-amber-400" id="reviews-avg-badge">5.0 ★</div>
+                            <div class="text-[10px] uppercase tracking-wider text-slate-400">Average Stunningness</div>
+                        </div>
+                    </div>
+                    <div id="reviews-list" class="grid grid-cols-1 gap-4"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT & CREATE PROJECT REQUEST -->
+        <section id="request" class="max-w-7xl mx-auto px-4 md:px-8 py-16 border-t border-white/10">
+            <div class="glass-panel rounded-[2.5rem] p-7 md:p-12 border border-sky-400/25 relative overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                    <div class="lg:col-span-5 space-y-5">
+                        <span class="text-[11px] font-black uppercase tracking-[0.25em] text-sky-400">Hire Jude IntelliSoft Limited</span>
+                        <h2 class="font-display text-3xl md:text-4xl font-bold text-white">Create &amp; Submit Your Project Request</h2>
+                        <p class="text-sm text-slate-300 leading-relaxed">
+                            Need a high-converting website, e-commerce store, 3D interactive showcase, AI chatbot, or digital marketing campaign? Submit your brief and connect directly via WhatsApp or Email.
+                        </p>
+                        <div class="space-y-3 pt-2">
+                            <a href="https://wa.me/2349015092132" target="_blank" rel="noopener" class="flex items-center gap-3.5 p-4 rounded-2xl bg-emerald-500/10 border border-emerald-400/30 hover:bg-emerald-500/20 transition">
+                                <div class="w-10 h-10 rounded-xl bg-emerald-500 text-slate-950 flex items-center justify-center text-lg shrink-0"><i class="fab fa-whatsapp"></i></div>
+                                <div>
+                                    <div class="text-[10px] font-black uppercase tracking-widest text-emerald-300">WhatsApp Direct</div>
+                                    <div class="text-sm font-bold text-white">09015092132</div>
+                                </div>
+                            </a>
+                            <a href="mailto:Oladelejude@yahoo.com" class="flex items-center gap-3.5 p-4 rounded-2xl bg-sky-500/10 border border-sky-400/30 hover:bg-sky-500/20 transition">
+                                <div class="w-10 h-10 rounded-xl bg-sky-500 text-slate-950 flex items-center justify-center text-lg shrink-0"><i class="fas fa-envelope"></i></div>
+                                <div>
+                                    <div class="text-[10px] font-black uppercase tracking-widest text-sky-300">Email Studio</div>
+                                    <div class="text-sm font-bold text-white">Oladelejude@yahoo.com</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7">
+                        <form id="project-request-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="req-name" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Full Name *</label>
+                                    <input id="req-name" type="text" required placeholder="Your full name" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                </div>
+                                <div>
+                                    <label for="req-email" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Email Address *</label>
+                                    <input id="req-email" type="email" required placeholder="you@example.com" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                </div>
+                                <div>
+                                    <label for="req-phone" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Phone / WhatsApp *</label>
+                                    <input id="req-phone" type="tel" required placeholder="e.g. 09015092132" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                </div>
+                                <div>
+                                    <label for="req-type" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Project Type</label>
+                                    <select id="req-type" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                        <option value="Website / E-Commerce Development">Website / E-Commerce Development</option>
+                                        <option value="3D Interactive Website">3D Interactive Website</option>
+                                        <option value="Digital Marketing & SEO/GEO Campaign">Digital Marketing &amp; SEO/GEO Campaign</option>
+                                        <option value="AI Chatbot & Business Automation">AI Chatbot &amp; Business Automation</option>
+                                        <option value="Web App / Custom Software">Web App / Custom Software</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="req-budget" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Estimated Budget</label>
+                                    <select id="req-budget" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                        <option value="₦150,000 – ₦350,000 ($100 – $250)">₦150,000 – ₦350,000 ($100 – $250)</option>
+                                        <option value="₦350,000 – ₦800,000 ($250 – $550)">₦350,000 – ₦800,000 ($250 – $550)</option>
+                                        <option value="₦800,000+ ($550+)">₦800,000+ ($550+)</option>
+                                        <option value="Let's Discuss">Let's Discuss</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="req-channel" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Preferred Response Channel</label>
+                                    <select id="req-channel" class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400">
+                                        <option value="WhatsApp (09015092132)">WhatsApp (09015092132)</option>
+                                        <option value="Email (Oladelejude@yahoo.com)">Email (Oladelejude@yahoo.com)</option>
+                                        <option value="Both WhatsApp & Email">Both WhatsApp &amp; Email</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div>
+                                <label for="req-details" class="block text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1.5">Project Details &amp; Goals *</label>
+                                <textarea id="req-details" rows="4" required placeholder="Describe your website, digital marketing goals, features, or timeline..." class="w-full bg-slate-950 border border-white/15 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-sky-400"></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-4 rounded-2xl bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-400 hover:to-indigo-400 text-white font-black uppercase tracking-widest text-xs shadow-xl shadow-sky-500/25 transition">
+                                Submit Project Request
+                            </button>
+                        </form>
+
+                        <!-- Thank You Panel -->
+                        <div id="request-thank-you" class="hidden bg-slate-950/90 border border-emerald-400/40 rounded-3xl p-7 text-center space-y-4">
+                            <div class="w-16 h-16 rounded-full bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center mx-auto text-emerald-400 text-2xl">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h3 class="font-display text-2xl font-bold text-white">Thank You! Your Request is Ready</h3>
+                            <p class="text-xs text-slate-300 max-w-md mx-auto">
+                                Reference <strong id="req-ref-id" class="text-amber-400"></strong> has been saved. Click below to deliver your project brief directly to Jude on WhatsApp or Email:
+                            </p>
+                            <div class="flex flex-col sm:flex-row justify-center gap-3 pt-2">
+                                <a id="req-wa-btn" href="#" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black uppercase tracking-wider text-xs transition flex items-center justify-center gap-2">
+                                    <i class="fab fa-whatsapp text-base"></i>Send via WhatsApp (09015092132)
+                                </a>
+                                <a id="req-email-btn" href="#" class="px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black uppercase tracking-wider text-xs transition flex items-center justify-center gap-2">
+                                    <i class="fas fa-envelope text-sm"></i>Send via Email (Oladelejude@yahoo.com)
+                                </a>
+                            </div>
+                            <button type="button" onclick="resetProjectForm()" class="text-xs text-slate-400 hover:text-white underline pt-2">Submit another project request</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <!-- ======= ALL-PAGES PUBLIC NAVIGATION DIRECTORY ======= -->
+    <nav class="hfh-site-directory" aria-label="All Pages Navigation">
+        <div class="hfh-site-directory__inner">
+            <div class="hfh-site-directory__header">
+                <p class="hfh-site-directory__title">DE LAW Electrical &amp; Rewinding &bull; Site Directory</p>
+                <p class="hfh-site-directory__subtitle">Navigate showcases, engineering catalog, tracking &amp; client portals</p>
+            </div>
+            <div class="hfh-site-directory__grid">
+                <div class="hfh-site-directory__group">
+                    <h3>Showcases &amp; Services</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="index.html">Main Home</a></li>
+                        <li><a href="home-2.html">Division Showcase (Home 2)</a></li>
+                        <li><a href="home-3.html">Spec Matrix (Home 3)</a></li>
+                        <li><a href="home-4.html">Workshop Bento (Home 4)</a></li>
+                        <li><a href="home-5.html">System Builder (Home 5)</a></li>
+                        <li><a href="shop.html">All Engineering Services</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Bookings &amp; Client Portal</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="cart.html">Service Request &amp; Quote Cart</a></li>
+                        <li><a href="checkout.html">Confirm Booking &amp; Invoice</a></li>
+                        <li><a href="order-tracking.html">Track Service Job</a></li>
+                        <li><a href="auth.html">Client Sign In / Register</a></li>
+                        <li><a href="account.html">Client Portal &amp; Receipts</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Company &amp; Workshop</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="about.html">About DE LAW Engineering</a></li>
+                        <li><a href="contact.html">Contact &amp; Workshop Address</a></li>
+                        <li><a href="Ai-Ask.html">Technical Fault Assistant</a></li>
+                        <li><a href="refer-and-earn.html">Partner &amp; Referral Desk</a></li>
+                        <li><a href="admin/index.html">Admin Operations Center</a></li>
+                    </ul>
+                </div>
+                <div class="hfh-site-directory__group">
+                    <h3>Policies &amp; Warranty</h3>
+                    <ul class="hfh-site-directory__list">
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="shipping-policy.html">Service Dispatch Policy</a></li>
+                        <li><a href="refund-policy.html">Warranty &amp; Refund Policy</a></li>
+                        <li><a href="terms-and-licensing.html">Terms &amp; Service Conditions</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <footer class="relative z-10 border-t border-white/10 bg-slate-950/90 py-10 px-4 md:px-8">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+            <div>&copy; 2026 <strong class="text-white">Jude IntelliSoft Limited</strong>. All Rights Reserved.</div>
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="https://wa.me/2349015092132" target="_blank" rel="noopener" class="hover:text-emerald-400"><i class="fab fa-whatsapp mr-1"></i>09015092132</a>
+                <a href="mailto:Oladelejude@yahoo.com" class="hover:text-sky-400"><i class="fas fa-envelope mr-1"></i>Oladelejude@yahoo.com</a>
+                <a href="index.html" class="hover:text-amber-300">DE LAW Engineering</a>
+            </div>
+            <div>Website developed by <a href="jude-intellisoft.html" class="text-sky-400 font-bold hover:underline">Jude IntelliSoft Limited</a></div>
+        </div>
+    </footer>
+
+    <!-- INTEGRATED JUDE INTELLISOFT CHATBOT -->
+    <div id="jude-chatbot-widget" class="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
+        <div id="jude-bot-panel" class="hidden w-[92vw] max-w-sm rounded-3xl glass-panel border border-sky-400/35 chatbot-float overflow-hidden flex flex-col max-h-[80vh]">
+            <div class="px-5 py-4 bg-gradient-to-r from-slate-900 via-sky-950 to-slate-900 border-b border-white/10 flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <div class="w-9 h-9 rounded-xl bg-sky-500 text-slate-950 flex items-center justify-center font-black text-sm">JI</div>
+                    <div>
+                        <div class="text-xs font-black text-white">Jude IntelliSoft Chatbot</div>
+                        <div class="text-[10px] text-emerald-400 font-bold">Links to WhatsApp &amp; Email</div>
+                    </div>
+                </div>
+                <button type="button" onclick="toggleJudeBot(false)" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 text-slate-300 flex items-center justify-center" aria-label="Close chat">
+                    <i class="fas fa-times text-xs"></i>
+                </button>
+            </div>
+
+            <div id="jude-bot-messages" class="p-4 space-y-3 overflow-y-auto flex-1 text-xs max-h-72 bg-slate-950/60"></div>
+
+            <div class="px-4 py-2 bg-slate-900/90 border-t border-white/10 flex flex-wrap gap-1.5">
+                <button type="button" onclick="sendBotQuick('What freelance & marketing skills do you offer?')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-sky-500/20 text-[10px] text-sky-300 font-semibold">Skills</button>
+                <button type="button" onclick="sendBotQuick('How much for a website or e-commerce store?')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-sky-500/20 text-[10px] text-sky-300 font-semibold">Pricing</button>
+                <button type="button" onclick="sendBotQuick('I want to hire Jude for a project')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-sky-500/20 text-[10px] text-sky-300 font-semibold">Hire Jude</button>
+            </div>
+
+            <form id="jude-bot-form" class="p-3 bg-slate-950 border-t border-white/10 flex items-center gap-2">
+                <input id="jude-bot-input" type="text" required placeholder="Type your message or project request..." class="flex-1 bg-white/5 border border-white/15 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-sky-400">
+                <button type="submit" class="px-3.5 py-2.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-black text-xs transition" aria-label="Send message">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+            <div class="px-4 py-2.5 bg-slate-900/95 border-t border-white/10 flex items-center justify-between gap-2 text-[10px]">
+                <a id="bot-direct-wa" href="https://wa.me/2349015092132?text=Hello%20Jude%20IntelliSoft%20Limited!" target="_blank" rel="noopener" class="flex-1 py-1.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 font-bold text-center">
+                    <i class="fab fa-whatsapp mr-1"></i>WhatsApp 09015092132
+                </a>
+                <a id="bot-direct-email" href="mailto:Oladelejude@yahoo.com?subject=Chat%20Inquiry%20-%20Jude%20IntelliSoft" class="flex-1 py-1.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 font-bold text-center">
+                    <i class="fas fa-envelope mr-1"></i>Email Jude
+                </a>
+            </div>
+        </div>
+
+        <button type="button" onclick="toggleJudeBot()" class="w-14 h-14 rounded-2xl bg-gradient-to-br from-sky-400 to-indigo-600 text-white shadow-2xl shadow-sky-500/40 flex items-center justify-center text-xl hover:scale-105 transition" aria-label="Open Jude IntelliSoft Chatbot">
+            <i class="fas fa-robot"></i>
+        </button>
+    </div>
+
+    <!-- PROJECT PREVIEW MODAL -->
+    <div id="project-modal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-panel rounded-3xl max-w-xl w-full p-7 border border-sky-400/30 space-y-4 relative">
+            <button type="button" onclick="closeProjectModal()" class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center">
+                <i class="fas fa-times text-xs"></i>
+            </button>
+            <div id="project-modal-body"></div>
+        </div>
+    </div>
+
+    <script>
+        (function () {
+            'use strict';
+
+            const WA_NUMBER = '2349015092132';
+            const EMAIL_ADDR = 'Oladelejude@yahoo.com';
+            const REVIEWS_KEY = 'jude_intellisoft_reviews_v1';
+            const REQUESTS_KEY = 'jude_intellisoft_requests_v1';
+
+            const PROJECTS = [
+                {
+                    id: 'p1',
+                    title: 'DE LAW Engineering Services Platform',
+                    category: 'web',
+                    badge: 'Engineering Portal & Quoting',
+                    rating: '5.0 ★',
+                    image: 'public/assets/aistudio/inverter__1__9a0427b6.jpg',
+                    summary: 'Full-featured electrical engineering, motor rewinding, and solar inverter service platform with multi-currency estimation, Paystack booking, PDF quotation/invoice generation, and job tracking.',
+                    stack: ['HTML5 / Tailwind', 'JavaScript', 'Supabase & Admin', 'PDF Documents']
+                },
+                {
+                    id: 'p2',
+                    title: '3D AI Concierge & Technical Fault Desk',
+                    category: 'ai',
+                    badge: '3D & AI Automation',
+                    rating: '4.9 ★',
+                    image: 'public/assets/aistudio/inverter__4__1f0b6220.jpg',
+                    summary: 'Context-sensitive interactive assistant for electrical troubleshooting, service discovery, and instant WhatsApp engineering dispatch.',
+                    stack: ['3D UI', 'Fault Lookup', 'Supabase Sync', 'WhatsApp Link']
+                },
+                {
+                    id: 'p3',
+                    title: 'GEO & Technical SEO Growth System',
+                    category: 'marketing',
+                    badge: 'Digital Marketing',
+                    rating: '5.0 ★',
+                    image: 'public/assets/aistudio/solar-panel__1__b3df6c50.jpg',
+                    summary: 'Automated Schema.org JSON-LD injection, llms.txt AI knowledge system, regional SEO across Ogun/Lagos/Ekiti, and service booking funnels.',
+                    stack: ['Technical SEO', 'AEO / LLM', 'GEO Targeting', 'Service Funnels']
+                },
+                {
+                    id: 'p4',
+                    title: 'Service Booking & Quotation Engine',
+                    category: 'web',
+                    badge: 'Payments & Docs',
+                    rating: '4.9 ★',
+                    image: 'public/assets/aistudio/inverter__12__2b892944.jpg',
+                    summary: 'Streamlined inspection booking and payment workflow with Paystack, transfer verification, and printable client invoices/receipts.',
+                    stack: ['Paystack', 'Multi-Currency', 'Job Sync', 'Admin Verify']
+                },
+                {
+                    id: 'p5',
+                    title: 'Omnichannel Email & Alert Engine',
+                    category: 'marketing',
+                    badge: 'Growth & Retention',
+                    rating: '4.8 ★',
+                    image: 'public/assets/aistudio/washing_machine_repair_be9c140c.webp',
+                    summary: 'Serverless newsletter & transactional service notification pipeline integrated with Supabase and WhatsApp dispatch.',
+                    stack: ['Netlify Functions', 'Supabase', 'Email Automation', 'Alerts']
+                },
+                {
+                    id: 'p6',
+                    title: 'Interactive 3D Freelance Studio',
+                    category: 'ai',
+                    badge: 'Three.js / WebGL',
+                    rating: '5.0 ★',
+                    image: 'public/assets/aistudio/solar-panel__2__5c6426bd.jpg',
+                    summary: 'Real-time WebGL particle & 3D geometry canvas paired with 3D perspective tilt cards, project stunningness ratings, and direct WhatsApp/Email routing.',
+                    stack: ['Three.js', 'WebGL', '3D CSS', 'Chatbot Routing']
+                }
+            ];
+
+            const DEFAULT_REVIEWS = [
+                {
+                    id: 'r1',
+                    name: 'DE LAW Engineering',
+                    role: 'Lead Electrical & Rewinding Engineer',
+                    project: 'DE LAW Engineering Services Platform',
+                    rating: 5,
+                    comment: 'Jude IntelliSoft Limited engineered our full service management website with real field project galleries, instant quotation printing, and client portal tracking.',
+                    date: '2026-12-10'
+                },
+                {
+                    id: 'r2',
+                    name: 'Adebayo S.',
+                    role: 'Digital Commerce Lead',
+                    project: 'GEO & Technical SEO Growth System',
+                    rating: 5,
+                    comment: 'Our organic search visibility and WhatsApp leads doubled after Jude implemented the Technical SEO, Schema, and funnel architecture.',
+                    date: '2026-12-02'
+                },
+                {
+                    id: 'r3',
+                    name: 'Chidinma O.',
+                    role: 'Operations Director',
+                    project: '3D AI Concierge & Technical Fault Desk',
+                    rating: 5,
+                    comment: 'Clean UI, fast response time, and seamless WhatsApp/Email integration.',
+                    date: '2026-12-05'
+                }
+            ];
+
+            function esc(v) {
+                return String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            // 1. Three.js 3D Background with graceful fallback
+            function init3DBackground() {
+                const canvas = document.getElementById('bg-3d-canvas');
+                if (!canvas || typeof window.THREE === 'undefined') return;
+                try {
+                    const scene = new THREE.Scene();
+                    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+                    camera.position.z = 26;
+
+                    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+                    const torusGeo = new THREE.TorusKnotGeometry(7.5, 1.8, 120, 18);
+                    const torusMat = new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true, transparent: true, opacity: 0.14 });
+                    const torus = new THREE.Mesh(torusGeo, torusMat);
+                    torus.position.set(10, 2, -6);
+                    scene.add(torus);
+
+                    const icoGeo = new THREE.IcosahedronGeometry(5.5, 1);
+                    const icoMat = new THREE.MeshBasicMaterial({ color: 0xf59e0b, wireframe: true, transparent: true, opacity: 0.12 });
+                    const ico = new THREE.Mesh(icoGeo, icoMat);
+                    ico.position.set(-12, -5, -4);
+                    scene.add(ico);
+
+                    const pCount = 260;
+                    const pPos = new Float32Array(pCount * 3);
+                    for (let i = 0; i < pCount * 3; i++) {
+                        pPos[i] = (Math.random() - 0.5) * 65;
+                    }
+                    const pGeo = new THREE.BufferGeometry();
+                    pGeo.setAttribute('position', new THREE.BufferAttribute(pPos, 3));
+                    const pMat = new THREE.PointsMaterial({ color: 0x7dd3fc, size: 0.16, transparent: true, opacity: 0.65 });
+                    const particles = new THREE.Points(pGeo, pMat);
+                    scene.add(particles);
+
+                    let mouseX = 0, mouseY = 0;
+                    window.addEventListener('mousemove', (e) => {
+                        mouseX = (e.clientX / window.innerWidth - 0.5) * 0.6;
+                        mouseY = (e.clientY / window.innerHeight - 0.5) * 0.6;
+                    });
+
+                    window.addEventListener('resize', () => {
+                        camera.aspect = window.innerWidth / window.innerHeight;
+                        camera.updateProjectionMatrix();
+                        renderer.setSize(window.innerWidth, window.innerHeight);
+                    });
+
+                    function animate() {
+                        requestAnimationFrame(animate);
+                        torus.rotation.x += 0.0025;
+                        torus.rotation.y += 0.0035;
+                        ico.rotation.x -= 0.002;
+                        ico.rotation.y += 0.0025;
+                        particles.rotation.y += 0.0008;
+                        camera.position.x += (mouseX * 4 - camera.position.x) * 0.03;
+                        camera.position.y += (-mouseY * 3 - camera.position.y) * 0.03;
+                        camera.lookAt(scene.position);
+                        renderer.render(scene, camera);
+                    }
+                    animate();
+                } catch (_) {}
+            }
+
+            // 2. 3D Card Tilt Effect
+            function bind3DTilt() {
+                document.querySelectorAll('[data-tilt="true"]').forEach(card => {
+                    if (card.dataset.tiltBound) return;
+                    card.dataset.tiltBound = '1';
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = (e.clientX - rect.left) / rect.width - 0.5;
+                        const y = (e.clientY - rect.top) / rect.height - 0.5;
+                        card.style.transform = `rotateY(${(x * 12).toFixed(2)}deg) rotateX(${(-y * 12).toFixed(2)}deg) translateZ(6px)`;
+                    });
+                    card.addEventListener('mouseleave', () => {
+                        card.style.transform = 'rotateY(0deg) rotateX(0deg) translateZ(0px)';
+                    });
+                });
+            }
+
+            // 3. Gallery Rendering
+            function renderGallery(filter = 'all') {
+                const grid = document.getElementById('gallery-grid');
+                if (!grid) return;
+                const list = filter === 'all' ? PROJECTS : PROJECTS.filter(p => p.category === filter);
+                grid.innerHTML = list.map(p => `
+                    <div class="card-3d-wrap">
+                        <article class="card-3d glass-panel rounded-3xl overflow-hidden flex flex-col h-full" data-tilt="true">
+                            <div class="relative h-52 bg-slate-900 overflow-hidden">
+                                <img src="${esc(p.image)}" alt="${esc(p.title)}" class="w-full h-full object-cover opacity-80 hover:scale-105 transition duration-500" onerror="this.style.display='none'">
+                                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                                <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-sky-500/20 border border-sky-400/40 text-[10px] font-black uppercase tracking-wider text-sky-300">${esc(p.badge)}</span>
+                                <span class="absolute top-3 right-3 px-2.5 py-1 rounded-full bg-amber-500/20 border border-amber-400/40 text-[10px] font-black text-amber-300">${esc(p.rating)}</span>
+                            </div>
+                            <div class="card-3d-inner p-6 flex-1 flex flex-col justify-between gap-4">
+                                <div>
+                                    <h3 class="font-display text-lg font-bold text-white">${esc(p.title)}</h3>
+                                    <p class="text-xs text-slate-300 leading-relaxed mt-2">${esc(p.summary)}</p>
+                                </div>
+                                <div class="space-y-3">
+                                    <div class="flex flex-wrap gap-1.5">
+                                        ${p.stack.map(s => `<span class="px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-[10px] font-semibold text-slate-300">${esc(s)}</span>`).join('')}
+                                    </div>
+                                    <div class="flex items-center gap-2 pt-2 border-t border-white/10">
+                                        <button type="button" onclick="openProjectModal('${esc(p.id)}')" class="flex-1 py-2.5 rounded-xl bg-white/10 hover:bg-sky-500 hover:text-slate-950 text-white text-[11px] font-black uppercase tracking-wider transition">Inspect 3D Details</button>
+                                        <a href="#reviews" onclick="selectProjectForReview('${esc(p.title)}')" class="px-3 py-2.5 rounded-xl bg-amber-500/15 hover:bg-amber-500 hover:text-slate-950 text-amber-300 text-[11px] font-black transition" title="Rate this project">★ Rate</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                `).join('');
+                bind3DTilt();
+            }
+
+            window.openProjectModal = function (id) {
+                const p = PROJECTS.find(x => x.id === id);
+                if (!p) return;
+                const modal = document.getElementById('project-modal');
+                const body = document.getElementById('project-modal-body');
+                body.innerHTML = `
+                    <span class="px-3 py-1 rounded-full bg-sky-500/20 border border-sky-400/40 text-[10px] font-black uppercase tracking-wider text-sky-300">${esc(p.badge)}</span>
+                    <h3 class="font-display text-2xl font-bold text-white mt-2">${esc(p.title)}</h3>
+                    <p class="text-sm text-slate-300 leading-relaxed">${esc(p.summary)}</p>
+                    <div class="flex flex-wrap gap-2">
+                        ${p.stack.map(s => `<span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs font-bold text-amber-300">${esc(s)}</span>`).join('')}
+                    </div>
+                    <div class="pt-3 flex flex-wrap gap-3">
+                        <a href="#request" onclick="closeProjectModal(); document.getElementById('req-details').value='I want a project similar to: ${esc(p.title)}';" class="px-5 py-3 rounded-xl bg-sky-500 text-slate-950 font-black uppercase tracking-wider text-xs">Request Similar Build</a>
+                        <a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Hello Jude IntelliSoft Limited, I loved your project "' + p.title + '" and would like to discuss a similar build.')}" target="_blank" rel="noopener" class="px-5 py-3 rounded-xl bg-emerald-500 text-slate-950 font-black uppercase tracking-wider text-xs"><i class="fab fa-whatsapp mr-1.5"></i>Ask on WhatsApp</a>
+                    </div>
+                `;
+                modal.classList.remove('hidden');
+            };
+
+            window.closeProjectModal = function () {
+                document.getElementById('project-modal').classList.add('hidden');
+            };
+
+            window.selectProjectForReview = function (title) {
+                const sel = document.getElementById('rev-project');
+                if (sel) sel.value = title;
+            };
+
+            // 4. Reviews & Stunningness Ratings
+            function getReviews() {
+                try {
+                    const raw = JSON.parse(localStorage.getItem(REVIEWS_KEY) || 'null');
+                    return Array.isArray(raw) && raw.length ? raw : DEFAULT_REVIEWS;
+                } catch (_) { return DEFAULT_REVIEWS; }
+            }
+
+            function renderReviews() {
+                const reviews = getReviews();
+                const listEl = document.getElementById('reviews-list');
+                const summaryEl = document.getElementById('reviews-summary-text');
+                const avgBadge = document.getElementById('reviews-avg-badge');
+                const heroAvg = document.getElementById('hero-avg-rating');
+
+                const avg = (reviews.reduce((s, r) => s + (Number(r.rating) || 5), 0) / reviews.length).toFixed(1);
+                if (summaryEl) summaryEl.textContent = `${reviews.length} client ratings & stunningness reviews`;
+                if (avgBadge) avgBadge.textContent = `${avg} ★`;
+                if (heroAvg) heroAvg.textContent = `${avg}/5`;
+
+                if (listEl) {
+                    listEl.innerHTML = reviews.slice().reverse().map(r => `
+                        <div class="glass-panel rounded-2xl p-5 border border-white/10 space-y-2">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div>
+                                    <span class="font-bold text-white text-sm">${esc(r.name)}</span>
+                                    ${r.role ? `<span class="text-xs text-slate-400"> &bull; ${esc(r.role)}</span>` : ''}
+                                </div>
+                                <div class="text-amber-400 text-xs font-black">${'★'.repeat(Number(r.rating) || 5)} <span class="text-slate-400 font-normal">(${r.rating}/5)</span></div>
+                            </div>
+                            <div class="text-[10px] font-bold uppercase tracking-wider text-sky-300">${esc(r.project)}</div>
+                            <p class="text-xs text-slate-300 leading-relaxed">${esc(r.comment)}</p>
+                        </div>
+                    `).join('');
+                }
+            }
+
+            const STAR_LABELS = {
+                1: '1/5 — Needs Improvement',
+                2: '2/5 — Good Effort',
+                3: '3/5 — Impressive Work',
+                4: '4/5 — Sleek & Stunning',
+                5: '5/5 — Pure Masterpiece!'
+            };
+
+            document.querySelectorAll('#star-picker .star-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const val = Number(btn.dataset.star);
+                    document.getElementById('rev-rating').value = String(val);
+                    document.getElementById('star-label').textContent = STAR_LABELS[val] || '';
+                    document.querySelectorAll('#star-picker .star-btn').forEach(b => {
+                        const s = Number(b.dataset.star);
+                        b.classList.toggle('text-amber-400', s <= val);
+                        b.classList.toggle('text-slate-600', s > val);
+                    });
+                });
+            });
+
+            document.getElementById('jude-review-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const project = document.getElementById('rev-project').value;
+                const rating = Number(document.getElementById('rev-rating').value) || 5;
+                const name = document.getElementById('rev-name').value.trim();
+                const role = document.getElementById('rev-role').value.trim();
+                const comment = document.getElementById('rev-comment').value.trim();
+
+                const reviews = getReviews();
+                reviews.push({
+                    id: 'rev-' + Date.now(),
+                    project,
+                    rating,
+                    name,
+                    role,
+                    comment,
+                    date: new Date().toISOString().slice(0, 10)
+                });
+                localStorage.setItem(REVIEWS_KEY, JSON.stringify(reviews));
+                renderReviews();
+
+                const msgText = `New Project Review for Jude IntelliSoft Limited:\nProject: ${project}\nStunningness Rating: ${rating}/5\nFrom: ${name}${role ? ' (' + role + ')' : ''}\nReview: ${comment}`;
+                document.getElementById('rev-wa-link').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msgText)}`;
+                document.getElementById('rev-email-link').href = `mailto:${EMAIL_ADDR}?subject=${encodeURIComponent('Project Review: ' + project)}&body=${encodeURIComponent(msgText)}`;
+                document.getElementById('review-thank-you').classList.remove('hidden');
+                e.target.reset();
+            });
+
+            // 5. Project Request Form -> Thank You + WhatsApp / Email
+            document.getElementById('project-request-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const refId = 'JIS-' + Date.now().toString().slice(-6);
+                const payload = {
+                    refId,
+                    name: document.getElementById('req-name').value.trim(),
+                    email: document.getElementById('req-email').value.trim(),
+                    phone: document.getElementById('req-phone').value.trim(),
+                    type: document.getElementById('req-type').value,
+                    budget: document.getElementById('req-budget').value,
+                    channel: document.getElementById('req-channel').value,
+                    details: document.getElementById('req-details').value.trim(),
+                    createdAt: new Date().toISOString()
+                };
+
+                const existing = JSON.parse(localStorage.getItem(REQUESTS_KEY) || '[]');
+                existing.push(payload);
+                localStorage.setItem(REQUESTS_KEY, JSON.stringify(existing));
+
+                const fullText =
+                    `Hello Jude IntelliSoft Limited! New Project Request (${refId}):\n\n` +
+                    `Name: ${payload.name}\n` +
+                    `Email: ${payload.email}\n` +
+                    `Phone/WhatsApp: ${payload.phone}\n` +
+                    `Project Type: ${payload.type}\n` +
+                    `Budget: ${payload.budget}\n` +
+                    `Preferred Reply: ${payload.channel}\n\n` +
+                    `Project Details:\n${payload.details}`;
+
+                document.getElementById('req-ref-id').textContent = refId;
+                document.getElementById('req-wa-btn').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(fullText)}`;
+                document.getElementById('req-email-btn').href = `mailto:${EMAIL_ADDR}?subject=${encodeURIComponent('New Project Request [' + refId + '] - ' + payload.type)}&body=${encodeURIComponent(fullText)}`;
+
+                document.getElementById('project-request-form').classList.add('hidden');
+                document.getElementById('request-thank-you').classList.remove('hidden');
+            });
+
+            window.resetProjectForm = function () {
+                document.getElementById('project-request-form').reset();
+                document.getElementById('project-request-form').classList.remove('hidden');
+                document.getElementById('request-thank-you').classList.add('hidden');
+            };
+
+            // 6. Integrated Chatbot linking all messages to WhatsApp & Email with Thank You
+            const botMessagesEl = document.getElementById('jude-bot-messages');
+            function appendBotMessage(sender, html) {
+                const isUser = sender === 'user';
+                const div = document.createElement('div');
+                div.className = `flex ${isUser ? 'justify-end' : 'justify-start'}`;
+                div.innerHTML = `<div class="${isUser ? 'bg-sky-500 text-slate-950 font-semibold' : 'bg-white/10 text-slate-200'} rounded-2xl px-3.5 py-2.5 max-w-[88%] leading-relaxed">${html}</div>`;
+                botMessagesEl.appendChild(div);
+                botMessagesEl.scrollTop = botMessagesEl.scrollHeight;
+            }
+
+            appendBotMessage('bot', 'Hello! Welcome to <strong>Jude IntelliSoft Limited</strong>. Ask about my web development, 3D UI, SEO/digital marketing skills, or type any project message to forward directly to my WhatsApp (<strong>09015092132</strong>) or Email (<strong>Oladelejude@yahoo.com</strong>).');
+
+            window.toggleJudeBot = function (forceOpen) {
+                const panel = document.getElementById('jude-bot-panel');
+                if (typeof forceOpen === 'boolean') {
+                    panel.classList.toggle('hidden', !forceOpen);
+                } else {
+                    panel.classList.toggle('hidden');
+                }
+            };
+
+            function handleBotMessage(text) {
+                const q = text.toLowerCase();
+                appendBotMessage('user', esc(text));
+
+                let reply = 'Thank you for your message! Your inquiry has been prepared to send directly to Jude IntelliSoft Limited.';
+                if (/skill|stack|service|marketing|seo|3d/.test(q)) {
+                    reply = 'Jude specializes in <strong>Full-Stack Web &amp; E-Commerce</strong> (HTML, Tailwind, JS, React, Supabase, Paystack, Pi/Crypto), <strong>3D Web &amp; AI Chatbots</strong>, and <strong>Digital Marketing</strong> (Technical SEO, GEO, AEO, Ads &amp; Funnels).';
+                } else if (/price|cost|budget|how much/.test(q)) {
+                    reply = 'Freelance builds typically range from <strong>₦150,000 ($100)</strong> for landing pages/SEO setups to <strong>₦350,000–₦800,000+</strong> for full e-commerce, 3D sites &amp; custom apps. Thank you for reaching out!';
+                }
+
+                const waLink = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Message from Jude IntelliSoft 3D Chatbot:\n\n' + text)}`;
+                const mailLink = `mailto:${EMAIL_ADDR}?subject=${encodeURIComponent('Chatbot Inquiry - Jude IntelliSoft Limited')}&body=${encodeURIComponent(text)}`;
+
+                document.getElementById('bot-direct-wa').href = waLink;
+                document.getElementById('bot-direct-email').href = mailLink;
+
+                setTimeout(() => {
+                    appendBotMessage('bot', `
+                        <div>${reply}</div>
+                        <div class="mt-2 pt-2 border-t border-white/10 text-[11px] text-emerald-300 font-bold">
+                            Thank you! Forward this message directly:
+                        </div>
+                        <div class="flex gap-1.5 mt-1.5">
+                            <a href="${waLink}" target="_blank" rel="noopener" class="px-2.5 py-1 rounded-lg bg-emerald-500 text-slate-950 font-black text-[10px]">WhatsApp</a>
+                            <a href="${mailLink}" class="px-2.5 py-1 rounded-lg bg-sky-500 text-slate-950 font-black text-[10px]">Email</a>
+                        </div>
+                    `);
+                }, 260);
+            }
+
+            window.sendBotQuick = function (msg) {
+                handleBotMessage(msg);
+            };
+
+            document.getElementById('jude-bot-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                const inp = document.getElementById('jude-bot-input');
+                const val = inp.value.trim();
+                if (!val) return;
+                inp.value = '';
+                handleBotMessage(val);
+            });
+
+            // Gallery Filter Buttons
+            document.querySelectorAll('#gallery-filters .filter-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('#gallery-filters .filter-btn').forEach(b => {
+                        b.className = 'filter-btn px-4 py-2 rounded-xl glass-panel text-slate-300 hover:text-white text-xs font-bold uppercase tracking-wider transition';
+                    });
+                    btn.className = 'filter-btn px-4 py-2 rounded-xl bg-sky-500 text-slate-950 text-xs font-black uppercase tracking-wider transition';
+                    renderGallery(btn.dataset.filter);
+                });
+            });
+
+            window.addEventListener('load', () => {
+                init3DBackground();
+                renderGallery('all');
+                renderReviews();
+                bind3DTilt();
+            });
+        })();
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

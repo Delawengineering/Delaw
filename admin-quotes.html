@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Quote Requests Control | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="description" content="Admin quotation workbench for DE LAW Electrical & Rewinding Engineering Services. Review WhatsApp quote requests, publish live rates, and unlock client pending windows.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="canonical" href="https://delawengineering.netlify.app/admin-quotes.html">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/currency-switch-btn.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; overflow-x: hidden; }
+        .font-heading, h1, h2, h3 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .active-currency { background: #ffffff !important; color: #F28C28 !important; font-weight: 900 !important; box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
+        .aq-modal { position: fixed; inset: 0; z-index: 10050; background: rgba(11, 13, 18, 0.72); backdrop-filter: blur(6px); display: none; align-items: center; justify-content: center; padding: 16px; overflow-y: auto; }
+        .aq-modal.open { display: flex; }
+        .aq-toast { position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 10090; transform: translateY(150%); transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1); }
+        .aq-toast.show { transform: translateY(0); }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- Top Strip -->
+    <div class="bg-[#10243A] text-slate-300 text-[11px] font-semibold border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-[#F28C28]"><i class="fas fa-calculator"></i><span>DE LAW Live Quotation Desk</span></span>
+                <a href="tel:+2348167404788" class="hover:text-[#F28C28] text-white"><i class="fas fa-phone-alt text-[#F28C28] mr-1 text-[10px]"></i>08167404788</a>
+                <a href="mailto:delawjoseph0@gmail.com" class="hover:text-[#F28C28] text-white"><i class="fas fa-envelope text-[#F28C28] mr-1 text-[10px]"></i>delawjoseph0@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="shop.html" class="text-[#F28C28] hover:text-amber-200 font-bold underline">Storefront Catalog</a>
+                <div class="flex items-center gap-1 bg-white/10 p-0.5 rounded-full border border-white/10">
+                    <button type="button" data-currency-set="NGN" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#8358;</button>
+                    <button type="button" data-currency-set="USD" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">$</button>
+                    <button type="button" data-currency-set="PI" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#960;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-40">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 text-[#10243A] flex items-center justify-center" aria-label="Menu"><i class="fas fa-bars"></i></button>
+                <a href="index.html" class="flex items-center gap-3 no-underline">
+                    <img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Engineering" class="h-11 w-auto max-w-[115px] object-contain rounded-lg border border-slate-200 bg-white p-0.5">
+                    <div class="leading-tight">
+                        <div class="font-heading text-base md:text-lg font-extrabold text-[#10243A]">DE LAW ENGINEERING</div>
+                        <div class="text-[9px] font-extrabold uppercase tracking-[0.22em] text-[#F28C28]">Quote Control Workbench</div>
+                    </div>
+                </a>
+            </div>
+            <nav class="hidden lg:flex items-center gap-5 text-[11px] font-extrabold uppercase tracking-[0.12em] text-slate-600">
+                <a href="admin/index.html" class="hover:text-[#F28C28] transition">Admin Hub</a>
+                <a href="admin-quotes.html" class="text-[#10243A] border-b-2 border-[#F28C28] pb-1">Quote Requests</a>
+                <a href="admin-orders.html" class="hover:text-[#F28C28] transition">Job Orders</a>
+                <a href="admin-products.html" class="hover:text-[#F28C28] transition">Service Catalog</a>
+                <a href="admin-reviews.html" class="hover:text-[#F28C28] transition">Reviews</a>
+                <a href="shop.html" class="hover:text-[#F28C28] transition">Storefront</a>
+            </nav>
+            <div class="flex items-center gap-2">
+                <button id="btn-manual-quote" type="button" class="px-4 py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-[10px] font-extrabold uppercase tracking-wider transition inline-flex items-center gap-1.5">
+                    <i class="fas fa-plus"></i><span>Create Quote</span>
+                </button>
+                <button id="btn-refresh-quotes" type="button" class="px-3.5 py-2.5 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-[#10243A] text-[10px] font-extrabold uppercase tracking-wider transition inline-flex items-center gap-1.5">
+                    <i class="fas fa-sync-alt"></i><span class="hidden sm:inline">Refresh</span>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden px-4 pb-4 pt-2 border-t border-slate-200 grid grid-cols-2 gap-2 text-xs font-extrabold uppercase">
+            <a href="admin/index.html" class="px-3 py-2 rounded-xl bg-slate-100">Admin Hub</a>
+            <a href="admin-quotes.html" class="px-3 py-2 rounded-xl bg-[#10243A] text-white">Quote Requests</a>
+            <a href="admin-orders.html" class="px-3 py-2 rounded-xl bg-slate-100">Job Orders</a>
+            <a href="admin-products.html" class="px-3 py-2 rounded-xl bg-slate-100">Service Catalog</a>
+            <a href="admin-reviews.html" class="px-3 py-2 rounded-xl bg-slate-100">Reviews</a>
+            <a href="shop.html" class="px-3 py-2 rounded-xl bg-amber-50 text-[#10243A]">Storefront</a>
+        </div>
+    </header>
+
+    <!-- Hero & KPIs -->
+    <section class="bg-[#10243A] text-white py-9 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto space-y-6">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                <div class="space-y-1.5 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-[#F28C28]/40 text-[#F28C28] px-3 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest">
+                        <span>Inflation-Safe WhatsApp Quotation Engine</span>
+                    </div>
+                    <h1 class="font-heading text-2xl md:text-4xl font-extrabold tracking-tight">
+                        WhatsApp Quote Requests &amp; <span class="text-[#F28C28]">Price Publishing</span>
+                    </h1>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Review incoming client WhatsApp quotation requests, enter current copper/equipment pricing, and publish live quotes directly into the client's Pending Quotation Window so they can accept and add to cart.
+                    </p>
+                </div>
+                <div id="aq-source-badge" class="px-4 py-2.5 rounded-xl bg-white/10 border border-white/15 text-xs font-bold text-slate-200 self-start lg:self-auto">
+                    Connecting quotation feed...
+                </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-300">Total Requests</div>
+                    <div id="kpi-total" class="text-2xl font-extrabold text-white mt-1">0</div>
+                </div>
+                <div class="bg-amber-500/15 border border-amber-400/30 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Pending Quote</div>
+                    <div id="kpi-pending" class="text-2xl font-extrabold text-amber-300 mt-1">0</div>
+                </div>
+                <div class="bg-sky-500/15 border border-sky-400/30 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-sky-300">Quoted (Sent)</div>
+                    <div id="kpi-quoted" class="text-2xl font-extrabold text-sky-300 mt-1">0</div>
+                </div>
+                <div class="bg-emerald-500/15 border border-emerald-400/30 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-300">Accepted / Cart</div>
+                    <div id="kpi-accepted" class="text-2xl font-extrabold text-emerald-300 mt-1">0</div>
+                </div>
+                <div class="bg-rose-500/15 border border-rose-400/30 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-rose-300">Declined / Closed</div>
+                    <div id="kpi-declined" class="text-2xl font-extrabold text-rose-300 mt-1">0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Workbench -->
+    <main id="aq-main" class="max-w-7xl mx-auto w-full px-4 md:px-8 py-8 flex-1 space-y-5">
+        <div id="aq-auth-gate" class="hidden bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-3 shadow-sm">
+            <div class="w-12 h-12 rounded-full bg-rose-100 text-rose-700 flex items-center justify-center mx-auto text-xl"><i class="fas fa-lock"></i></div>
+            <h2 class="font-heading text-xl font-extrabold text-[#10243A]">Administrator Sign-In Required</h2>
+            <p id="aq-auth-msg" class="text-sm text-slate-600 max-w-md mx-auto">Please sign in with an authorized DE LAW administrator account to publish customer quotations.</p>
+            <div>
+                <a href="auth.html?redirect=admin-quotes.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-xs font-extrabold uppercase tracking-wider transition">
+                    <i class="fas fa-sign-in-alt"></i> Sign In as Admin
+                </a>
+            </div>
+        </div>
+
+        <div id="aq-workspace" class="space-y-5">
+            <!-- Filter Bar -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-4 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+                <div id="aq-filter-tabs" class="flex flex-wrap gap-1.5 text-[11px] font-extrabold">
+                    <button type="button" data-status="all" class="aq-tab px-3.5 py-2 rounded-xl bg-[#10243A] text-white">All</button>
+                    <button type="button" data-status="pending_quote" class="aq-tab px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-amber-50">Pending Price</button>
+                    <button type="button" data-status="quoted" class="aq-tab px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-sky-50">Quoted (Awaiting Client)</button>
+                    <button type="button" data-status="accepted" class="aq-tab px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-emerald-50">Accepted / Cart</button>
+                    <button type="button" data-status="declined" class="aq-tab px-3.5 py-2 rounded-xl bg-slate-100 text-slate-700 hover:bg-rose-50">Declined / Closed</button>
+                </div>
+                <div class="flex items-center gap-2 flex-1 min-w-[220px] max-w-md">
+                    <div class="relative flex-1">
+                        <i class="fas fa-search text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 text-xs"></i>
+                        <input id="aq-search" type="search" placeholder="Search quote ref, client, phone, service..." class="w-full pl-9 pr-3 py-2 rounded-xl border border-slate-200 text-xs font-semibold focus:outline-none focus:border-[#F28C28]">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quotes List -->
+            <div id="aq-quotes-list" class="space-y-3"></div>
+
+            <!-- Direct Intake & Service Quotation Form Logs -->
+            <section id="aq-intake-section" class="bg-white rounded-2xl border border-slate-200 p-5 md:p-6 shadow-sm space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-100 pb-4">
+                    <div>
+                        <div class="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#F28C28]">Separate SQL Tables</div>
+                        <h2 class="font-heading text-lg md:text-xl font-extrabold text-[#10243A] mt-0.5">Direct Intake &amp; Service Quotation Submissions</h2>
+                        <p class="text-xs text-slate-500 mt-0.5">Submissions captured from Home-4 Direct Intake Form and Contact Service / Quotation Request (stored in Supabase &amp; dispatched via WhatsApp + Email).</p>
+                    </div>
+                    <div id="aq-intake-tabs" class="flex flex-wrap gap-1.5 text-[11px] font-extrabold">
+                        <button type="button" data-intake-tab="all" class="aq-intake-tab px-3 py-1.5 rounded-lg bg-[#10243A] text-white">All Submissions</button>
+                        <button type="button" data-intake-tab="direct_intake" class="aq-intake-tab px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-amber-50">Direct Intake (Home-4)</button>
+                        <button type="button" data-intake-tab="service_quotation" class="aq-intake-tab px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 hover:bg-sky-50">Service / Quotation (Contact)</button>
+                    </div>
+                </div>
+                <div id="aq-intake-list" class="space-y-3"></div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Publish / Edit Quote Price Modal -->
+    <div id="aq-publish-modal" class="aq-modal">
+        <div class="bg-white rounded-3xl border border-slate-200 max-w-xl w-full shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
+            <div class="bg-[#10243A] text-white px-6 py-4 flex items-center justify-between gap-4">
+                <div>
+                    <div id="aq-pub-ref" class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#F28C28]">Quote Ref</div>
+                    <h2 id="aq-pub-title" class="font-heading text-lg font-extrabold text-white mt-0.5">Publish Price Quotation</h2>
+                </div>
+                <button type="button" id="aq-pub-close" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white font-black">&times;</button>
+            </div>
+            <form id="aq-pub-form" class="p-6 space-y-4 text-xs">
+                <input type="hidden" id="aq-pub-id">
+                <input type="hidden" id="aq-pub-code">
+                <div id="aq-pub-summary" class="rounded-2xl bg-slate-50 border border-slate-200 p-3.5 text-slate-700 space-y-1"></div>
+                <div id="aq-pub-err" class="hidden rounded-xl bg-rose-50 border border-rose-200 p-3 text-rose-700 font-bold"></div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Unit Service / Item Price (&#8358; NGN) *</label>
+                        <input id="aq-pub-price" type="number" min="1" step="100" required class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-extrabold text-sm text-[#10243A]" placeholder="e.g. 85000">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Mobilisation / Transport Fee (&#8358; NGN)</label>
+                        <input id="aq-pub-mob" type="number" min="0" step="100" value="0" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 font-bold text-sm text-[#10243A]" placeholder="0">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Quote Validity Date (Optional)</label>
+                        <input id="aq-pub-expires" type="date" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 font-semibold text-slate-800">
+                    </div>
+                    <div class="flex items-end">
+                        <div class="w-full rounded-xl bg-emerald-50 border border-emerald-200 px-3.5 py-2.5 text-emerald-900 font-bold">
+                            Total Quoted: <span id="aq-pub-total-preview" class="font-black text-sm">&#8358;0</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">DE LAW Engineer Scope &amp; Materials Breakdown</label>
+                    <textarea id="aq-pub-notes" rows="3" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 font-medium text-slate-800" placeholder="e.g. Pure enamelled copper wire gauge 19, insulating varnish oven bake, 2 sealed SKF bearings, and load testing included. Valid 48 hrs due to copper market fluctuation."></textarea>
+                </div>
+                <div class="flex flex-wrap justify-end gap-2 pt-2">
+                    <button type="button" id="aq-pub-cancel" class="px-4 py-2.5 rounded-xl border border-slate-300 text-slate-700 font-bold">Cancel</button>
+                    <button type="submit" id="aq-pub-submit" class="px-6 py-2.5 rounded-xl bg-[#F28C28] hover:bg-[#d97719] text-[#10243A] font-black uppercase tracking-wider shadow-md">
+                        Publish Price to Client Window
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Create Manual Quote Modal -->
+    <div id="aq-manual-modal" class="aq-modal">
+        <div class="bg-white rounded-3xl border border-slate-200 max-w-xl w-full shadow-2xl overflow-hidden" onclick="event.stopPropagation()">
+            <div class="bg-[#10243A] text-white px-6 py-4 flex items-center justify-between gap-4">
+                <div>
+                    <div class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-[#F28C28]">Direct Phone / WhatsApp Client</div>
+                    <h2 class="font-heading text-lg font-extrabold text-white mt-0.5">Create Official Quotation</h2>
+                </div>
+                <button type="button" id="aq-man-close" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white font-black">&times;</button>
+            </div>
+            <form id="aq-man-form" class="p-6 space-y-3 text-xs">
+                <div id="aq-man-err" class="hidden rounded-xl bg-rose-50 border border-rose-200 p-3 text-rose-700 font-bold"></div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">Select Catalog Service (Optional)</label>
+                    <select id="aq-man-catalog" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 bg-white font-semibold text-slate-800">
+                        <option value="">-- Custom Engineering Scope --</option>
+                    </select>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Service / Equipment Name *</label>
+                        <input id="aq-man-service" required class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" placeholder="e.g. 7.5HP Motor Stator Rewinding">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Division / Category</label>
+                        <input id="aq-man-cat" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" value="Motor Rewinding & Coil Repairs">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Rating / Spec</label>
+                        <input id="aq-man-spec" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" value="Standard Spec">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Service Mode</label>
+                        <input id="aq-man-mode" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" value="Workshop / Field Dispatch">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Quantity</label>
+                        <input id="aq-man-qty" type="number" min="1" value="1" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Client Name *</label>
+                        <input id="aq-man-cname" required class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" placeholder="Client Full Name">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Client Phone / WhatsApp *</label>
+                        <input id="aq-man-cphone" required class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-semibold" placeholder="e.g. 0803...">
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Quoted Unit Price (&#8358; NGN, 0 = Pending)</label>
+                        <input id="aq-man-price" type="number" min="0" step="100" value="0" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 font-extrabold text-[#10243A]">
+                    </div>
+                    <div>
+                        <label class="block font-bold text-slate-600 mb-1">Mobilisation Fee (&#8358; NGN)</label>
+                        <input id="aq-man-mob" type="number" min="0" step="100" value="0" class="w-full px-3 py-2.5 rounded-xl border border-slate-200 font-bold">
+                    </div>
+                </div>
+                <div>
+                    <label class="block font-bold text-slate-600 mb-1">Engineer Notes / Breakdown</label>
+                    <textarea id="aq-man-notes" rows="2" class="w-full px-3 py-2.5 rounded-xl border border-slate-200" placeholder="Materials, copper wire spec, warranty, and turnaround details..."></textarea>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button type="button" id="aq-man-cancel" class="px-4 py-2.5 rounded-xl border border-slate-300 font-bold">Cancel</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white font-black uppercase tracking-wider">Save Quote</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="aq-toast" class="aq-toast bg-[#10243A] text-white border border-[#F28C28]/60 px-5 py-3 rounded-2xl shadow-2xl text-xs font-bold flex items-center gap-2">
+        <i class="fas fa-check-circle text-[#F28C28]"></i>
+        <span id="aq-toast-msg">Quotation updated</span>
+    </div>
+
+    <script defer src="assets/js/delaw-media.js"></script>
+    <script defer src="assets/js/delaw-documents.js"></script>
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/cart.js"></script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script defer src="assets/js/delaw-quote-engine.js"></script>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const FALLBACK_IMG = 'public/assets/aistudio/inverter__4__1f0b6220.jpg';
+            const listHost = document.getElementById('aq-quotes-list');
+            const sourceBadge = document.getElementById('aq-source-badge');
+            const searchInp = document.getElementById('aq-search');
+            const pubModal = document.getElementById('aq-publish-modal');
+            const manModal = document.getElementById('aq-manual-modal');
+            const workspace = document.getElementById('aq-workspace');
+            const authGate = document.getElementById('aq-auth-gate');
+            const authMsg = document.getElementById('aq-auth-msg');
+
+            let activeStatus = 'all';
+            let allQuotes = [];
+            let toastTimer = null;
+
+            const mobBtn = document.getElementById('mobile-menu-btn');
+            const mobDrawer = document.getElementById('mobile-nav-drawer');
+            if (mobBtn && mobDrawer) {
+                mobBtn.addEventListener('click', () => mobDrawer.classList.toggle('hidden'));
+            }
+
+            function esc(v) {
+                return String(v ?? '')
+                    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            function safeImg(raw) {
+                const s = String(raw || '').trim();
+                if (!s || /^\s*(javascript|data:text|vbscript):/i.test(s)) return FALLBACK_IMG;
+                return s;
+            }
+
+            function fmtMoney(ngn) {
+                const n = Number(ngn) || 0;
+                if (window.CurrencyManager && typeof window.CurrencyManager.format === 'function') {
+                    return window.CurrencyManager.format(n);
+                }
+                return '\u20A6' + Math.round(n).toLocaleString('en-NG');
+            }
+
+            function showToast(msg) {
+                const t = document.getElementById('aq-toast');
+                const m = document.getElementById('aq-toast-msg');
+                if (!t || !m) return;
+                m.textContent = msg;
+                t.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+            }
+
+            function formatWaPhone(rawPhone) {
+                let digits = String(rawPhone || '').replace(/\D+/g, '');
+                if (digits.startsWith('0') && digits.length === 11) {
+                    digits = '234' + digits.slice(1);
+                }
+                return digits || '2348167404788';
+            }
+
+            function normalize(r) {
+                if (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.normalizeQuoteRecord === 'function') {
+                    return window.DelawQuoteEngine.normalizeQuoteRecord(r);
+                }
+                return r;
+            }
+
+            const gate = window.HFHSupabase
+                ? await window.HFHSupabase.requireAdmin()
+                : { ok: false, reason: 'not-configured' };
+
+            if (!gate.ok) {
+                workspace.classList.add('hidden');
+                authGate.classList.remove('hidden');
+                authMsg.textContent = gate.reason === 'unauthenticated'
+                    ? 'Please sign in with your authorized DE LAW administrator account.'
+                    : (gate.reason === 'not-configured'
+                        ? 'Supabase admin configuration is required on deployed hosts.'
+                        : 'Access denied: Administrator privileges required.');
+                sourceBadge.textContent = 'Access Restricted';
+                return;
+            }
+
+            async function loadQuotes() {
+                let sbRows = [];
+                let sbOk = false;
+                if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                    try {
+                        const res = await window.HFHSupabase.adminListQuotes('all');
+                        if (!res.error && Array.isArray(res.data)) {
+                            sbRows = res.data.map(normalize).filter(Boolean);
+                            sbOk = true;
+                        }
+                    } catch (_) {}
+                }
+
+                const localRows = (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.readQuotes === 'function')
+                    ? window.DelawQuoteEngine.readQuotes().map(normalize).filter(Boolean)
+                    : [];
+
+                const mergedMap = new Map();
+                localRows.forEach(q => mergedMap.set(q.quoteCode, q));
+                sbRows.forEach(q => {
+                    const prev = mergedMap.get(q.quoteCode);
+                    mergedMap.set(q.quoteCode, prev ? { ...prev, ...q, clientToken: q.clientToken || prev.clientToken } : q);
+                });
+
+                allQuotes = Array.from(mergedMap.values()).sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+
+                if (sbOk) {
+                    sourceBadge.innerHTML = '<i class="fas fa-database text-emerald-400 mr-1.5"></i>Live Supabase + Instant Browser Sync';
+                } else {
+                    sourceBadge.innerHTML = '<i class="fas fa-desktop text-[#F28C28] mr-1.5"></i>Local Instant Sync Mode (Apply service_quotes SQL for Cloud DB)';
+                }
+
+                renderKPIs();
+                renderQuotes();
+            }
+
+            function renderKPIs() {
+                const counts = { total: allQuotes.length, pending: 0, quoted: 0, accepted: 0, declined: 0 };
+                allQuotes.forEach(q => {
+                    if (q.status === 'pending_quote') counts.pending++;
+                    else if (q.status === 'quoted') counts.quoted++;
+                    else if (['accepted', 'added_to_cart', 'ordered'].includes(q.status)) counts.accepted++;
+                    else counts.declined++;
+                });
+                document.getElementById('kpi-total').textContent = counts.total;
+                document.getElementById('kpi-pending').textContent = counts.pending;
+                document.getElementById('kpi-quoted').textContent = counts.quoted;
+                document.getElementById('kpi-accepted').textContent = counts.accepted;
+                document.getElementById('kpi-declined').textContent = counts.declined;
+            }
+
+            function statusBadge(st) {
+                if (st === 'pending_quote') return '<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-900 text-[10px] font-black uppercase">Pending DE LAW Price</span>';
+                if (st === 'quoted') return '<span class="px-2.5 py-1 rounded-full bg-sky-100 text-sky-900 text-[10px] font-black uppercase">Quoted — Awaiting Client</span>';
+                if (st === 'accepted' || st === 'added_to_cart' || st === 'ordered') return `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-900 text-[10px] font-black uppercase">${esc(st.replace(/_/g, ' '))}</span>`;
+                return `<span class="px-2.5 py-1 rounded-full bg-rose-100 text-rose-800 text-[10px] font-black uppercase">${esc(st.replace(/_/g, ' '))}</span>`;
+            }
+
+            function renderQuotes() {
+                const qText = (searchInp.value || '').trim().toLowerCase();
+                const filtered = allQuotes.filter(q => {
+                    if (activeStatus === 'accepted') {
+                        if (!['accepted', 'added_to_cart', 'ordered'].includes(q.status)) return false;
+                    } else if (activeStatus === 'declined') {
+                        if (!['declined', 'cancelled', 'expired'].includes(q.status)) return false;
+                    } else if (activeStatus !== 'all' && q.status !== activeStatus) {
+                        return false;
+                    }
+                    if (!qText) return true;
+                    const hay = [q.quoteCode, q.serviceName, q.category, q.customerName, q.customerPhone, q.siteAddress, q.customerNotes].join(' ').toLowerCase();
+                    return hay.includes(qText);
+                });
+
+                if (!filtered.length) {
+                    listHost.innerHTML = `
+                        <div class="bg-white rounded-3xl border border-slate-200 p-10 text-center space-y-2 shadow-sm">
+                            <div class="text-slate-300 text-4xl"><i class="fas fa-clipboard-list"></i></div>
+                            <h3 class="font-heading text-lg font-extrabold text-[#10243A]">No Quote Requests Match This Filter</h3>
+                            <p class="text-xs text-slate-500 max-w-md mx-auto">When clients click "Request Quote" on the storefront, their WhatsApp quote request appears here immediately so you can set and publish live prices.</p>
+                        </div>
+                    `;
+                    return;
+                }
+
+                listHost.innerHTML = filtered.map(q => {
+                    const unit = Number(q.quotedPriceNgn) || 0;
+                    const mob = Number(q.mobilizationFeeNgn) || 0;
+                    const total = (unit * q.quantity) + mob;
+                    const waPhone = formatWaPhone(q.customerPhone);
+                    const waReplyText = unit > 0
+                        ? `Hello ${q.customerName}, your official DE LAW Engineering quotation for *${q.serviceName}* (Ref: ${q.quoteCode}) is *${fmtMoney(total)}* (${fmtMoney(unit)} x ${q.quantity}${mob > 0 ? ' + ' + fmtMoney(mob) + ' mobilisation' : ''}).\n\nPlease open your Pending Quotation Window on the website and click "Accept Quote & Add to Cart" to lock in your rate.`
+                        : `Hello ${q.customerName}, thank you for requesting a quote from DE LAW Engineering (Ref: ${q.quoteCode}) for *${q.serviceName}*. Kindly share additional equipment ratings or photos so we can finalize your quotation.`;
+                    const waHref = `https://wa.me/${waPhone}?text=${encodeURIComponent(waReplyText)}`;
+                    const createdLabel = new Date(q.createdAt).toLocaleString('en-NG', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+                    return `
+                        <article class="bg-white rounded-2xl border border-slate-200 p-5 shadow-sm hover:border-[#F28C28]/60 transition space-y-4">
+                            <div class="flex flex-wrap items-start justify-between gap-3 pb-3 border-b border-slate-100">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-mono text-xs font-black text-[#10243A] bg-slate-100 px-2.5 py-1 rounded-lg">${esc(q.quoteCode)}</span>
+                                    ${statusBadge(q.status)}
+                                    <span class="text-[11px] font-semibold text-slate-500">${esc(createdLabel)}</span>
+                                </div>
+                                <div class="text-right">
+                                    ${unit > 0
+                                        ? `<div class="text-lg font-black text-[#10243A] tabular-nums">${fmtMoney(total)}</div>
+                                           <div class="text-[10px] font-bold text-slate-500">Unit: ${fmtMoney(unit)} &times; ${q.quantity}${mob > 0 ? ' + Mob ' + fmtMoney(mob) : ''}</div>`
+                                        : `<div class="text-xs font-black text-[#F28C28] uppercase tracking-wider">Awaiting Admin Quote</div>`
+                                    }
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                                <div class="lg:col-span-5 flex items-center gap-3.5">
+                                    <img src="${esc(safeImg(q.img))}" alt="${esc(q.serviceName)}" class="w-16 h-14 rounded-xl object-cover bg-slate-100 border border-slate-200 shrink-0">
+                                    <div class="min-w-0">
+                                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-[#F28C28]">${esc(q.category)}</div>
+                                        <div class="text-sm font-extrabold text-[#10243A]">${esc(q.serviceName)}</div>
+                                        <div class="text-[11px] text-slate-600 mt-0.5">Spec: <strong>${esc(q.specLabel)}</strong> &bull; Mode: <strong>${esc(q.serviceMode)}</strong> &bull; Qty: <strong>${q.quantity}</strong></div>
+                                    </div>
+                                </div>
+
+                                <div class="lg:col-span-4 text-xs space-y-1">
+                                    <div><strong class="text-[#10243A]">${esc(q.customerName)}</strong> &bull; <span class="font-bold text-slate-700">${esc(q.customerPhone)}</span></div>
+                                    ${q.siteAddress ? `<div class="text-[11px] text-slate-500 truncate"><i class="fas fa-map-marker-alt text-[#F28C28] mr-1"></i>${esc(q.siteAddress)}</div>` : ''}
+                                    ${q.customerNotes ? `<div class="text-[11px] text-slate-600 bg-slate-50 border border-slate-200 rounded-lg px-2.5 py-1.5"><strong>Client Note:</strong> ${esc(q.customerNotes)}</div>` : ''}
+                                    ${q.adminQuoteNotes ? `<div class="text-[11px] text-emerald-900 bg-emerald-50 border border-emerald-200 rounded-lg px-2.5 py-1.5"><strong>Engineer Quote Note:</strong> ${esc(q.adminQuoteNotes)}</div>` : ''}
+                                </div>
+
+                                <div class="lg:col-span-3 flex flex-wrap lg:justify-end gap-2">
+                                    <button type="button" data-aq-publish="${esc(q.quoteCode)}" class="px-3.5 py-2 rounded-xl bg-[#F28C28] hover:bg-[#d97719] text-[#10243A] text-[11px] font-black uppercase tracking-wider">
+                                        <i class="fas fa-tag mr-1"></i>${unit > 0 ? 'Update Quote' : 'Set & Publish Price'}
+                                    </button>
+                                    <a href="${esc(waHref)}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-xl bg-[#1E7E48] hover:bg-[#166539] text-white text-[11px] font-bold inline-flex items-center gap-1.5">
+                                        <i class="fab fa-whatsapp"></i> WhatsApp Client
+                                    </a>
+                                    ${unit > 0 ? `<button type="button" data-aq-pdf="${esc(q.quoteCode)}" class="px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-[#10243A] text-[11px] font-bold"><i class="fas fa-print mr-1"></i>PDF</button>` : ''}
+                                    ${q.status !== 'declined' ? `<button type="button" data-aq-close="${esc(q.quoteCode)}" class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 text-[11px] font-bold">Close</button>` : ''}
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                }).join('');
+            }
+
+            function openPublishModal(quoteCode) {
+                const q = allQuotes.find(x => x.quoteCode === quoteCode);
+                if (!q) return;
+                document.getElementById('aq-pub-id').value = q.id && !String(q.id).startsWith('local-') ? q.id : '';
+                document.getElementById('aq-pub-code').value = q.quoteCode;
+                document.getElementById('aq-pub-ref').textContent = `Quote Ref: ${q.quoteCode}`;
+                document.getElementById('aq-pub-title').textContent = `${q.serviceName} — ${q.customerName}`;
+                document.getElementById('aq-pub-summary').innerHTML = `
+                    <div><strong>Service:</strong> ${esc(q.serviceName)} (${esc(q.specLabel)}, Qty ${q.quantity}, ${esc(q.serviceMode)})</div>
+                    <div><strong>Client:</strong> ${esc(q.customerName)} &bull; ${esc(q.customerPhone)}${q.siteAddress ? ' &bull; ' + esc(q.siteAddress) : ''}</div>
+                    ${q.customerNotes ? `<div><strong>Client Fault / Specs:</strong> ${esc(q.customerNotes)}</div>` : ''}
+                `;
+                const priceInp = document.getElementById('aq-pub-price');
+                const mobInp = document.getElementById('aq-pub-mob');
+                priceInp.value = q.quotedPriceNgn ? String(q.quotedPriceNgn) : '';
+                mobInp.value = String(q.mobilizationFeeNgn || 0);
+                document.getElementById('aq-pub-notes').value = q.adminQuoteNotes || '';
+                document.getElementById('aq-pub-expires').value = q.expiresAt ? String(q.expiresAt).slice(0, 10) : '';
+                document.getElementById('aq-pub-err').classList.add('hidden');
+
+                const updatePreview = () => {
+                    const u = Math.max(0, Number(priceInp.value) || 0);
+                    const m = Math.max(0, Number(mobInp.value) || 0);
+                    document.getElementById('aq-pub-total-preview').textContent = fmtMoney((u * q.quantity) + m);
+                };
+                priceInp.oninput = updatePreview;
+                mobInp.oninput = updatePreview;
+                updatePreview();
+
+                pubModal.classList.add('open');
+                setTimeout(() => priceInp.focus(), 40);
+            }
+
+            // Publish Quote Submit
+            document.getElementById('aq-pub-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const id = document.getElementById('aq-pub-id').value;
+                const quoteCode = document.getElementById('aq-pub-code').value;
+                const priceVal = Number(document.getElementById('aq-pub-price').value);
+                const mobVal = Math.max(0, Number(document.getElementById('aq-pub-mob').value) || 0);
+                const notes = document.getElementById('aq-pub-notes').value.trim();
+                const expiresDate = document.getElementById('aq-pub-expires').value;
+                const errEl = document.getElementById('aq-pub-err');
+
+                if (!Number.isFinite(priceVal) || priceVal <= 0) {
+                    errEl.textContent = 'Please enter a valid positive unit quote price in Naira.';
+                    errEl.classList.remove('hidden');
+                    return;
+                }
+
+                const existing = allQuotes.find(x => x.quoteCode === quoteCode);
+                if (!existing) return;
+
+                const expiresIso = expiresDate ? new Date(expiresDate + 'T23:59:59Z').toISOString() : null;
+                if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                    try {
+                        await window.HFHSupabase.adminPublishQuote({
+                            id: id || null,
+                            quoteCode,
+                            quotedPriceNgn: priceVal,
+                            mobilizationFeeNgn: mobVal,
+                            currency: 'NGN',
+                            adminQuoteNotes: notes,
+                            expiresAt: expiresIso
+                        });
+                    } catch (_) {}
+                }
+
+                const updatedLocal = {
+                    ...existing,
+                    quotedPriceNgn: priceVal,
+                    mobilizationFeeNgn: mobVal,
+                    adminQuoteNotes: notes,
+                    expiresAt: expiresIso,
+                    quotedAt: new Date().toISOString(),
+                    status: 'quoted',
+                    updatedAt: new Date().toISOString()
+                };
+
+                if (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.upsertLocalQuote === 'function') {
+                    window.DelawQuoteEngine.upsertLocalQuote(updatedLocal, true);
+                }
+
+                pubModal.classList.remove('open');
+                showToast(`Quote ${quoteCode} published at ${fmtMoney(priceVal)}! Client Pending Window unlocked.`);
+                await loadQuotes();
+            });
+
+            // Populate catalog select in Manual Quote modal
+            const manSelect = document.getElementById('aq-man-catalog');
+            const catalog = Array.isArray(window.DELAW_PRODUCTS) ? window.DELAW_PRODUCTS : (window.KEDI_PRODUCTS || []);
+            catalog.forEach(p => {
+                const opt = document.createElement('option');
+                opt.value = p.id;
+                opt.textContent = `${p.name} (${p.category})`;
+                manSelect.appendChild(opt);
+            });
+            manSelect.addEventListener('change', () => {
+                const p = catalog.find(x => x.id === manSelect.value);
+                if (p) {
+                    document.getElementById('aq-man-service').value = p.name;
+                    document.getElementById('aq-man-cat').value = p.category;
+                    document.getElementById('aq-man-spec').value = (p.sizes && p.sizes[0]) || 'Standard Spec';
+                }
+            });
+
+            document.getElementById('aq-man-form').addEventListener('submit', async (e) => {
+                e.preventDefault();
+                const selProd = catalog.find(x => x.id === manSelect.value);
+                const serviceName = document.getElementById('aq-man-service').value.trim();
+                const category = document.getElementById('aq-man-cat').value.trim() || 'Engineering Service';
+                const specLabel = document.getElementById('aq-man-spec').value.trim() || 'Standard Spec';
+                const serviceMode = document.getElementById('aq-man-mode').value.trim() || 'Workshop / Field Dispatch';
+                const quantity = Math.max(1, parseInt(document.getElementById('aq-man-qty').value, 10) || 1);
+                const customerName = document.getElementById('aq-man-cname').value.trim();
+                const customerPhone = document.getElementById('aq-man-cphone').value.trim();
+                const priceVal = Number(document.getElementById('aq-man-price').value) || 0;
+                const mobVal = Math.max(0, Number(document.getElementById('aq-man-mob').value) || 0);
+                const notes = document.getElementById('aq-man-notes').value.trim();
+
+                let created = null;
+                const genCode = 'DLQ-' + Math.random().toString(36).slice(2, 10).toUpperCase();
+                if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                    try {
+                        const res = await window.HFHSupabase.adminCreateManualQuote({
+                            quoteCode: genCode,
+                            productId: selProd ? selProd.id : 'custom-service',
+                            serviceName,
+                            category,
+                            specLabel,
+                            serviceMode,
+                            quantity,
+                            customerName,
+                            customerPhone,
+                            img: selProd ? selProd.img : FALLBACK_IMG,
+                            quotedPriceNgn: priceVal > 0 ? priceVal : null,
+                            mobilizationFeeNgn: mobVal,
+                            adminQuoteNotes: notes
+                        });
+                        if (!res.error && res.data) created = normalize(res.data);
+                    } catch (_) {}
+                }
+
+                if (!created) {
+                    created = normalize({
+                        quoteCode: genCode,
+                        productId: selProd ? selProd.id : 'custom-service',
+                        serviceName,
+                        category,
+                        specLabel,
+                        serviceMode,
+                        quantity,
+                        customerName,
+                        customerPhone,
+                        img: selProd ? selProd.img : FALLBACK_IMG,
+                        quotedPriceNgn: priceVal > 0 ? priceVal : null,
+                        mobilizationFeeNgn: mobVal,
+                        adminQuoteNotes: notes,
+                        quotedAt: priceVal > 0 ? new Date().toISOString() : null,
+                        status: priceVal > 0 ? 'quoted' : 'pending_quote'
+                    });
+                }
+
+                if (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.upsertLocalQuote === 'function') {
+                    window.DelawQuoteEngine.upsertLocalQuote(created, true);
+                }
+
+                manModal.classList.remove('open');
+                e.target.reset();
+                showToast(`Created Quote ${created.quoteCode}.`);
+                await loadQuotes();
+            });
+
+            listHost.addEventListener('click', async (e) => {
+                const pubBtn = e.target.closest('[data-aq-publish]');
+                if (pubBtn) {
+                    openPublishModal(pubBtn.getAttribute('data-aq-publish'));
+                    return;
+                }
+                const pdfBtn = e.target.closest('[data-aq-pdf]');
+                if (pdfBtn && window.DelawDocuments) {
+                    const q = allQuotes.find(x => x.quoteCode === pdfBtn.getAttribute('data-aq-pdf'));
+                    if (q) {
+                        const unit = Number(q.quotedPriceNgn) || 0;
+                        const mob = Number(q.mobilizationFeeNgn) || 0;
+                        window.DelawDocuments.openPrintModal({
+                            type: 'quotation',
+                            docNumber: q.quoteCode,
+                            date: new Date(q.quotedAt || q.createdAt).toLocaleDateString('en-NG', { year: 'numeric', month: 'short', day: 'numeric' }),
+                            customer: { name: q.customerName, email: q.customerEmail, phone: q.customerPhone, address: q.siteAddress || 'Workshop / Field Service', state: '' },
+                            serviceMode: q.serviceMode,
+                            equipmentSpecs: q.customerNotes || q.adminQuoteNotes,
+                            paymentMethod: 'Official Quotation',
+                            paymentStatus: q.status.replace(/_/g, ' ').toUpperCase(),
+                            items: [{ name: q.serviceName, category: `${q.category} · ${q.specLabel}`, qty: q.quantity, unitPrice: unit }],
+                            subtotal: unit * q.quantity,
+                            dispatchFee: mob,
+                            discount: 0,
+                            total: (unit * q.quantity) + mob
+                        });
+                    }
+                    return;
+                }
+                const closeBtn = e.target.closest('[data-aq-close]');
+                if (closeBtn) {
+                    const code = closeBtn.getAttribute('data-aq-close');
+                    const q = allQuotes.find(x => x.quoteCode === code);
+                    if (!q) return;
+                    if (window.HFHSupabase && window.HFHSupabase.isConfigured() && q.id && !String(q.id).startsWith('local-')) {
+                        await window.HFHSupabase.adminUpdateQuoteStatus(q.id, 'declined').catch(() => {});
+                    }
+                    if (window.DelawQuoteEngine && typeof window.DelawQuoteEngine.upsertLocalQuote === 'function') {
+                        window.DelawQuoteEngine.upsertLocalQuote({ ...q, status: 'declined', updatedAt: new Date().toISOString() }, true);
+                    }
+                    showToast(`Closed quote ${code}.`);
+                    await loadQuotes();
+                }
+            });
+
+            document.querySelectorAll('.aq-tab').forEach(tab => {
+                tab.addEventListener('click', () => {
+                    activeStatus = tab.getAttribute('data-status') || 'all';
+                    document.querySelectorAll('.aq-tab').forEach(t => {
+                        const active = t === tab;
+                        t.classList.toggle('bg-[#10243A]', active);
+                        t.classList.toggle('text-white', active);
+                        t.classList.toggle('bg-slate-100', !active);
+                        t.classList.toggle('text-slate-700', !active);
+                    });
+                    renderQuotes();
+                });
+            });
+
+            searchInp.addEventListener('input', renderQuotes);
+            document.getElementById('btn-refresh-quotes').addEventListener('click', loadQuotes);
+            document.getElementById('btn-manual-quote').addEventListener('click', () => manModal.classList.add('open'));
+            ['aq-pub-close', 'aq-pub-cancel'].forEach(id => document.getElementById(id).addEventListener('click', () => pubModal.classList.remove('open')));
+            ['aq-man-close', 'aq-man-cancel'].forEach(id => document.getElementById(id).addEventListener('click', () => manModal.classList.remove('open')));
+            pubModal.addEventListener('click', () => pubModal.classList.remove('open'));
+            manModal.addEventListener('click', () => manModal.classList.remove('open'));
+
+            window.addEventListener('delawQuotesUpdated', () => loadQuotes());
+            window.addEventListener('storage', (e) => {
+                if (e.key === 'delaw_service_quotes_v1') loadQuotes();
+                if (e.key === 'delaw_direct_intake_local_v1' || e.key === 'delaw_service_quotation_local_v1') loadIntakeSubmissions();
+            });
+            if (window.HFHSupabase && window.HFHSupabase.isConfigured()) {
+                window.HFHSupabase.subscribeQuoteChanges(() => loadQuotes()).catch(() => {});
+            }
+
+            // Direct Intake & Service Quotation Submissions Loader
+            let intakeFilter = 'all';
+            let intakeItems = [];
+            const intakeListEl = document.getElementById('aq-intake-list');
+
+            function readLocalFallback(key, formType) {
+                try {
+                    const arr = JSON.parse(localStorage.getItem(key) || '[]');
+                    return Array.isArray(arr) ? arr.map(r => ({ ...r, _formType: formType })) : [];
+                } catch (_) {
+                    return [];
+                }
+            }
+
+            async function loadIntakeSubmissions() {
+                let serverIntake = [];
+                let serverService = [];
+                try {
+                    const headers = {};
+                    if (window.HFHSupabase && typeof window.HFHSupabase.getSession === 'function') {
+                        const sess = await window.HFHSupabase.getSession().catch(() => null);
+                        if (sess && sess.access_token) headers.Authorization = `Bearer ${sess.access_token}`;
+                    }
+                    const res = await fetch('/.netlify/functions/intake-quote-submit?type=all', { headers });
+                    const data = await res.json().catch(() => null);
+                    if (res.ok && data && data.ok) {
+                        serverIntake = (data.directIntake || []).map(r => ({ ...r, _formType: 'direct_intake' }));
+                        serverService = (data.serviceQuotations || []).map(r => ({ ...r, _formType: 'service_quotation' }));
+                    }
+                } catch (_) {}
+
+                const localIntake = readLocalFallback('delaw_direct_intake_local_v1', 'direct_intake');
+                const localService = readLocalFallback('delaw_service_quotation_local_v1', 'service_quotation');
+                const merged = new Map();
+                [...localIntake, ...localService, ...serverIntake, ...serverService].forEach(item => {
+                    if (item && item.request_code) merged.set(item.request_code, item);
+                });
+                intakeItems = Array.from(merged.values()).sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+                renderIntakeSubmissions();
+            }
+
+            function renderIntakeSubmissions() {
+                if (!intakeListEl) return;
+                const filtered = intakeItems.filter(item => intakeFilter === 'all' || item._formType === intakeFilter);
+                if (!filtered.length) {
+                    intakeListEl.innerHTML = '<div class="text-xs text-slate-500 py-6 text-center">No Direct Intake or Service / Quotation submissions logged yet.</div>';
+                    return;
+                }
+                intakeListEl.innerHTML = filtered.map(item => {
+                    const isIntake = item._formType === 'direct_intake';
+                    const typeBadge = isIntake
+                        ? '<span class="px-2 py-0.5 rounded bg-amber-100 text-amber-900 text-[10px] font-black uppercase">Direct Intake</span>'
+                        : '<span class="px-2 py-0.5 rounded bg-sky-100 text-sky-900 text-[10px] font-black uppercase">Service / Quotation</span>';
+                    const emailBadge = item.email_status === 'sent'
+                        ? '<span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 text-[10px] font-bold">Email Sent</span>'
+                        : `<span class="px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-bold">Email: ${esc(item.email_status || 'queued')}</span>`;
+                    const scope = isIntake ? item.equipment_type : item.service_division;
+                    const notes = isIntake ? item.fault_notes : item.request_details;
+                    const waPhone = formatWaPhone(item.customer_phone);
+                    const waReply = `https://wa.me/${waPhone}?text=${encodeURIComponent(`Hello ${item.customer_name}, regarding your DE LAW request (${item.request_code}) for ${scope}:`)}`;
+                    const createdLabel = new Date(item.created_at).toLocaleString('en-NG', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+
+                    return `
+                        <article class="rounded-xl border border-slate-200 p-4 bg-slate-50/70 space-y-2.5 text-xs">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-mono font-black text-[#10243A] bg-white border border-slate-200 px-2 py-0.5 rounded">${esc(item.request_code)}</span>
+                                    ${typeBadge}
+                                    ${emailBadge}
+                                    <span class="text-slate-500">${esc(createdLabel)}</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    ${item.id ? `
+                                        <select data-intake-status="${esc(item.id)}" data-intake-type="${esc(item._formType)}" class="px-2.5 py-1 rounded-lg border border-slate-300 bg-white font-bold text-[#10243A] text-[11px]">
+                                            ${['new', 'contacted', 'quoted', 'scheduled', 'closed'].map(st => `<option value="${st}" ${item.status === st ? 'selected' : ''}>${st.toUpperCase()}</option>`).join('')}
+                                        </select>
+                                    ` : `<span class="px-2 py-0.5 rounded bg-slate-200 text-slate-700 font-bold text-[10px] uppercase">${esc(item.status || 'new')}</span>`}
+                                    <a href="${esc(waReply)}" target="_blank" rel="noopener noreferrer" class="px-3 py-1 rounded-lg bg-[#1E7E48] hover:bg-[#166539] text-white font-bold inline-flex items-center gap-1 no-underline">
+                                        <i class="fab fa-whatsapp"></i> WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-1 md:grid-cols-12 gap-2">
+                                <div class="md:col-span-4 space-y-0.5">
+                                    <div class="font-extrabold text-[#10243A]">${esc(item.customer_name)} &bull; ${esc(item.customer_phone)}</div>
+                                    ${item.customer_email ? `<div class="text-slate-600">${esc(item.customer_email)}</div>` : ''}
+                                    ${item.site_location ? `<div class="text-slate-500"><i class="fas fa-map-marker-alt text-[#F28C28] mr-1"></i>${esc(item.site_location)}</div>` : ''}
+                                </div>
+                                <div class="md:col-span-8 bg-white border border-slate-200 rounded-lg p-2.5 space-y-1">
+                                    <div class="font-bold text-[#F28C28]">${esc(scope)}</div>
+                                    <div class="text-slate-700">${esc(notes)}</div>
+                                </div>
+                            </div>
+                        </article>
+                    `;
+                }).join('');
+            }
+
+            document.querySelectorAll('.aq-intake-tab').forEach(tab => {
+                tab.addEventListener('click', () => {
+                    intakeFilter = tab.getAttribute('data-intake-tab') || 'all';
+                    document.querySelectorAll('.aq-intake-tab').forEach(t => {
+                        const active = t === tab;
+                        t.classList.toggle('bg-[#10243A]', active);
+                        t.classList.toggle('text-white', active);
+                        t.classList.toggle('bg-slate-100', !active);
+                        t.classList.toggle('text-slate-700', !active);
+                    });
+                    renderIntakeSubmissions();
+                });
+            });
+
+            intakeListEl?.addEventListener('change', async (e) => {
+                const sel = e.target.closest('[data-intake-status]');
+                if (!sel) return;
+                const id = sel.getAttribute('data-intake-status');
+                const formType = sel.getAttribute('data-intake-type');
+                const status = sel.value;
+                try {
+                    const headers = { 'Content-Type': 'application/json' };
+                    if (window.HFHSupabase && typeof window.HFHSupabase.getSession === 'function') {
+                        const sess = await window.HFHSupabase.getSession().catch(() => null);
+                        if (sess && sess.access_token) headers.Authorization = `Bearer ${sess.access_token}`;
+                    }
+                    const res = await fetch('/.netlify/functions/intake-quote-submit', {
+                        method: 'PATCH',
+                        headers,
+                        body: JSON.stringify({ id, formType, status })
+                    });
+                    if (res.ok) {
+                        showToast(`Request updated to ${status.toUpperCase()}.`);
+                        await loadIntakeSubmissions();
+                    }
+                } catch (_) {}
+            });
+
+            await loadQuotes();
+            await loadIntakeSubmissions();
+        });
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "publishingOrganization": "DE LAW Electrical & Rewinding Engineering Services",
+  "lastReviewed": "2026-12-13",
+  "verificationStandard": "Every engineering guide, service description, and AI Mentor directive is reviewed against active workshop practices in Owode Ijako, Sango Ota before publication.",
+  "pricingTransparencyPolicy": "Product and service prices are not hardcoded statically due to raw copper, cable, and solar market inflation. Clients receive live official quotations via WhatsApp (08167404788) and review/accept them in the Pending Quotation Window prior to checkout.",
+  "policyLinks": {
+    "privacy": "/privacy-policy.html",
+    "refundAndWarranty": "/refund-policy.html",
+    "dispatchAndShipping": "/shipping-policy.html",
+    "cookiePolicy": "/cookie-policy.html",
+    "termsAndLicensing": "/terms-and-licensing.html"
+  }
+}

@@ -1,0 +1,394 @@
+
+                    /* Scoped Styles for the Homepage Clinical Promo Redesign */
+                    .clinical-promo-suite {
+                        background: #f8fafc;
+                        position: relative;
+                        overflow: hidden;
+                    }
+                    .featured-chair-card {
+                        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+                        border-radius: 24px;
+                        padding: 40px;
+                        border: 1px solid #334155;
+                        color: #fff;
+                        position: relative;
+                        overflow: hidden;
+                        height: 100%;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.15);
+                        transition: all 0.4s ease;
+                    }
+                    .featured-chair-card:hover {
+                        transform: translateY(-5px);
+                        box-shadow: 0 30px 60px rgba(16, 185, 129, 0.25);
+                        border-color: rgba(16, 185, 129, 0.4);
+                    }
+                    .chair-glow-effect {
+                        position: absolute;
+                        top: -100px;
+                        right: -100px;
+                        width: 300px;
+                        height: 300px;
+                        background: radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, transparent 70%);
+                        pointer-events: none;
+                    }
+                    .featured-chair-card h3 {
+                        font-family: 'Outfit', sans-serif;
+                        font-weight: 900;
+                        color: #fff;
+                        font-size: 38px;
+                        line-height: 1.1;
+                        margin: 15px 0;
+                    }
+                    .featured-chair-card p {
+                        font-size: 16px;
+                        color: #94a3b8;
+                        margin-bottom: 25px;
+                    }
+                    .float-img {
+                        animation: floatChair 6s ease-in-out infinite;
+                        max-height: 280px;
+                        object-fit: contain;
+                        filter: drop-shadow(0 20px 30px rgba(0,0,0,0.35));
+                    }
+                    @keyframes floatChair {
+                        0%, 100% { transform: translateY(0); }
+                        50% { transform: translateY(-12px); }
+                    }
+                    
+                    /* Products Grid */
+                    .clinical-grid {
+                        display: grid;
+                        grid-template-columns: repeat(3, 1fr);
+                        gap: 20px;
+                        height: 100%;
+                    }
+                    @media (max-width: 1200px) {
+                        .clinical-grid {
+                            grid-template-columns: repeat(2, 1fr);
+                        }
+                    }
+                    @media (max-width: 576px) {
+                        .clinical-grid {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+                    
+                    /* Product Card Glassmorphism */
+                    .clinical-product-card {
+                        background: rgba(255, 255, 255, 0.85);
+                        backdrop-filter: blur(12px);
+                        border: 1px solid rgba(226, 232, 240, 0.8);
+                        border-radius: 20px;
+                        padding: 20px;
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+                        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.03);
+                        position: relative;
+                        overflow: hidden;
+                    }
+                    .clinical-product-card:hover {
+                        transform: translateY(-6px);
+                        background: #ffffff;
+                        box-shadow: 0 20px 35px rgba(16, 185, 129, 0.12);
+                        border-color: rgba(16, 185, 129, 0.3);
+                    }
+                    .clinical-product-card .img-wrap {
+                        height: 120px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        margin-bottom: 15px;
+                        position: relative;
+                    }
+                    .clinical-product-card img {
+                        max-height: 100%;
+                        max-width: 100%;
+                        object-fit: contain;
+                        transition: transform 0.4s ease;
+                    }
+                    .clinical-product-card:hover img {
+                        transform: scale(1.08) rotate(2deg);
+                    }
+                    .clinical-product-card .category-badge {
+                        font-size: 8px;
+                        font-weight: 800;
+                        text-transform: uppercase;
+                        letter-spacing: 1.5px;
+                        color: #10b981;
+                        margin-bottom: 6px;
+                        display: inline-block;
+                    }
+                    .clinical-product-card h4 {
+                        font-size: 15px;
+                        font-weight: 800;
+                        color: #0f172a;
+                        margin: 0 0 6px;
+                        line-height: 1.3;
+                        display: -webkit-box;
+                        -webkit-line-clamp: 2;
+                        -webkit-box-orient: vertical;
+                        overflow: hidden;
+                        height: 40px;
+                    }
+                    .clinical-product-card .desc {
+                        font-size: 11px;
+                        color: #64748b;
+                        line-height: 1.4;
+                        margin-bottom: 12px;
+                        display: -webkit-box;
+                        -webkit-line-clamp: 2;
+                        -webkit-box-orient: vertical;
+                        overflow: hidden;
+                        height: 30px;
+                    }
+                    .clinical-product-card .price-row {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        margin-top: 8px;
+                        border-top: 1px solid #f1f5f9;
+                        padding-top: 10px;
+                    }
+                    .clinical-product-card .price {
+                        font-size: 15px;
+                        font-weight: 900;
+                        color: #10b981;
+                    }
+                    .clinical-product-card .old-price {
+                        font-size: 11px;
+                        text-decoration: line-through;
+                        color: #94a3b8;
+                        margin-bottom: -2px;
+                    }
+                    
+                    /* Mini Action Buttons */
+                    .clinical-card-btn {
+                        width: 36px;
+                        height: 36px;
+                        border-radius: 50%;
+                        background: #0f172a;
+                        color: #fff;
+                        border: none;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        transition: all 0.2s ease;
+                        cursor: pointer;
+                    }
+                    .clinical-card-btn:hover {
+                        background: #10b981;
+                        color: #fff;
+                        transform: scale(1.1);
+                    }
+                    .clinical-card-link {
+                        font-size: 11px;
+                        color: #94a3b8;
+                        text-decoration: none;
+                        transition: color 0.2s ease;
+                    }
+                    .clinical-card-link:hover {
+                        color: #10b981;
+                    }
+                    
+                    /* Animated Text Effect */
+                    @keyframes pulseText {
+                        0%, 100% { text-shadow: 0 0 5px rgba(16, 185, 129, 0.1); }
+                        50% { text-shadow: 0 0 15px rgba(16, 185, 129, 0.5); }
+                    }
+                    .pulse-text-effect {
+                        animation: pulseText 3s infinite;
+                    }
+
+                    /* Scoped Styles for the Animated Clinical Synergy Banner */
+                    .promo-cure-banner {
+                        background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+                        border-radius: 24px;
+                        padding: 35px 40px;
+                        border: 1px solid #334155;
+                        display: flex;
+                        align-items: center;
+                        justify-content: space-between;
+                        position: relative;
+                        overflow: hidden;
+                        box-shadow: 0 20px 40px rgba(15, 23, 42, 0.2);
+                        gap: 25px;
+                        margin-bottom: 30px;
+                        transition: border-color 0.3s ease, box-shadow 0.3s ease;
+                    }
+                    .promo-cure-banner:hover {
+                        border-color: rgba(16, 185, 129, 0.4);
+                        box-shadow: 0 25px 50px rgba(16, 185, 129, 0.15);
+                    }
+                    .promo-cure-glow {
+                        position: absolute;
+                        top: -50%;
+                        left: -10%;
+                        width: 50%;
+                        height: 200%;
+                        background: radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 60%);
+                        pointer-events: none;
+                        animation: rotateGlow 20s linear infinite;
+                    }
+                    .promo-cure-body {
+                        position: relative;
+                        z-index: 2;
+                        flex: 1;
+                    }
+                    .promo-cure-badge {
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 8px;
+                        background: rgba(16, 185, 129, 0.1);
+                        border: 1px solid rgba(16, 185, 129, 0.25);
+                        color: #10b981;
+                        padding: 6px 14px;
+                        border-radius: 50px;
+                        font-size: 11px;
+                        font-weight: 800;
+                        text-transform: uppercase;
+                        letter-spacing: 1.5px;
+                        margin-bottom: 15px;
+                    }
+                    .promo-cure-dot {
+                        width: 6px;
+                        height: 6px;
+                        background-color: #10b981;
+                        border-radius: 50%;
+                        display: inline-block;
+                        box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+                        animation: pulseDot 1.5s infinite;
+                    }
+                    .promo-cure-title {
+                        font-family: 'Outfit', sans-serif;
+                        font-weight: 900;
+                        font-size: 34px;
+                        color: #fff;
+                        margin: 0;
+                        line-height: 1.25;
+                    }
+                    .promo-gradient-text {
+                        background: linear-gradient(to right, #10b981, #34d399, #6ee7b7);
+                        -webkit-background-clip: text;
+                        -webkit-text-fill-color: transparent;
+                        display: inline-block;
+                        min-width: 250px;
+                        text-align: left;
+                        position: relative;
+                        padding-right: 5px;
+                        border-right: 3px solid #10b981;
+                        animation: blinkCursor 0.75s step-end infinite;
+                    }
+                    .promo-cure-lead {
+                        color: #94a3b8;
+                        font-size: 15px;
+                        margin: 10px 0 0 0;
+                        max-width: 650px;
+                        line-height: 1.5;
+                    }
+                    .promo-cure-actions {
+                        position: relative;
+                        z-index: 2;
+                    }
+                    .promo-cure-btn {
+                        background: #10b981;
+                        color: #fff;
+                        padding: 14px 28px;
+                        border-radius: 12px;
+                        font-weight: 700;
+                        text-decoration: none;
+                        display: inline-flex;
+                        align-items: center;
+                        gap: 10px;
+                        transition: all 0.3s ease;
+                        font-size: 14px;
+                        white-space: nowrap;
+                    }
+                    .promo-cure-btn:hover {
+                        background: #059669;
+                        color: #fff;
+                        transform: translateY(-2px);
+                        box-shadow: 0 10px 20px rgba(16, 185, 129, 0.3);
+                    }
+                    @keyframes rotateGlow {
+                        0% { transform: rotate(0deg); }
+                        100% { transform: rotate(360deg); }
+                    }
+                    @keyframes pulseDot {
+                        0% {
+                            transform: scale(0.95);
+                            box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
+                        }
+                        70% {
+                            transform: scale(1);
+                            box-shadow: 0 0 0 6px rgba(16, 185, 129, 0);
+                        }
+                        100% {
+                            transform: scale(0.95);
+                            box-shadow: 0 0 0 0 rgba(16, 185, 129, 0);
+                        }
+                    }
+                    @keyframes blinkCursor {
+                        from, to { border-color: transparent }
+                        50% { border-color: #10b981; }
+                    }
+                    @media (max-width: 991px) {
+                        .promo-cure-banner {
+                            flex-direction: column;
+                            align-items: flex-start;
+                            padding: 30px;
+                        }
+                        .promo-cure-actions {
+                            width: 100%;
+                            margin-top: 10px;
+                        }
+                        .promo-cure-btn {
+                            width: 100%;
+                            justify-content: center;
+                        }
+                        .promo-gradient-text {
+                            min-width: unset;
+                        }
+                    }
+                    @keyframes fadeInOutCures {
+                        0%, 100% { opacity: 0.25; }
+                        50% { opacity: 1; }
+                    }
+                    .fade-in-out-cures {
+                        animation: fadeInOutCures 3s infinite ease-in-out;
+                        display: inline;
+                    }
+                    /* Did You Know Section */
+    .did-you-know-section {
+        background: linear-gradient(135deg, #1f8842, #99a0ac);
+        border-radius: 20px;
+        padding: 30px 20px;
+        margin: 30px 0;
+        color: #fff;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(16, 185, 129, 0.15);
+    }
+    .did-you-know-text {
+    font-size: 1.3rem;
+    font-weight: 700;
+    animation: fadeFact 8s infinite ease-in-out;
+    opacity: 0;
+}
+    .did-you-know-text span {
+        display: green;
+    }
+    .did-you-know-text span.active {
+        display: inline;
+    }
+    @keyframes fadeFact {
+    0% { opacity: 0; }
+    12.5% { opacity: 1; }
+    87.5% { opacity: 1; }
+    100% { opacity: 0; }
+}

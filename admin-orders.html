@@ -1,0 +1,1515 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10243A">
+    <title>Job Orders, Quotes &amp; Receipts Admin | DE LAW Electrical &amp; Rewinding Engineering Services</title>
+    <meta name="description" content="Admin service job tracking, client notification, and Quote/Invoice/Receipt printing console for DE LAW Electrical & Rewinding Engineering Services.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/currency-switch-btn.css">
+    <style>
+        body { font-family: 'Public Sans', system-ui, sans-serif; background: #F4F6F8; color: #10243A; overflow-x: hidden; }
+        .font-editorial, h1, h2, h3 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; }
+        .active-currency { background: #ffffff !important; color: #F28C28 !important; box-shadow: 0 1px 4px rgba(0,0,0,0.1); font-weight: 900 !important; }
+        .adm-modal-backdrop {
+            position: fixed; inset: 0; z-index: 10040;
+            background: rgba(11, 13, 18, 0.72);
+            backdrop-filter: blur(6px);
+            display: none; align-items: center; justify-content: center;
+            padding: 16px; overflow-y: auto;
+        }
+        .adm-modal-backdrop.open { display: flex; }
+        .adm-toast {
+            position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 10090;
+            transform: translateY(150%); transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .adm-toast.show { transform: translateY(0); }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="antialiased min-h-screen flex flex-col">
+
+    <!-- ======= TOP BAR ======= -->
+    <div class="bg-[#10243A] text-slate-300 text-[11px] font-semibold border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-[#F28C28]"><i class="fas fa-shield-alt"></i><span>DE LAW Engineering Operations Desk</span></span>
+                <a href="tel:+2348167404788" class="hover:text-[#F28C28] text-white"><i class="fas fa-phone-alt text-[#F28C28] mr-1 text-[10px]"></i>08167404788</a>
+                <a href="mailto:delawjoseph0@gmail.com" class="hover:text-[#F28C28] text-white"><i class="fas fa-envelope text-[#F28C28] mr-1 text-[10px]"></i>delawjoseph0@gmail.com</a>
+            </div>
+            <div class="flex items-center gap-3">
+                <a href="order-tracking.html" class="text-[#F28C28] hover:text-amber-200 font-bold underline">Public Job Tracker</a>
+                <div class="flex items-center gap-1 bg-white/10 p-0.5 rounded-full border border-white/10">
+                    <button type="button" data-currency-set="NGN" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#8358;</button>
+                    <button type="button" data-currency-set="USD" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">$</button>
+                    <button type="button" data-currency-set="PI" class="currency-switch-btn w-7 h-7 rounded-full text-[10px] font-bold transition">&#960;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= STICKY HEADER ======= -->
+    <header class="bg-white/95 backdrop-blur-xl border-b border-slate-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 md:px-8 py-3.5 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <button id="mobile-menu-btn" type="button" class="lg:hidden w-10 h-10 rounded-xl bg-slate-100 text-[#10243A] flex items-center justify-center" aria-label="Open menu"><i class="fas fa-bars"></i></button>
+                <a href="index.html" class="flex items-center gap-3 no-underline">
+                    <img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Electrical &amp; Rewinding Engineering Services" class="h-11 w-auto max-w-[115px] object-contain rounded-lg border border-slate-200 bg-white p-0.5">
+                    <div class="leading-tight">
+                        <div class="font-editorial text-base md:text-lg font-extrabold text-[#10243A]">DE LAW ENGINEERING</div>
+                        <div class="text-[9px] font-extrabold uppercase tracking-[0.22em] text-[#F28C28]">Job Orders &amp; Invoices</div>
+                    </div>
+                </a>
+            </div>
+
+            <nav class="hidden lg:flex items-center gap-5 text-[11px] font-extrabold uppercase tracking-[0.12em] text-slate-600">
+                <a href="index.html" class="hover:text-[#F28C28] transition">Home</a>
+                <a href="shop.html" class="hover:text-[#F28C28] transition">Services</a>
+                <a href="admin/index.html" class="hover:text-[#F28C28] transition">Admin Hub</a>
+                <a href="admin-quotes.html" class="text-emerald-700 hover:text-[#F28C28] transition">Quote Desk</a>
+                <a href="admin/media-management.html" class="hover:text-[#F28C28] transition">Media Studio</a>
+                <a href="admin-orders.html" class="text-[#10243A] border-b-2 border-[#F28C28] pb-1">Job Orders</a>
+                <a href="order-tracking.html" class="hover:text-[#F28C28] transition">Job Tracker</a>
+                <a href="account.html" class="hover:text-[#F28C28] transition">Client Portal</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <button type="button" id="btn-open-new-order" class="px-4 py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-[10px] font-extrabold uppercase tracking-wider transition inline-flex items-center gap-1.5">
+                    <i class="fas fa-plus"></i><span>New Job / Quote</span>
+                </button>
+                <a href="order-tracking.html" class="hidden sm:inline-flex px-4 py-2.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-[#10243A] text-[10px] font-extrabold uppercase tracking-wider transition items-center gap-1.5">
+                    <i class="fas fa-route"></i><span>Live Tracker</span>
+                </a>
+            </div>
+        </div>
+        <div id="mobile-nav-drawer" class="hidden lg:hidden px-4 pb-4 pt-2 border-t border-slate-200 grid grid-cols-2 gap-2 text-xs font-extrabold uppercase">
+            <a href="index.html" class="px-3 py-2 rounded-xl bg-slate-100">Home</a>
+            <a href="shop.html" class="px-3 py-2 rounded-xl bg-slate-100">Services</a>
+            <a href="admin/index.html" class="px-3 py-2 rounded-xl bg-slate-100">Admin Hub</a>
+            <a href="admin-quotes.html" class="px-3 py-2 rounded-xl bg-emerald-50 text-emerald-900">Quote Desk</a>
+            <a href="admin-orders.html" class="px-3 py-2 rounded-xl bg-[#10243A] text-white">Job Orders</a>
+            <a href="order-tracking.html" class="px-3 py-2 rounded-xl bg-amber-50 text-[#10243A]">Job Tracker</a>
+            <a href="account.html" class="px-3 py-2 rounded-xl bg-slate-100">Client Portal</a>
+        </div>
+    </header>
+
+    <!-- ======= HERO & KPI DASHBOARD ======= -->
+    <section class="bg-[#10243A] text-white py-10 px-4 md:px-8 border-b border-white/10">
+        <div class="max-w-7xl mx-auto space-y-8">
+            <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 bg-white/10 border border-[#F28C28]/40 text-[#F28C28] px-3 py-1 rounded-md text-[10px] font-extrabold uppercase tracking-widest">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <span>Real-Time Engineering Job Tracking &amp; Dispatch</span>
+                    </div>
+                    <h1 class="font-editorial text-3xl md:text-4xl font-extrabold tracking-tight">
+                        Job Orders, <span class="text-[#F28C28]">Quotes &amp; Dispatch</span> Hub
+                    </h1>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                        Manage motor rewinding, electrical installation, solar &amp; pump repair tickets; print official DE LAW Quotations, Invoices, and Service Receipts; and send live updates to clients.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-2.5">
+                    <button type="button" id="btn-export-csv" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition inline-flex items-center gap-2">
+                        <i class="fas fa-file-csv text-emerald-400"></i><span>Export CSV</span>
+                    </button>
+                    <button type="button" id="btn-toggle-samples" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition inline-flex items-center gap-2">
+                        <i class="fas fa-vial text-[#F28C28]"></i><span id="label-toggle-samples">Manage Sample Jobs</span>
+                    </button>
+                    <button type="button" id="btn-reset-all-orders" class="px-4 py-2.5 rounded-xl bg-rose-500/20 hover:bg-rose-600 border border-rose-400/40 text-xs font-bold text-rose-200 hover:text-white transition inline-flex items-center gap-2">
+                        <i class="fas fa-trash-alt"></i><span>Reset All Job History</span>
+                    </button>
+                    <a href="#developer-commission-payments" class="px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 text-xs font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2">
+                        <i class="fas fa-percentage"></i><span>Developer Commission &amp; Payments</span>
+                    </a>
+                    <a href="#notification-audit-section" class="px-4 py-2.5 rounded-xl bg-[#F28C28] hover:bg-[#d97719] text-[#10243A] text-xs font-extrabold uppercase tracking-wider transition inline-flex items-center gap-2">
+                        <i class="fas fa-bell"></i><span>Notification Log (<span id="kpi-notif-badge">0</span>)</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- KPI Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-300">Total Jobs</div>
+                    <div id="kpi-total-orders" class="text-2xl font-extrabold text-white mt-1">0</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">Pending / Inspection</div>
+                    <div id="kpi-pending-orders" class="text-2xl font-extrabold text-[#F28C28] mt-1">0</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-indigo-300">Rewinding / Field Work</div>
+                    <div id="kpi-processing-orders" class="text-2xl font-extrabold text-indigo-300 mt-1">0</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-sky-300">In Transit / Dispatch</div>
+                    <div id="kpi-transit-orders" class="text-2xl font-extrabold text-sky-300 mt-1">0</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-emerald-300">Completed</div>
+                    <div id="kpi-delivered-orders" class="text-2xl font-extrabold text-emerald-400 mt-1">0</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-4">
+                    <div class="text-[10px] font-extrabold uppercase tracking-wider text-slate-300">Gross Value</div>
+                    <div id="kpi-revenue" class="text-xl font-extrabold text-[#F28C28] mt-1 truncate">&#8358;0</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= MAIN ADMIN WORKSPACE ======= -->
+    <main class="max-w-7xl w-full mx-auto px-4 md:px-8 py-8 flex-1 space-y-8">
+
+        <!-- Filter & Search Toolbar -->
+        <section class="bg-white rounded-3xl border border-stone-200 p-5 shadow-sm space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-3">
+                <div class="md:col-span-6 relative">
+                    <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-stone-400 text-xs"></i>
+                    <input id="admin-search-input" type="search" placeholder="Search by Job ID (#DELAW-...), client name, phone, email, service, or tracking code..." class="w-full bg-stone-50 border border-stone-200 rounded-2xl pl-10 pr-4 py-3 text-xs sm:text-sm font-semibold text-stone-900 focus:bg-white focus:outline-none focus:border-amber-600">
+                </div>
+                <div class="md:col-span-3">
+                    <select id="admin-payment-filter" class="w-full bg-stone-50 border border-stone-200 rounded-2xl px-4 py-3 text-xs font-bold text-stone-800 focus:outline-none focus:border-amber-600">
+                        <option value="all">All Payment Methods</option>
+                        <option value="BANK">Direct Bank Transfer</option>
+                        <option value="PI">Pi Network</option>
+                        <option value="CRYPTO">Crypto (USDT / BTC / ETH)</option>
+                        <option value="POD">Payment on Delivery (P.O.D)</option>
+                    </select>
+                </div>
+                <div class="md:col-span-3">
+                    <select id="admin-sort-select" class="w-full bg-stone-50 border border-stone-200 rounded-2xl px-4 py-3 text-xs font-bold text-stone-800 focus:outline-none focus:border-amber-600">
+                        <option value="newest">Sort: Newest First</option>
+                        <option value="oldest">Sort: Oldest First</option>
+                        <option value="highest">Sort: Highest Amount</option>
+                        <option value="lowest">Sort: Lowest Amount</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Status Filter Pills -->
+            <div id="admin-status-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </section>
+
+        <!-- Orders Table (Desktop) + Cards (Mobile) -->
+        <section class="bg-white rounded-3xl border border-stone-200 shadow-sm overflow-hidden">
+            <div class="px-6 py-4 border-b border-stone-100 flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <h2 class="font-editorial text-xl font-black text-stone-950">Order Queue &amp; Status Controls</h2>
+                    <p id="admin-results-count" class="text-xs text-stone-500 font-medium">Loading orders...</p>
+                </div>
+                <span class="text-[11px] font-bold text-stone-500"><i class="fas fa-sync-alt text-emerald-600 mr-1"></i>Live-synced with Checkout &amp; Customer Tracker</span>
+            </div>
+
+            <!-- Desktop Table -->
+            <div class="hidden lg:block overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-stone-50 border-b border-stone-200 text-[10px] font-black uppercase tracking-wider text-stone-500">
+                            <th class="py-3.5 px-5">Order &amp; Date</th>
+                            <th class="py-3.5 px-4">Customer &amp; Contact</th>
+                            <th class="py-3.5 px-4">Items &amp; Total</th>
+                            <th class="py-3.5 px-4">Status &amp; Optional Note</th>
+                            <th class="py-3.5 px-4">Notifications</th>
+                            <th class="py-3.5 px-5 text-right">Admin Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-orders-tbody" class="divide-y divide-stone-100 text-xs"></tbody>
+                </table>
+            </div>
+
+            <!-- Mobile / Tablet Cards -->
+            <div id="admin-orders-cards" class="lg:hidden divide-y divide-stone-100"></div>
+
+            <!-- Empty State -->
+            <div id="admin-orders-empty" class="hidden p-12 text-center space-y-3">
+                <div class="w-16 h-16 rounded-full bg-stone-100 text-stone-400 flex items-center justify-center mx-auto text-2xl">
+                    <i class="fas fa-box-open"></i>
+                </div>
+                <h3 class="font-editorial text-xl font-black text-stone-900">No Matching Orders Found</h3>
+                <p class="text-xs text-stone-500 max-w-md mx-auto">Adjust your search or status filter, create a manual order, or restore sample orders to test the tracking workflow.</p>
+                <div class="flex flex-wrap justify-center gap-2 pt-2">
+                    <button type="button" id="btn-empty-new" class="px-4 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black uppercase tracking-wider">+ Create Manual Order</button>
+                    <button type="button" id="btn-empty-samples" class="px-4 py-2.5 rounded-xl bg-amber-100 text-amber-900 text-xs font-black uppercase tracking-wider">Load Sample Orders</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop Owner Developer Commission & Payments Ledger -->
+        <section id="developer-commission-payments" class="scroll-mt-24"></section>
+
+        <!-- Notification Audit Log -->
+        <section id="notification-audit-section" class="bg-white rounded-3xl border border-stone-200 p-6 md:p-8 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-[0.22em] text-amber-700">Status Dispatch History</span>
+                    <h2 class="font-editorial text-2xl font-black text-stone-950">Sent Status Notifications Log</h2>
+                </div>
+                <button type="button" id="btn-clear-notif-log" class="px-3.5 py-2 rounded-xl bg-stone-100 hover:bg-rose-50 hover:text-rose-700 text-stone-600 text-[11px] font-black uppercase tracking-wider transition">Clear Log</button>
+            </div>
+            <div id="admin-notif-log-list" class="space-y-2.5"></div>
+        </section>
+    </main>
+
+    <!-- ======= MODAL 1: UPDATE STATUS + OPTIONAL NOTE + NOTIFY ======= -->
+    <div id="modal-status" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-status-title">
+        <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl border border-stone-200 overflow-hidden" onclick="event.stopPropagation()">
+            <div class="px-6 py-5 bg-[#10243A] text-white flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] font-extrabold uppercase tracking-widest text-[#F28C28]">Update Service Progress</span>
+                    <h3 id="modal-status-title" class="font-editorial text-xl font-extrabold mt-0.5">Update Status &amp; Note</h3>
+                </div>
+                <button type="button" data-close-modal="modal-status" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="form-status-update" class="p-6 space-y-4 max-h-[80vh] overflow-y-auto">
+                <input type="hidden" id="st-order-id">
+                <div id="st-order-summary" class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 text-xs"></div>
+
+                <div>
+                    <label for="st-status-select" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1.5">New Order Status *</label>
+                    <select id="st-status-select" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3.5 py-2.5 text-sm font-bold text-stone-900 focus:bg-white focus:outline-none focus:border-amber-600"></select>
+                </div>
+
+                <div>
+                    <div class="flex items-center justify-between mb-1.5">
+                        <label for="st-note-input" class="block text-[10px] font-black uppercase tracking-wider text-stone-500">Status Note (Optional)</label>
+                        <span class="text-[10px] text-stone-400 font-semibold">Shown on timeline &amp; notifications</span>
+                    </div>
+                    <textarea id="st-note-input" rows="3" placeholder="Optional note for client &amp; team (e.g. Motor stator rewound &amp; load-tested in Sango Ota)..." class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm font-medium text-stone-900 focus:bg-white focus:outline-none focus:border-amber-600"></textarea>
+                    <div id="st-quick-notes" class="flex flex-wrap gap-1.5 mt-2"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div>
+                        <label for="st-courier" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Technician / Dispatch (Optional)</label>
+                        <input id="st-courier" type="text" placeholder="e.g. DE LAW Field Team / Ogun Van" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="st-tracking-code" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Job / Waybill Code (Optional)</label>
+                        <input id="st-tracking-code" type="text" placeholder="e.g. DELAW-TRK-204" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="st-eta" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Est. Completion / Delivery</label>
+                        <input id="st-eta" type="text" placeholder="e.g. Today, 5 PM" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                </div>
+
+                <!-- Notification Options -->
+                <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-200 space-y-3">
+                    <label class="flex items-center gap-2.5 cursor-pointer">
+                        <input id="st-send-notify" type="checkbox" checked class="w-4 h-4 accent-amber-600 rounded">
+                        <span class="text-xs font-black text-stone-900">Send Notification of Status Update to Customer</span>
+                    </label>
+                    <div id="st-notify-channels" class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-[11px] font-bold text-stone-700 pl-6">
+                        <label class="flex items-center gap-1.5 cursor-pointer">
+                            <input type="checkbox" name="st-channel" value="in-app" checked class="accent-amber-600">
+                            <span>Portal &amp; Push Alert</span>
+                        </label>
+                        <label class="flex items-center gap-1.5 cursor-pointer">
+                            <input type="checkbox" name="st-channel" value="whatsapp" class="accent-emerald-600">
+                            <span>Open WhatsApp</span>
+                        </label>
+                        <label class="flex items-center gap-1.5 cursor-pointer">
+                            <input type="checkbox" name="st-channel" value="email" class="accent-sky-600">
+                            <span>Email Webhook</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-end gap-2 pt-2 border-t border-stone-100">
+                    <button type="button" data-close-modal="modal-status" class="px-4 py-2.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs font-black uppercase">Cancel</button>
+                    <button type="submit" id="st-submit-btn" class="px-6 py-2.5 rounded-xl bg-stone-950 hover:bg-amber-600 text-white text-xs font-black uppercase tracking-wider transition">Update Status &amp; Notify</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ======= MODAL 2: FULL EDIT ORDER / CREATE MANUAL ORDER ======= -->
+    <div id="modal-edit" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-edit-title">
+        <div class="bg-white w-full max-w-3xl rounded-3xl shadow-2xl border border-stone-200 overflow-hidden" onclick="event.stopPropagation()">
+            <div class="px-6 py-5 bg-[#0b0d12] text-white flex items-center justify-between">
+                <div>
+                    <span id="ed-mode-label" class="text-[10px] font-black uppercase tracking-widest text-amber-400">Edit Order Record</span>
+                    <h3 id="modal-edit-title" class="font-editorial text-xl font-black mt-0.5">Edit Order Details</h3>
+                </div>
+                <button type="button" data-close-modal="modal-edit" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"><i class="fas fa-times"></i></button>
+            </div>
+            <form id="form-edit-order" class="p-6 space-y-5 max-h-[82vh] overflow-y-auto">
+                <input type="hidden" id="ed-mode" value="edit">
+                <input type="hidden" id="ed-order-id">
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                    <div>
+                        <label for="ed-custom-id" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Order ID</label>
+                        <input id="ed-custom-id" type="text" class="w-full bg-stone-100 border border-stone-200 rounded-xl px-3 py-2 text-xs font-black text-stone-900">
+                    </div>
+                    <div>
+                        <label for="ed-status" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Order Status</label>
+                        <select id="ed-status" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-bold text-stone-900"></select>
+                    </div>
+                    <div>
+                        <label for="ed-payment-method" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Payment Method</label>
+                        <select id="ed-payment-method" class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3 py-2 text-xs font-bold text-stone-900">
+                            <option value="BANK">BANK (Direct Transfer)</option>
+                            <option value="PI">PI (Pi Network)</option>
+                            <option value="CRYPTO">CRYPTO (USDT / BTC / ETH)</option>
+                            <option value="POD">POD (Payment on Delivery)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
+                    <div>
+                        <label for="ed-first-name" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">First Name *</label>
+                        <input id="ed-first-name" type="text" required class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-last-name" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Last Name *</label>
+                        <input id="ed-last-name" type="text" required class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-phone" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Phone / WhatsApp *</label>
+                        <input id="ed-phone" type="tel" required placeholder="08167404788" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-email" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Email</label>
+                        <input id="ed-email" type="email" placeholder="client@example.com" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="ed-address" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Delivery Address</label>
+                        <input id="ed-address" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-city" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">City / State</label>
+                        <input id="ed-city" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                </div>
+
+                <!-- Line Items Editor -->
+                <div class="bg-stone-50 rounded-2xl border border-stone-200 p-4 space-y-3">
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <span class="text-[10px] font-black uppercase tracking-wider text-stone-600">Order Items &amp; Pricing</span>
+                        <div class="flex items-center gap-2">
+                            <select id="ed-catalog-picker" class="bg-white border border-stone-300 rounded-xl px-2.5 py-1.5 text-[11px] font-bold text-stone-800 max-w-[220px]">
+                                <option value="">+ Pick from Catalog...</option>
+                            </select>
+                            <button type="button" id="ed-add-blank-item" class="px-3 py-1.5 rounded-xl bg-stone-950 text-white text-[10px] font-black uppercase">+ Custom Item</button>
+                        </div>
+                    </div>
+                    <div id="ed-items-list" class="space-y-2"></div>
+                    <div class="pt-3 border-t border-stone-200 grid grid-cols-1 sm:grid-cols-3 gap-3 items-center text-xs">
+                        <div>
+                            <label for="ed-logistics" class="block text-[10px] font-black uppercase text-stone-500 mb-1">Delivery Fee (NGN)</label>
+                            <input id="ed-logistics" type="number" min="0" value="2500" class="w-full bg-white border border-stone-300 rounded-xl px-3 py-1.5 text-xs font-bold">
+                        </div>
+                        <div class="sm:col-span-2 flex items-center justify-end gap-6 pt-3 sm:pt-0">
+                            <div><span class="text-stone-500 font-semibold">Subtotal:</span> <strong id="ed-calc-subtotal" class="text-stone-950">&#8358;0</strong></div>
+                            <div><span class="text-stone-500 font-semibold">Grand Total:</span> <strong id="ed-calc-total" class="text-amber-700 text-base">&#8358;0</strong></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-4 gap-3">
+                    <div>
+                        <label for="ed-pay-ref" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Payment Ref</label>
+                        <input id="ed-pay-ref" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-courier" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Courier</label>
+                        <input id="ed-courier" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-tracking-code" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Tracking Code</label>
+                        <input id="ed-tracking-code" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                    <div>
+                        <label for="ed-eta" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Est. Delivery</label>
+                        <input id="ed-eta" type="text" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-semibold">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div>
+                        <label for="ed-fit-notes" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Equipment / Site Fault Notes</label>
+                        <textarea id="ed-fit-notes" rows="2" class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-medium"></textarea>
+                    </div>
+                    <div>
+                        <label for="ed-admin-note" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Admin Status Note (Optional)</label>
+                        <textarea id="ed-admin-note" rows="2" placeholder="Optional note explaining edit or status..." class="w-full bg-stone-50 border border-stone-200 rounded-xl px-3 py-2 text-xs font-medium"></textarea>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-stone-100">
+                    <label class="flex items-center gap-2 text-xs font-bold text-stone-700 cursor-pointer">
+                        <input id="ed-notify-toggle" type="checkbox" class="w-4 h-4 accent-amber-600 rounded">
+                        <span>Send status notification after saving</span>
+                    </label>
+                    <div class="flex gap-2">
+                        <button type="button" data-close-modal="modal-edit" class="px-4 py-2.5 rounded-xl bg-stone-100 text-stone-700 text-xs font-black uppercase">Cancel</button>
+                        <button type="submit" id="ed-submit-btn" class="px-6 py-2.5 rounded-xl bg-stone-950 hover:bg-amber-600 text-white text-xs font-black uppercase tracking-wider transition">Save Order Changes</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ======= MODAL 3: SEND STATUS NOTIFICATION ======= -->
+    <div id="modal-notify" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-notify-title">
+        <div class="bg-white w-full max-w-xl rounded-3xl shadow-2xl border border-stone-200 overflow-hidden" onclick="event.stopPropagation()">
+            <div class="px-6 py-5 bg-[#0b0d12] text-white flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-amber-400">Customer Dispatch Alert</span>
+                    <h3 id="modal-notify-title" class="font-editorial text-xl font-black mt-0.5">Send Status Notification</h3>
+                </div>
+                <button type="button" data-close-modal="modal-notify" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="p-6 space-y-4 max-h-[82vh] overflow-y-auto">
+                <input type="hidden" id="nf-order-id">
+                <div id="nf-order-summary" class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 text-xs"></div>
+
+                <div>
+                    <label for="nf-note-input" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Optional Note to Include</label>
+                    <textarea id="nf-note-input" rows="2" placeholder="Optional note (leave blank to use order's current note or default status summary)..." class="w-full bg-stone-50 border border-stone-300 rounded-xl px-3.5 py-2 text-xs font-medium focus:outline-none focus:border-amber-600"></textarea>
+                </div>
+
+                <div>
+                    <label for="nf-message-preview" class="block text-[10px] font-black uppercase tracking-wider text-stone-500 mb-1">Notification Message Preview (Editable)</label>
+                    <textarea id="nf-message-preview" rows="6" class="w-full bg-stone-950 text-stone-100 border border-stone-800 rounded-xl p-3.5 text-xs font-mono leading-relaxed focus:outline-none focus:border-amber-500"></textarea>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                    <button type="button" id="nf-btn-push" class="py-3 px-4 rounded-xl bg-stone-950 hover:bg-amber-600 text-white text-xs font-black uppercase tracking-wider transition flex items-center justify-center gap-2">
+                        <i class="fas fa-bell"></i><span>Send Portal &amp; Push Alert</span>
+                    </button>
+                    <button type="button" id="nf-btn-whatsapp" class="py-3 px-4 rounded-xl bg-[#25D366] hover:bg-[#1ebe5b] text-white text-xs font-black uppercase tracking-wider transition flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-base"></i><span>Send via WhatsApp</span>
+                    </button>
+                    <button type="button" id="nf-btn-copy" class="py-2.5 px-4 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-900 text-xs font-black uppercase tracking-wider transition flex items-center justify-center gap-2">
+                        <i class="far fa-copy"></i><span>Copy &amp; Log SMS/DM</span>
+                    </button>
+                    <button type="button" id="nf-btn-email" class="py-2.5 px-4 rounded-xl bg-sky-50 hover:bg-sky-100 text-sky-900 border border-sky-200 text-xs font-black uppercase tracking-wider transition flex items-center justify-center gap-2">
+                        <i class="fas fa-envelope"></i><span>Send Email Alert</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= MODAL 4: ORDER TIMELINE & DETAILS ======= -->
+    <div id="modal-timeline" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-timeline-title">
+        <div class="bg-white w-full max-w-2xl rounded-3xl shadow-2xl border border-stone-200 overflow-hidden" onclick="event.stopPropagation()">
+            <div class="px-6 py-5 bg-[#0b0d12] text-white flex items-center justify-between">
+                <div>
+                    <span class="text-[10px] font-black uppercase tracking-widest text-amber-400">Audit &amp; Tracking History</span>
+                    <h3 id="modal-timeline-title" class="font-editorial text-xl font-black mt-0.5">Order Timeline</h3>
+                </div>
+                <button type="button" data-close-modal="modal-timeline" class="w-9 h-9 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="tl-body" class="p-6 space-y-5 max-h-[82vh] overflow-y-auto"></div>
+        </div>
+    </div>
+
+    <!-- ======= MODAL 5: DELETE CONFIRMATION ======= -->
+    <div id="modal-delete" class="adm-modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-delete-title">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-stone-200 overflow-hidden p-6 space-y-4" onclick="event.stopPropagation()">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 rounded-2xl bg-rose-100 text-rose-600 flex items-center justify-center text-xl shrink-0">
+                    <i class="fas fa-trash-alt"></i>
+                </div>
+                <div>
+                    <h3 id="modal-delete-title" class="font-editorial text-xl font-black text-stone-950">Delete Order?</h3>
+                    <p class="text-xs text-stone-500">This removes the order from admin, checkout history, and live tracking.</p>
+                </div>
+            </div>
+            <input type="hidden" id="del-order-id">
+            <div id="del-order-summary" class="p-3.5 rounded-2xl bg-rose-50 border border-rose-200 text-xs text-rose-950"></div>
+            <div class="flex justify-end gap-2 pt-2">
+                <button type="button" data-close-modal="modal-delete" class="px-4 py-2.5 rounded-xl bg-stone-100 text-stone-700 text-xs font-black uppercase">Cancel</button>
+                <button type="button" id="del-confirm-btn" class="px-5 py-2.5 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-xs font-black uppercase tracking-wider transition">Yes, Delete Order</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="adm-toast" class="adm-toast bg-[#10243A] text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-[#F28C28]/40 flex flex-wrap items-center gap-3 max-w-md">
+        <i class="fas fa-check-circle text-[#F28C28]"></i>
+        <span id="adm-toast-text" class="text-xs font-bold flex-1">Done</span>
+        <a id="adm-toast-link" href="#" target="_blank" rel="noopener noreferrer" class="hidden px-2.5 py-1 rounded-lg bg-[#25D366] text-white text-[10px] font-extrabold uppercase">Open WhatsApp</a>
+    </div>
+
+    <footer class="bg-[#10243A] text-slate-300 py-8 px-4 md:px-8 border-t border-white/10 text-center text-xs">
+        &copy; 2026 DE LAW Electrical &amp; Rewinding Engineering Services &bull; Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State &bull;
+        <a href="tel:+2348167404788" class="text-[#F28C28] font-bold">08167404788</a> &bull;
+        <a href="mailto:delawjoseph0@gmail.com" class="text-[#F28C28] font-bold">delawjoseph0@gmail.com</a>
+
+        <div class="max-w-7xl mx-auto mt-6 pt-4 border-t border-white/10 text-center text-[11px] text-slate-400">Website developed by <a href="jude-intellisoft.html" class="text-[#F28C28] hover:text-amber-300 font-bold underline underline-offset-4 transition">Jude IntelliSoft Limited</a></div>
+    </footer>
+
+    <!-- ======= SCRIPTS ======= -->
+    <script defer src="assets/js/products-imported.js"></script>
+    <script defer src="assets/js/products.js"></script>
+    <script defer src="assets/js/currency-manager.js"></script>
+    <script defer src="assets/js/delaw-documents.js"></script>
+    <script defer src="assets/js/kedi-notify.js"></script>
+    <script defer src="assets/js/kedi-email.js"></script>
+    <script defer src="assets/js/order-tracking-engine.js"></script>
+
+    <script>
+        (function () {
+            const state = {
+                search: '',
+                statusFilter: 'all',
+                paymentFilter: 'all',
+                sort: 'newest',
+                editItems: []
+            };
+
+            function esc(v) {
+                return String(v ?? '')
+                    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+                    .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+            }
+
+            function fmt(n) {
+                return window.HorllarxOrders ? window.HorllarxOrders.formatMoney(n) : ('\u20A6' + Math.round(Number(n) || 0).toLocaleString());
+            }
+
+            function fmtDate(iso) {
+                if (!iso) return '—';
+                const d = new Date(iso);
+                if (Number.isNaN(d.getTime())) return String(iso);
+                return d.toLocaleString([], { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+            }
+
+            let toastTimer = null;
+            function showToast(msg, waUrl) {
+                const el = document.getElementById('adm-toast');
+                const tx = document.getElementById('adm-toast-text');
+                const lnk = document.getElementById('adm-toast-link');
+                if (!el || !tx) return;
+                tx.textContent = msg;
+                if (lnk) {
+                    if (waUrl) {
+                        lnk.href = waUrl;
+                        lnk.classList.remove('hidden');
+                    } else {
+                        lnk.classList.add('hidden');
+                    }
+                }
+                el.classList.add('show');
+                clearTimeout(toastTimer);
+                toastTimer = setTimeout(() => el.classList.remove('show'), waUrl ? 6500 : 3600);
+            }
+
+            function openDocForOrder(orderId, docType) {
+                const order = window.HorllarxOrders && window.HorllarxOrders.getById(orderId);
+                if (!order || !window.DelawDocuments) return;
+                const c = order.customerDetails || {};
+                const fullName = `${c.firstName || ''} ${c.lastName || ''}`.trim() || 'Valued Client';
+                const paidStates = ['confirmed', 'tailoring', 'quality_check', 'shipped', 'out_for_delivery', 'delivered'];
+                const isPaid = paidStates.includes(order.statusKey) && order.paymentMethod !== 'POD';
+                window.DelawDocuments.openPrintModal({
+                    type: docType || 'invoice',
+                    docNumber: (docType === 'quotation' ? 'QT-' : docType === 'receipt' ? 'RCP-' : 'INV-') + order.orderId,
+                    date: order.createdAt ? new Date(order.createdAt).toLocaleDateString('en-NG', { year: 'numeric', month: 'short', day: 'numeric' }) : undefined,
+                    customer: {
+                        name: fullName,
+                        phone: c.phone || '',
+                        email: c.email || '',
+                        address: c.address || '',
+                        state: c.cityState || ''
+                    },
+                    serviceMode: order.courier || 'Workshop Service / Field Engineering Dispatch',
+                    paymentMethod: order.paymentMethod || 'BANK',
+                    equipmentSpecs: c.fitNotes || order.latestNote || '',
+                    items: (order.items || []).map(it => ({
+                        name: it.name,
+                        category: [it.size, it.color].filter(Boolean).join(' • '),
+                        qty: Number(it.qty) || 1,
+                        unitPrice: Number(it.price) || 0
+                    })),
+                    dispatchFee: Number(order.logistics) || 0,
+                    total: Number(order.grandTotal) || 0,
+                    paymentStatus: docType === 'receipt' ? 'PAID' : (isPaid ? 'PAID' : 'PENDING / PART PAYMENT')
+                });
+            }
+
+            function openModal(id) {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.classList.add('open');
+                    document.body.style.overflow = 'hidden';
+                }
+            }
+
+            function closeModal(id) {
+                const el = document.getElementById(id);
+                if (el) {
+                    el.classList.remove('open');
+                }
+                if (!document.querySelector('.adm-modal-backdrop.open')) {
+                    document.body.style.overflow = '';
+                }
+            }
+
+            function getFilteredOrders() {
+                const api = window.HorllarxOrders;
+                let list = api.findOrders(state.search);
+                if (state.statusFilter !== 'all') {
+                    list = list.filter(o => o.statusKey === state.statusFilter);
+                }
+                if (state.paymentFilter !== 'all') {
+                    list = list.filter(o => o.paymentMethod === state.paymentFilter);
+                }
+                if (state.sort === 'oldest') {
+                    list.sort((a, b) => new Date(a.createdAt) - new Date(b.createdAt));
+                } else if (state.sort === 'highest') {
+                    list.sort((a, b) => (b.grandTotal || 0) - (a.grandTotal || 0));
+                } else if (state.sort === 'lowest') {
+                    list.sort((a, b) => (a.grandTotal || 0) - (b.grandTotal || 0));
+                } else {
+                    list.sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+                }
+                return list;
+            }
+
+            function renderKpisAndPills() {
+                const api = window.HorllarxOrders;
+                const all = api.getAll();
+                const log = api.getNotificationLog();
+
+                const pending = all.filter(o => ['awaiting_confirmation', 'confirmed'].includes(o.statusKey)).length;
+                const processing = all.filter(o => ['tailoring', 'quality_check'].includes(o.statusKey)).length;
+                const transit = all.filter(o => ['shipped', 'out_for_delivery'].includes(o.statusKey)).length;
+                const delivered = all.filter(o => o.statusKey === 'delivered').length;
+                const revenue = all.filter(o => !['cancelled', 'refunded'].includes(o.statusKey))
+                    .reduce((sum, o) => sum + (Number(o.grandTotal) || 0), 0);
+
+                document.getElementById('kpi-total-orders').textContent = all.length;
+                document.getElementById('kpi-pending-orders').textContent = pending;
+                document.getElementById('kpi-processing-orders').textContent = processing;
+                document.getElementById('kpi-transit-orders').textContent = transit;
+                document.getElementById('kpi-delivered-orders').textContent = delivered;
+                document.getElementById('kpi-revenue').textContent = fmt(revenue);
+                document.getElementById('kpi-notif-badge').textContent = log.length;
+
+                const hasSamples = all.some(o => o.isDemo);
+                const sampleLbl = document.getElementById('label-toggle-samples');
+                if (sampleLbl) sampleLbl.textContent = hasSamples ? 'Clear Sample Orders' : 'Load Sample Orders';
+
+                const pillsHost = document.getElementById('admin-status-pills');
+                if (pillsHost) {
+                    const counts = { all: all.length };
+                    api.STATUS_PIPELINE.forEach(s => {
+                        counts[s.key] = all.filter(o => o.statusKey === s.key).length;
+                    });
+                    const pillDefs = [{ key: 'all', label: 'All Orders' }, ...api.STATUS_PIPELINE];
+                    pillsHost.innerHTML = pillDefs.map(p => {
+                        const active = state.statusFilter === p.key;
+                        return `<button type="button" data-filter-status="${esc(p.key)}" class="shrink-0 px-3.5 py-1.5 rounded-full text-[11px] font-black uppercase tracking-wider border transition ${active ? 'bg-stone-950 text-white border-stone-950' : 'bg-stone-50 text-stone-600 border-stone-200 hover:border-stone-400'}">
+                            ${esc(p.label)} <span class="opacity-70">(${counts[p.key] || 0})</span>
+                        </button>`;
+                    }).join('');
+
+                    pillsHost.querySelectorAll('[data-filter-status]').forEach(btn => {
+                        btn.addEventListener('click', () => {
+                            state.statusFilter = btn.getAttribute('data-filter-status') || 'all';
+                            renderAll();
+                        });
+                    });
+                }
+            }
+
+            function renderOrders() {
+                const api = window.HorllarxOrders;
+                const filtered = getFilteredOrders();
+                const tbody = document.getElementById('admin-orders-tbody');
+                const cards = document.getElementById('admin-orders-cards');
+                const empty = document.getElementById('admin-orders-empty');
+                const countEl = document.getElementById('admin-results-count');
+
+                countEl.textContent = `Showing ${filtered.length} order${filtered.length === 1 ? '' : 's'}`;
+
+                if (!filtered.length) {
+                    tbody.innerHTML = '';
+                    cards.innerHTML = '';
+                    empty.classList.remove('hidden');
+                    return;
+                }
+                empty.classList.add('hidden');
+
+                tbody.innerHTML = filtered.map(o => {
+                    const c = o.customerDetails || {};
+                    const meta = api.resolveStatusMeta(o.statusKey || o.status);
+                    const fullName = `${c.firstName || ''} ${c.lastName || ''}`.trim() || 'Client';
+                    const itemsPreview = (o.items || []).map(i => `${esc(i.name)} (${esc(i.size)}) ×${i.qty}`).join(', ');
+                    return `
+                        <tr class="hover:bg-stone-50/70 transition align-top">
+                            <td class="py-4 px-5">
+                                <div class="flex items-center gap-2">
+                                    <span class="font-black text-stone-950">#${esc(o.orderId)}</span>
+                                    ${o.isDemo ? '<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[9px] font-black uppercase">Sample</span>' : ''}
+                                    ${o.source === 'manual' ? '<span class="px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-800 text-[9px] font-black uppercase">Manual</span>' : ''}
+                                </div>
+                                <div class="text-[11px] text-stone-500 mt-1">${esc(fmtDate(o.createdAt))}</div>
+                                ${o.trackingCode ? `<div class="text-[10px] font-bold text-stone-600 mt-1"><i class="fas fa-barcode mr-1 text-amber-600"></i>${esc(o.trackingCode)}</div>` : ''}
+                            </td>
+                            <td class="py-4 px-4">
+                                <div class="font-black text-stone-900">${esc(fullName)}</div>
+                                ${c.phone ? `<a href="tel:${esc(c.phone)}" class="block text-[11px] font-bold text-amber-700 hover:underline mt-0.5">${esc(c.phone)}</a>` : ''}
+                                ${c.email ? `<div class="text-[11px] text-stone-500 truncate max-w-[180px]">${esc(c.email)}</div>` : ''}
+                                ${c.cityState ? `<div class="text-[10px] text-stone-400 mt-0.5">${esc(c.cityState)}</div>` : ''}
+                            </td>
+                            <td class="py-4 px-4 max-w-[230px]">
+                                <div class="font-black text-stone-950 text-sm">${fmt(o.grandTotal)}</div>
+                                <div class="text-[10px] font-black uppercase tracking-wider text-stone-500 mt-0.5">${esc(o.paymentMethod)} ${o.paymentReference ? '&bull; ' + esc(o.paymentReference) : ''}</div>
+                                <div class="text-[11px] text-stone-600 mt-1 line-clamp-2" title="${esc(itemsPreview)}">${itemsPreview}</div>
+                            </td>
+                            <td class="py-4 px-4 max-w-[230px]">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[10px] font-black uppercase tracking-wider ${meta.badgeClass}">
+                                    <i class="fas ${meta.icon}"></i>
+                                    <span>${esc(o.status)}</span>
+                                </span>
+                                ${o.latestNote ? `<div class="mt-1.5 text-[11px] text-stone-600 bg-stone-100 rounded-lg px-2.5 py-1.5 line-clamp-2"><i class="far fa-sticky-note text-amber-600 mr-1"></i>${esc(o.latestNote)}</div>` : '<div class="mt-1 text-[10px] text-stone-400 italic">No status note</div>'}
+                            </td>
+                            <td class="py-4 px-4">
+                                ${o.notificationCount > 0
+                                    ? `<div class="text-[11px] font-bold text-emerald-700"><i class="fas fa-check-circle mr-1"></i>Sent ${o.notificationCount}&times;</div>
+                                       <div class="text-[10px] text-stone-400 mt-0.5">${esc(fmtDate(o.lastNotifiedAt))}</div>`
+                                    : `<span class="text-[11px] font-semibold text-stone-400">Not notified</span>`
+                                }
+                            </td>
+                            <td class="py-4 px-5 text-right">
+                                <div class="inline-flex flex-wrap justify-end gap-1.5">
+                                    <button type="button" data-act="doc-receipt" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-[10px] font-black uppercase transition" title="Print Invoice / Receipt">
+                                        <i class="fas fa-file-invoice mr-1"></i>Docs
+                                    </button>
+                                    <button type="button" data-act="status" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-[10px] font-black uppercase transition" title="Update Status & Note">
+                                        <i class="fas fa-sliders-h mr-1"></i>Status
+                                    </button>
+                                    <button type="button" data-act="notify" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[10px] font-black uppercase transition" title="Send Status Notification">
+                                        <i class="fas fa-bell mr-1"></i>Notify
+                                    </button>
+                                    <button type="button" data-act="edit" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-stone-100 hover:bg-stone-200 text-stone-800 text-[10px] font-black uppercase transition" title="Edit Order">
+                                        <i class="fas fa-edit mr-1"></i>Edit
+                                    </button>
+                                    <button type="button" data-act="timeline" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-sky-50 hover:bg-sky-100 text-sky-800 text-[10px] font-black uppercase transition" title="Timeline & Tracking">
+                                        <i class="fas fa-history"></i>
+                                    </button>
+                                    <button type="button" data-act="delete" data-id="${esc(o.orderId)}" class="px-2.5 py-1.5 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-700 text-[10px] font-black uppercase transition" title="Delete Order">
+                                        <i class="fas fa-trash-alt"></i>
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    `;
+                }).join('');
+
+                cards.innerHTML = filtered.map(o => {
+                    const c = o.customerDetails || {};
+                    const meta = api.resolveStatusMeta(o.statusKey || o.status);
+                    const fullName = `${c.firstName || ''} ${c.lastName || ''}`.trim() || 'Client';
+                    return `
+                        <div class="p-5 space-y-3">
+                            <div class="flex items-start justify-between gap-3">
+                                <div>
+                                    <div class="flex items-center gap-2">
+                                        <span class="text-sm font-black text-stone-950">#${esc(o.orderId)}</span>
+                                        ${o.isDemo ? '<span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[9px] font-black uppercase">Sample</span>' : ''}
+                                    </div>
+                                    <div class="text-[11px] text-stone-500">${esc(fmtDate(o.createdAt))} &bull; ${esc(o.paymentMethod)}</div>
+                                </div>
+                                <div class="text-right">
+                                    <div class="text-base font-black text-stone-950">${fmt(o.grandTotal)}</div>
+                                    <div class="text-[10px] text-stone-500">${o.notificationCount > 0 ? `Notified ${o.notificationCount}×` : 'Not notified'}</div>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div class="text-xs">
+                                    <span class="font-black text-stone-900">${esc(fullName)}</span>
+                                    ${c.phone ? ` &bull; <a href="tel:${esc(c.phone)}" class="text-amber-700 font-bold">${esc(c.phone)}</a>` : ''}
+                                    ${c.cityState ? `<div class="text-[11px] text-stone-500">${esc(c.cityState)}</div>` : ''}
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full border text-[10px] font-black uppercase ${meta.badgeClass}">
+                                    <i class="fas ${meta.icon}"></i><span>${esc(o.status)}</span>
+                                </span>
+                            </div>
+
+                            ${o.latestNote ? `<div class="text-xs text-stone-600 bg-stone-50 border border-stone-200 rounded-xl p-2.5"><i class="far fa-sticky-note text-amber-600 mr-1.5"></i>${esc(o.latestNote)}</div>` : ''}
+
+                            <div class="grid grid-cols-3 sm:grid-cols-6 gap-2 pt-1">
+                                <button type="button" data-act="doc-receipt" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-emerald-50 text-emerald-800 text-[10px] font-black uppercase">Docs</button>
+                                <button type="button" data-act="status" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-[#10243A] text-white text-[10px] font-black uppercase">Status</button>
+                                <button type="button" data-act="notify" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-amber-100 text-amber-900 text-[10px] font-black uppercase">Notify</button>
+                                <button type="button" data-act="edit" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-stone-100 text-stone-800 text-[10px] font-black uppercase">Edit</button>
+                                <button type="button" data-act="timeline" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-sky-50 text-sky-800 text-[10px] font-black uppercase">Track</button>
+                                <button type="button" data-act="delete" data-id="${esc(o.orderId)}" class="py-2 px-2 rounded-xl bg-rose-50 text-rose-700 text-[10px] font-black uppercase">Delete</button>
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+            }
+
+            function renderNotificationLog() {
+                const log = window.HorllarxOrders.getNotificationLog();
+                const host = document.getElementById('admin-notif-log-list');
+                if (!host) return;
+                if (!log.length) {
+                    host.innerHTML = '<p class="text-xs text-stone-500 py-4">No status notifications sent yet. Update an order status or click Notify on any order.</p>';
+                    return;
+                }
+                host.innerHTML = log.slice(0, 25).map(entry => `
+                    <div class="p-3.5 rounded-2xl bg-stone-50 border border-stone-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+                        <div class="space-y-0.5 min-w-0 flex-1">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="font-black text-stone-950">#${esc(entry.orderId)}</span>
+                                <span class="font-bold text-stone-700">${esc(entry.customerName)}</span>
+                                <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-black uppercase">${esc(entry.status)}</span>
+                                <span class="text-[10px] font-bold text-stone-400">${(entry.channels || []).map(ch => esc(ch)).join(', ')}</span>
+                            </div>
+                            ${entry.note ? `<div class="text-stone-600"><i class="far fa-sticky-note text-amber-600 mr-1"></i>${esc(entry.note)}</div>` : ''}
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-[11px] text-stone-400">${esc(fmtDate(entry.timestamp))}</span>
+                            <a href="order-tracking.html?order=${encodeURIComponent(entry.orderId)}" class="px-2.5 py-1 rounded-lg bg-white border border-stone-200 text-[10px] font-black uppercase text-stone-700 hover:border-amber-500">Track</a>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            function renderAll() {
+                renderKpisAndPills();
+                renderOrders();
+                renderNotificationLog();
+            }
+
+            /* ── Open Status Modal ──────────────────── */
+            function openStatusModal(orderId) {
+                const api = window.HorllarxOrders;
+                const order = api.getById(orderId);
+                if (!order) return;
+
+                document.getElementById('st-order-id').value = order.orderId;
+                const c = order.customerDetails || {};
+                document.getElementById('st-order-summary').innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <strong class="text-stone-950">#${esc(order.orderId)}</strong> &bull;
+                            <span>${esc(c.firstName)} ${esc(c.lastName)}</span>
+                            ${c.phone ? ` &bull; <span class="text-amber-700 font-bold">${esc(c.phone)}</span>` : ''}
+                        </div>
+                        <strong class="text-stone-950">${fmt(order.grandTotal)}</strong>
+                    </div>
+                `;
+
+                const sel = document.getElementById('st-status-select');
+                sel.innerHTML = api.STATUS_PIPELINE.map(s =>
+                    `<option value="${esc(s.key)}" ${s.key === order.statusKey ? 'selected' : ''}>${esc(s.label)}</option>`
+                ).join('');
+
+                document.getElementById('st-note-input').value = '';
+                document.getElementById('st-courier').value = order.courier || '';
+                document.getElementById('st-tracking-code').value = order.trackingCode || '';
+                document.getElementById('st-eta').value = order.estimatedDelivery || '';
+                document.getElementById('st-send-notify').checked = true;
+                updateStatusSubmitText();
+
+                const qnHost = document.getElementById('st-quick-notes');
+                qnHost.innerHTML = api.QUICK_NOTES.map(n =>
+                    `<button type="button" class="px-2.5 py-1 rounded-lg bg-stone-100 hover:bg-amber-100 text-stone-700 text-[10px] font-semibold transition text-left">${esc(n)}</button>`
+                ).join('');
+                qnHost.querySelectorAll('button').forEach((b, idx) => {
+                    b.addEventListener('click', () => {
+                        document.getElementById('st-note-input').value = api.QUICK_NOTES[idx];
+                    });
+                });
+
+                openModal('modal-status');
+            }
+
+            function updateStatusSubmitText() {
+                const notifyOn = document.getElementById('st-send-notify').checked;
+                document.getElementById('st-notify-channels').style.opacity = notifyOn ? '1' : '0.4';
+                document.getElementById('st-submit-btn').textContent = notifyOn ? 'Update Status & Notify' : 'Save Status Only';
+            }
+
+            /* ── Open Edit / Create Modal ───────────── */
+            function renderEditItemsList() {
+                const host = document.getElementById('ed-items-list');
+                host.innerHTML = state.editItems.map((it, idx) => `
+                    <div class="grid grid-cols-12 gap-2 items-center bg-white p-2.5 rounded-xl border border-stone-200">
+                        <input type="text" data-item-idx="${idx}" data-field="name" value="${esc(it.name)}" placeholder="Item name" class="col-span-12 sm:col-span-4 bg-stone-50 border border-stone-200 rounded-lg px-2.5 py-1.5 text-xs font-bold">
+                        <input type="text" data-item-idx="${idx}" data-field="size" value="${esc(it.size)}" placeholder="Size" class="col-span-4 sm:col-span-2 bg-stone-50 border border-stone-200 rounded-lg px-2 py-1.5 text-xs font-semibold">
+                        <input type="text" data-item-idx="${idx}" data-field="color" value="${esc(it.color)}" placeholder="Color" class="col-span-4 sm:col-span-2 bg-stone-50 border border-stone-200 rounded-lg px-2 py-1.5 text-xs font-semibold">
+                        <input type="number" min="0" data-item-idx="${idx}" data-field="price" value="${Number(it.price) || 0}" placeholder="Price" class="col-span-5 sm:col-span-2 bg-stone-50 border border-stone-200 rounded-lg px-2 py-1.5 text-xs font-bold">
+                        <input type="number" min="1" data-item-idx="${idx}" data-field="qty" value="${Math.max(1, Number(it.qty) || 1)}" placeholder="Qty" class="col-span-4 sm:col-span-1 bg-stone-50 border border-stone-200 rounded-lg px-2 py-1.5 text-xs font-bold text-center">
+                        <button type="button" data-remove-item="${idx}" class="col-span-3 sm:col-span-1 h-8 rounded-lg bg-rose-50 hover:bg-rose-100 text-rose-600 flex items-center justify-center" title="Remove item"><i class="fas fa-times text-xs"></i></button>
+                    </div>
+                `).join('');
+
+                host.querySelectorAll('input[data-item-idx]').forEach(inp => {
+                    inp.addEventListener('input', () => {
+                        const idx = parseInt(inp.getAttribute('data-item-idx'), 10);
+                        const field = inp.getAttribute('data-field');
+                        if (!state.editItems[idx]) return;
+                        state.editItems[idx][field] = (field === 'price' || field === 'qty') ? Number(inp.value) || 0 : inp.value;
+                        recalcEditTotals();
+                    });
+                });
+                host.querySelectorAll('[data-remove-item]').forEach(btn => {
+                    btn.addEventListener('click', () => {
+                        if (state.editItems.length <= 1) {
+                            showToast('An order must have at least one item.');
+                            return;
+                        }
+                        const idx = parseInt(btn.getAttribute('data-remove-item'), 10);
+                        state.editItems.splice(idx, 1);
+                        renderEditItemsList();
+                        recalcEditTotals();
+                    });
+                });
+            }
+
+            function recalcEditTotals() {
+                const sub = state.editItems.reduce((s, it) => s + ((Number(it.price) || 0) * Math.max(1, Number(it.qty) || 1)), 0);
+                const logFee = Math.max(0, Number(document.getElementById('ed-logistics').value) || 0);
+                document.getElementById('ed-calc-subtotal').textContent = fmt(sub);
+                document.getElementById('ed-calc-total').textContent = fmt(sub + logFee);
+            }
+
+            function populateEditForm(mode, order) {
+                const api = window.HorllarxOrders;
+                document.getElementById('ed-mode').value = mode;
+                document.getElementById('ed-status').innerHTML = api.STATUS_PIPELINE.map(s =>
+                    `<option value="${esc(s.key)}">${esc(s.label)}</option>`
+                ).join('');
+
+                const picker = document.getElementById('ed-catalog-picker');
+                const prods = (typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.HORLLARX_PRODUCTS || []));
+                picker.innerHTML = '<option value="">+ Pick from Catalog...</option>' +
+                    prods.map(p => `<option value="${esc(p.id)}">${esc(p.name)} (${fmt(p.price)})</option>`).join('');
+
+                if (mode === 'create') {
+                    document.getElementById('ed-mode-label').textContent = 'New Manual / WhatsApp Order';
+                    document.getElementById('modal-edit-title').textContent = 'Create Order Record';
+                    document.getElementById('ed-submit-btn').textContent = 'Create Order';
+                    const newId = 'DELAW-' + Date.now().toString().slice(-7);
+                    document.getElementById('ed-order-id').value = '';
+                    document.getElementById('ed-custom-id').value = newId;
+                    document.getElementById('ed-custom-id').readOnly = false;
+                    document.getElementById('ed-status').value = 'confirmed';
+                    document.getElementById('ed-payment-method').value = 'BANK';
+                    document.getElementById('ed-first-name').value = '';
+                    document.getElementById('ed-last-name').value = '';
+                    document.getElementById('ed-phone').value = '';
+                    document.getElementById('ed-email').value = '';
+                    document.getElementById('ed-address').value = '';
+                    document.getElementById('ed-city').value = '';
+                    document.getElementById('ed-logistics').value = '2500';
+                    document.getElementById('ed-pay-ref').value = '';
+                    document.getElementById('ed-courier').value = '';
+                    document.getElementById('ed-tracking-code').value = '';
+                    document.getElementById('ed-eta').value = '';
+                    document.getElementById('ed-fit-notes').value = '';
+                    document.getElementById('ed-admin-note').value = '';
+                    document.getElementById('ed-notify-toggle').checked = false;
+                    const firstProd = prods[0];
+                    state.editItems = firstProd
+                        ? [{ id: firstProd.id, name: firstProd.name, size: (firstProd.sizes && firstProd.sizes[0]) || '1HP - 5HP', color: (firstProd.colors && firstProd.colors[0] && firstProd.colors[0].name) || 'Workshop Spec', price: Number(firstProd.price) || 0, qty: 1, img: firstProd.img }]
+                        : [{ id: 'custom-1', name: '3-Phase Motor Stator Rewinding', size: '5HP - 10HP', color: 'Pure Copper', price: 65000, qty: 1, img: 'public/assets/aistudio/inverter__4__1f0b6220.jpg' }];
+                } else {
+                    const c = order.customerDetails || {};
+                    document.getElementById('ed-mode-label').textContent = 'Edit Order Record';
+                    document.getElementById('modal-edit-title').textContent = `Edit Order #${order.orderId}`;
+                    document.getElementById('ed-submit-btn').textContent = 'Save Order Changes';
+                    document.getElementById('ed-order-id').value = order.orderId;
+                    document.getElementById('ed-custom-id').value = order.orderId;
+                    document.getElementById('ed-custom-id').readOnly = true;
+                    document.getElementById('ed-status').value = order.statusKey;
+                    document.getElementById('ed-payment-method').value = order.paymentMethod || 'BANK';
+                    document.getElementById('ed-first-name').value = c.firstName || '';
+                    document.getElementById('ed-last-name').value = c.lastName || '';
+                    document.getElementById('ed-phone').value = c.phone || '';
+                    document.getElementById('ed-email').value = c.email || '';
+                    document.getElementById('ed-address').value = c.address || '';
+                    document.getElementById('ed-city').value = c.cityState || '';
+                    document.getElementById('ed-logistics').value = String(order.logistics ?? 0);
+                    document.getElementById('ed-pay-ref').value = order.paymentReference || '';
+                    document.getElementById('ed-courier').value = order.courier || '';
+                    document.getElementById('ed-tracking-code').value = order.trackingCode || '';
+                    document.getElementById('ed-eta').value = order.estimatedDelivery || '';
+                    document.getElementById('ed-fit-notes').value = c.fitNotes || '';
+                    document.getElementById('ed-admin-note').value = order.latestNote || '';
+                    document.getElementById('ed-notify-toggle').checked = false;
+                    state.editItems = (order.items || []).map(i => ({ ...i }));
+                }
+
+                renderEditItemsList();
+                recalcEditTotals();
+                openModal('modal-edit');
+            }
+
+            /* ── Open Notify Modal ──────────────────── */
+            function refreshNotifyPreview() {
+                const orderId = document.getElementById('nf-order-id').value;
+                const order = window.HorllarxOrders.getById(orderId);
+                if (!order) return;
+                const note = document.getElementById('nf-note-input').value;
+                document.getElementById('nf-message-preview').value = window.HorllarxOrders.buildNotificationMessage(order, note);
+            }
+
+            function openNotifyModal(orderId) {
+                const order = window.HorllarxOrders.getById(orderId);
+                if (!order) return;
+                const c = order.customerDetails || {};
+                document.getElementById('nf-order-id').value = order.orderId;
+                document.getElementById('nf-order-summary').innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <strong class="text-stone-950">#${esc(order.orderId)}</strong> &bull;
+                            <span>${esc(c.firstName)} ${esc(c.lastName)}</span>
+                            ${c.phone ? ` &bull; <span class="text-amber-700 font-bold">${esc(c.phone)}</span>` : ''}
+                        </div>
+                        <span class="px-2 py-0.5 rounded-full bg-stone-950 text-amber-300 text-[10px] font-black uppercase">${esc(order.status)}</span>
+                    </div>
+                `;
+                document.getElementById('nf-note-input').value = order.latestNote || '';
+                refreshNotifyPreview();
+                openModal('modal-notify');
+            }
+
+            /* ── Open Timeline Modal ────────────────── */
+            function openTimelineModal(orderId) {
+                const api = window.HorllarxOrders;
+                const order = api.getById(orderId);
+                if (!order) return;
+                const c = order.customerDetails || {};
+                const hist = (order.statusHistory || []).slice().reverse();
+
+                document.getElementById('modal-timeline-title').textContent = `Order #${order.orderId} Timeline`;
+                document.getElementById('tl-body').innerHTML = `
+                    <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200 flex flex-wrap items-center justify-between gap-3 text-xs">
+                        <div>
+                            <div class="font-black text-stone-950">${esc(c.firstName)} ${esc(c.lastName)} &bull; ${esc(c.phone || 'No phone')}</div>
+                            <div class="text-stone-500 mt-0.5">${esc(c.address || '')}${c.cityState ? ', ' + esc(c.cityState) : ''}</div>
+                        </div>
+                        <div class="flex flex-wrap gap-2">
+                            <button type="button" data-tl-doc="quotation" data-tl-id="${esc(order.orderId)}" class="px-3 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-[#10243A] text-[10px] font-black uppercase">Quotation</button>
+                            <button type="button" data-tl-doc="invoice" data-tl-id="${esc(order.orderId)}" class="px-3 py-2 rounded-xl bg-[#10243A] hover:bg-[#F28C28] hover:text-[#10243A] text-white text-[10px] font-black uppercase">Invoice</button>
+                            <button type="button" data-tl-doc="receipt" data-tl-id="${esc(order.orderId)}" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-black uppercase">Receipt</button>
+                            <a href="order-tracking.html?order=${encodeURIComponent(order.orderId)}" class="px-3 py-2 rounded-xl bg-white border border-stone-200 hover:border-[#F28C28] text-[#10243A] text-[10px] font-black uppercase tracking-wider transition">
+                                Tracker &rarr;
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <h4 class="text-[11px] font-black uppercase tracking-wider text-stone-500">Status History (${hist.length})</h4>
+                        ${hist.map(h => {
+                            const hm = api.resolveStatusMeta(h.statusKey || h.status);
+                            return `
+                                <div class="p-3.5 rounded-2xl border border-stone-200 bg-white space-y-1.5 text-xs">
+                                    <div class="flex flex-wrap items-center justify-between gap-2">
+                                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full border text-[10px] font-black uppercase ${hm.badgeClass}">
+                                            <i class="fas ${hm.icon}"></i><span>${esc(h.status)}</span>
+                                        </span>
+                                        <span class="text-[11px] text-stone-400">${esc(fmtDate(h.timestamp))} &bull; by ${esc(h.updatedBy || 'Admin')}</span>
+                                    </div>
+                                    ${h.note ? `<p class="text-stone-700 font-medium">${esc(h.note)}</p>` : '<p class="text-stone-400 italic text-[11px]">No note attached</p>'}
+                                    ${h.notified ? `<div class="text-[10px] font-bold text-emerald-700"><i class="fas fa-bell mr-1"></i>Notified (${(h.channels || []).join(', ') || 'in-app'})</div>` : ''}
+                                </div>
+                            `;
+                        }).join('')}
+                    </div>
+
+                    <div class="space-y-2 pt-2 border-t border-stone-100">
+                        <h4 class="text-[11px] font-black uppercase tracking-wider text-stone-500">Items (${order.items.length})</h4>
+                        ${order.items.map(it => `
+                            <div class="flex items-center justify-between text-xs bg-stone-50 px-3 py-2 rounded-xl">
+                                <span><strong>${esc(it.name)}</strong> (${esc(it.size)}, ${esc(it.color)}) &times; ${it.qty}</span>
+                                <span class="font-black">${fmt(it.price * it.qty)}</span>
+                            </div>
+                        `).join('')}
+                        <div class="flex justify-between text-xs pt-2 font-black text-stone-950">
+                            <span>Grand Total (incl. ${fmt(order.logistics)} dispatch)</span>
+                            <span class="text-amber-700 text-sm">${fmt(order.grandTotal)}</span>
+                        </div>
+                    </div>
+                `;
+                openModal('modal-timeline');
+            }
+
+            /* ── Open Delete Modal ──────────────────── */
+            function openDeleteModal(orderId) {
+                const order = window.HorllarxOrders.getById(orderId);
+                if (!order) return;
+                const c = order.customerDetails || {};
+                document.getElementById('del-order-id').value = order.orderId;
+                document.getElementById('del-order-summary').innerHTML = `
+                    <strong>#${esc(order.orderId)}</strong> &mdash; ${esc(c.firstName)} ${esc(c.lastName)} &bull; ${fmt(order.grandTotal)} &bull; Status: <strong>${esc(order.status)}</strong>
+                `;
+                openModal('modal-delete');
+            }
+
+            /* ── Wire Up Events ─────────────────────── */
+            document.addEventListener('DOMContentLoaded', () => {
+                renderAll();
+
+                // Mobile menu
+                const menuBtn = document.getElementById('mobile-menu-btn');
+                const drawer = document.getElementById('mobile-nav-drawer');
+                if (menuBtn && drawer) {
+                    menuBtn.addEventListener('click', () => drawer.classList.toggle('hidden'));
+                }
+
+                // Filters
+                document.getElementById('admin-search-input').addEventListener('input', (e) => {
+                    state.search = e.target.value;
+                    renderOrders();
+                });
+                document.getElementById('admin-payment-filter').addEventListener('change', (e) => {
+                    state.paymentFilter = e.target.value;
+                    renderOrders();
+                });
+                document.getElementById('admin-sort-select').addEventListener('change', (e) => {
+                    state.sort = e.target.value;
+                    renderOrders();
+                });
+
+                // Delegate table/card action buttons
+                const handleActionClick = (e) => {
+                    const btn = e.target.closest('[data-act]');
+                    if (!btn) return;
+                    const act = btn.getAttribute('data-act');
+                    const id = btn.getAttribute('data-id');
+                    if (act === 'doc-receipt') openDocForOrder(id, 'invoice');
+                    else if (act === 'status') openStatusModal(id);
+                    else if (act === 'edit') {
+                        const ord = window.HorllarxOrders.getById(id);
+                        if (ord) populateEditForm('edit', ord);
+                    }
+                    else if (act === 'notify') openNotifyModal(id);
+                    else if (act === 'timeline') openTimelineModal(id);
+                    else if (act === 'delete') openDeleteModal(id);
+                };
+                document.getElementById('admin-orders-tbody').addEventListener('click', handleActionClick);
+                document.getElementById('admin-orders-cards').addEventListener('click', handleActionClick);
+                document.getElementById('tl-body').addEventListener('click', (e) => {
+                    const docBtn = e.target.closest('[data-tl-doc]');
+                    if (!docBtn) return;
+                    openDocForOrder(docBtn.getAttribute('data-tl-id'), docBtn.getAttribute('data-tl-doc'));
+                });
+
+                // Close modals
+                document.querySelectorAll('[data-close-modal]').forEach(btn => {
+                    btn.addEventListener('click', () => closeModal(btn.getAttribute('data-close-modal')));
+                });
+                document.querySelectorAll('.adm-modal-backdrop').forEach(bg => {
+                    bg.addEventListener('click', () => closeModal(bg.id));
+                });
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Escape') {
+                        document.querySelectorAll('.adm-modal-backdrop.open').forEach(m => closeModal(m.id));
+                    }
+                });
+
+                // Status Update Form
+                document.getElementById('st-send-notify').addEventListener('change', updateStatusSubmitText);
+                document.getElementById('form-status-update').addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const orderId = document.getElementById('st-order-id').value;
+                    const statusKey = document.getElementById('st-status-select').value;
+                    const note = document.getElementById('st-note-input').value.trim();
+                    const courier = document.getElementById('st-courier').value.trim();
+                    const trackingCode = document.getElementById('st-tracking-code').value.trim();
+                    const estimatedDelivery = document.getElementById('st-eta').value.trim();
+                    const notify = document.getElementById('st-send-notify').checked;
+                    const channels = Array.from(document.querySelectorAll('input[name="st-channel"]:checked')).map(c => c.value);
+
+                    const res = window.HorllarxOrders.updateStatus(orderId, {
+                        statusKey,
+                        note,
+                        courier,
+                        trackingCode,
+                        estimatedDelivery,
+                        notify,
+                        channels: channels.length ? channels : ['in-app']
+                    });
+
+                    syncOrderLifecycleToServer(orderId, statusKey);
+
+                    closeModal('modal-status');
+                    renderAll();
+
+                    if (res && res.notification) {
+                        const waUrl = (channels.includes('whatsapp') && res.notification.whatsappUrl) ? res.notification.whatsappUrl : '';
+                        showToast(`Job #${orderId} updated to "${res.order.status}" & notification logged!`, waUrl);
+                    } else if (res) {
+                        showToast(`Job #${orderId} status updated to "${res.order.status}".`);
+                    }
+                });
+
+                // Edit / Create Order Form
+                document.getElementById('btn-open-new-order').addEventListener('click', () => populateEditForm('create', null));
+                document.getElementById('btn-empty-new').addEventListener('click', () => populateEditForm('create', null));
+                document.getElementById('ed-logistics').addEventListener('input', recalcEditTotals);
+
+                document.getElementById('ed-catalog-picker').addEventListener('change', (e) => {
+                    const pid = e.target.value;
+                    if (!pid) return;
+                    const p = ((typeof window.getKediFullCatalog === 'function' ? window.getKediFullCatalog() : (window.HORLLARX_PRODUCTS || []))).find(x => x.id === pid);
+                    if (p) {
+                        state.editItems.push({
+                            id: p.id,
+                            name: p.name,
+                            size: (p.sizes && p.sizes[0]) || 'Standard',
+                            color: (p.colors && p.colors[0] && p.colors[0].name) || 'Signature',
+                            price: Number(p.price) || 0,
+                            qty: 1,
+                            img: p.img
+                        });
+                        renderEditItemsList();
+                        recalcEditTotals();
+                    }
+                    e.target.value = '';
+                });
+
+                document.getElementById('ed-add-blank-item').addEventListener('click', () => {
+                    state.editItems.push({ id: 'custom-' + Date.now(), name: '', size: 'Standard Spec', color: 'Workshop / Site', price: 0, qty: 1, img: 'public/assets/aistudio/inverter__4__1f0b6220.jpg' });
+                    renderEditItemsList();
+                    recalcEditTotals();
+                });
+
+                document.getElementById('form-edit-order').addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const mode = document.getElementById('ed-mode').value;
+                    const payload = {
+                        orderId: document.getElementById('ed-custom-id').value.trim(),
+                        statusKey: document.getElementById('ed-status').value,
+                        paymentMethod: document.getElementById('ed-payment-method').value,
+                        firstName: document.getElementById('ed-first-name').value.trim(),
+                        lastName: document.getElementById('ed-last-name').value.trim(),
+                        phone: document.getElementById('ed-phone').value.trim(),
+                        email: document.getElementById('ed-email').value.trim(),
+                        address: document.getElementById('ed-address').value.trim(),
+                        cityState: document.getElementById('ed-city').value.trim(),
+                        logistics: Number(document.getElementById('ed-logistics').value) || 0,
+                        paymentReference: document.getElementById('ed-pay-ref').value.trim(),
+                        courier: document.getElementById('ed-courier').value.trim(),
+                        trackingCode: document.getElementById('ed-tracking-code').value.trim(),
+                        estimatedDelivery: document.getElementById('ed-eta').value.trim(),
+                        fitNotes: document.getElementById('ed-fit-notes').value.trim(),
+                        note: document.getElementById('ed-admin-note').value.trim(),
+                        items: state.editItems.filter(i => String(i.name || '').trim()),
+                        notify: document.getElementById('ed-notify-toggle').checked,
+                        channels: ['in-app']
+                    };
+
+                    if (!payload.items.length) {
+                        showToast('Please enter at least one valid item name.');
+                        return;
+                    }
+
+                    try {
+                        if (mode === 'create') {
+                            const created = window.HorllarxOrders.createOrder(payload);
+                            syncOrderLifecycleToServer(created.orderId, payload.statusKey);
+                            closeModal('modal-edit');
+                            renderAll();
+                            showToast(`Order #${created.orderId} created!`);
+                        } else {
+                            const orderId = document.getElementById('ed-order-id').value;
+                            window.HorllarxOrders.editOrder(orderId, payload);
+                            syncOrderLifecycleToServer(orderId, payload.statusKey);
+                            closeModal('modal-edit');
+                            renderAll();
+                            showToast(`Order #${orderId} updated!`);
+                        }
+                    } catch (err) {
+                        showToast(err.message || 'Could not save order.');
+                    }
+                });
+
+                async function syncOrderLifecycleToServer(orderId, statusKey) {
+                    if (!window.HFHSupabase || !window.HFHSupabase.isConfigured()) return;
+                    try {
+                        const session = await window.HFHSupabase.getSession();
+                        if (!session || !session.access_token) return;
+                        const statusMap = {
+                            awaiting_confirmation: { paymentStatus: 'pending', deliveryStatus: 'Processing' },
+                            confirmed: { paymentStatus: 'paid', deliveryStatus: 'Processing' },
+                            tailoring: { paymentStatus: 'paid', deliveryStatus: 'Tailoring' },
+                            quality_check: { paymentStatus: 'paid', deliveryStatus: 'Dispatched' },
+                            shipped: { paymentStatus: 'paid', deliveryStatus: 'In Transit' },
+                            out_for_delivery: { paymentStatus: 'paid', deliveryStatus: 'In Transit' },
+                            delivered: { paymentStatus: 'paid', deliveryStatus: 'Delivered' },
+                            cancelled: { deliveryStatus: 'Cancelled' },
+                            refunded: { paymentStatus: 'refunded', deliveryStatus: 'Cancelled' }
+                        };
+                        const mapped = statusMap[statusKey] || {};
+                        if (!mapped.deliveryStatus && !mapped.paymentStatus) return;
+                        await fetch('/.netlify/functions/referral-process-order', {
+                            method: 'POST',
+                            headers: {
+                                'Content-Type': 'application/json',
+                                Authorization: `Bearer ${session.access_token}`
+                            },
+                            body: JSON.stringify({
+                                action: 'admin_order_lifecycle',
+                                orderCode: orderId,
+                                ...mapped
+                            })
+                        });
+                        if (window.DelawCommissionDashboard && typeof window.DelawCommissionDashboard.reload === 'function') {
+                            window.DelawCommissionDashboard.reload().catch(() => {});
+                        }
+                    } catch (_) {}
+                }
+
+                // Notify Modal Controls
+                document.getElementById('nf-note-input').addEventListener('input', refreshNotifyPreview);
+
+                function dispatchModalNotification(channel) {
+                    const orderId = document.getElementById('nf-order-id').value;
+                    const note = document.getElementById('nf-note-input').value.trim();
+                    const customMessage = document.getElementById('nf-message-preview').value.trim();
+                    const channels = channel === 'whatsapp' ? ['in-app', 'whatsapp'] : (channel === 'email' ? ['in-app', 'email'] : [channel]);
+                    const res = window.HorllarxOrders.sendStatusNotification(orderId, { note, customMessage, channels });
+                    renderAll();
+
+                    if (!res) return;
+                    if (channel === 'whatsapp') {
+                        if (res.whatsappUrl) {
+                            showToast(`WhatsApp notification ready & logged for #${orderId}.`, res.whatsappUrl);
+                        } else {
+                            showToast(`No valid client phone number on #${orderId}. Portal alert logged.`);
+                        }
+                    } else if (channel === 'copy') {
+                        if (navigator.clipboard) navigator.clipboard.writeText(res.fullMessage);
+                        showToast(`Status message copied to clipboard & logged for #${orderId}!`);
+                    } else if (channel === 'email') {
+                        const ord = window.HorllarxOrders.getById(orderId);
+                        if (!ord?.customerDetails?.email) {
+                            showToast(`No customer email on #${orderId}; in-app alert sent instead.`);
+                        } else {
+                            showToast(`Email & portal status notification triggered for ${ord.customerDetails.email}.`);
+                        }
+                    } else {
+                        showToast(`In-App & Customer Portal notification sent for #${orderId}!`);
+                    }
+                    closeModal('modal-notify');
+                }
+
+                document.getElementById('nf-btn-push').addEventListener('click', () => dispatchModalNotification('in-app'));
+                document.getElementById('nf-btn-whatsapp').addEventListener('click', () => dispatchModalNotification('whatsapp'));
+                document.getElementById('nf-btn-copy').addEventListener('click', () => dispatchModalNotification('copy'));
+                document.getElementById('nf-btn-email').addEventListener('click', () => dispatchModalNotification('email'));
+
+                // Delete Confirm
+                document.getElementById('del-confirm-btn').addEventListener('click', () => {
+                    const orderId = document.getElementById('del-order-id').value;
+                    if (window.HorllarxOrders.deleteOrder(orderId)) {
+                        closeModal('modal-delete');
+                        renderAll();
+                        showToast(`Order #${orderId} deleted.`);
+                    }
+                });
+
+                // Export CSV
+                document.getElementById('btn-export-csv').addEventListener('click', () => {
+                    const csv = window.HorllarxOrders.exportOrdersCsv();
+                    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+                    const url = URL.createObjectURL(blob);
+                    const a = document.createElement('a');
+                    a.href = url;
+                    a.download = `delaw-job-orders-${new Date().toISOString().slice(0, 10)}.csv`;
+                    a.click();
+                    URL.revokeObjectURL(url);
+                    showToast('Job orders exported as CSV.');
+                });
+
+                // Sample orders toggle
+                document.getElementById('btn-toggle-samples').addEventListener('click', () => {
+                    const hasSamples = window.HorllarxOrders.getAll().some(o => o.isDemo);
+                    if (hasSamples) {
+                        window.HorllarxOrders.clearSampleOrders();
+                        showToast('Sample demo jobs cleared.');
+                    } else {
+                        window.HorllarxOrders.restoreSampleOrders();
+                        showToast('Sample demo jobs loaded.');
+                    }
+                    renderAll();
+                });
+                document.getElementById('btn-empty-samples').addEventListener('click', () => {
+                    window.HorllarxOrders.restoreSampleOrders();
+                    renderAll();
+                    showToast('Sample demo jobs loaded.');
+                });
+
+                // Reset All Order History (two-click confirmation, no browser confirm dialog)
+                let confirmResetOrders = false;
+                const resetOrdersBtn = document.getElementById('btn-reset-all-orders');
+                resetOrdersBtn.addEventListener('click', () => {
+                    if (!confirmResetOrders) {
+                        confirmResetOrders = true;
+                        resetOrdersBtn.innerHTML = '<i class="fas fa-exclamation-triangle"></i><span>Click Again to Confirm Reset</span>';
+                        setTimeout(() => {
+                            confirmResetOrders = false;
+                            resetOrdersBtn.innerHTML = '<i class="fas fa-trash-alt"></i><span>Reset All Job History</span>';
+                        }, 4000);
+                        return;
+                    }
+                    confirmResetOrders = false;
+                    resetOrdersBtn.innerHTML = '<i class="fas fa-trash-alt"></i><span>Reset All Job History</span>';
+                    window.HorllarxOrders.resetAllOrders();
+                    renderAll();
+                    showToast('All job order history has been reset.');
+                });
+
+                // Clear Notification Log
+                document.getElementById('btn-clear-notif-log').addEventListener('click', () => {
+                    window.HorllarxOrders.clearNotificationLog();
+                    renderAll();
+                    showToast('Notification log cleared.');
+                });
+
+                window.addEventListener('hfhOrdersUpdated', renderAll);
+                window.addEventListener('auraCurrencyChanged', renderAll);
+            });
+        })();
+    </script>
+    <script defer src="assets/js/geo-seo-engine.js"></script>
+    <script defer src="assets/js/supabase-config.local.js"></script>
+    <script defer src="assets/js/supabase-client.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const gate = window.HFHSupabase ? await window.HFHSupabase.requireAdmin() : { ok: false, reason: 'not-configured' };
+            if (!gate.ok) {
+                const main = document.querySelector('main') || document.body;
+                main.innerHTML = '<div class="max-w-xl mx-auto my-16 bg-white rounded-3xl border border-rose-200 p-8 text-center space-y-4 shadow-sm"><h1 class="text-2xl font-black text-stone-950">Administrator Access Required</h1><p class="text-sm text-stone-600">' +
+                    (gate.reason === 'unauthenticated' ? 'Please sign in with an authorized administrator account.' : (gate.reason === 'not-configured' ? 'Supabase authentication must be configured for admin access on this site.' : 'Your account does not have administrator privileges.')) +
+                    '</p><a href="auth.html?redirect=admin-orders.html" class="inline-block px-5 py-2.5 rounded-xl bg-stone-950 text-white text-xs font-black">Sign In as Admin</a></div>';
+            }
+        });
+    </script>
+    <script defer src="assets/js/advertising-engine.js"></script>
+    <script defer src="assets/js/commission-dashboard.js"></script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+</body>
+</html>

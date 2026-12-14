@@ -1,0 +1,100 @@
+[build]
+  publish = "."
+
+[dev]
+  framework = "#static"
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, stale-while-revalidate=86400"
+
+[[headers]]
+  for = "/delaw-seo/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/categories/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/seo/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[functions."seo-notifications-cron"]
+  schedule = "0 8 * * *"
+
+# Redirect legacy partner page URL (with spaces) to clean slug
+[[redirects]]
+  from = "/partner-with-horlars%20fashion%20home.html"
+  to = "/partner-with-horlars-fashion-home.html"
+  status = 301
+  force = true
+
+# Referral registration route alias preserving query parameters (?ref=USERCODE)
+[[redirects]]
+  from = "/register"
+  to = "/auth.html?mode=signup"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/register.html"
+  to = "/auth.html?mode=signup"
+  status = 302
+  force = true
+
+# Block public access to internal/dev files when publish = "."
+[[redirects]]
+  from = "/supabase/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/scripts/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/website-reconstruction/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/assets/missing/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/prompt.txt"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/instruction to buid not prompt.txt"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/horllarx-fashion-home-ai-knowledge-system.zip"
+  to = "/404.html"
+  status = 404
+  force = true

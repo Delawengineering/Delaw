@@ -1,0 +1,20 @@
+[
+  {
+    "id": "guide-1",
+    "title": "Residential 3kVA–5kVA Hybrid Solar Sizing",
+    "summary": "Matches refrigeration, lighting, fans, TVs, and pumping loads with lithium storage and rooftop monocrystalline arrays.",
+    "pageUrl": "https://delawengineering.netlify.app/shop.html?cat=solar-inverter-systems"
+  },
+  {
+    "id": "guide-2",
+    "title": "Industrial 3-Phase Motor Rewinding Checklist",
+    "summary": "Pre-rewind rotor inspection, bearing replacement, Class-F varnish baking, and post-rewind no-load current testing.",
+    "pageUrl": "https://delawengineering.netlify.app/shop.html?cat=motor-rewinding"
+  },
+  {
+    "id": "guide-3",
+    "title": "Washing Machine & Pump Preventive Care",
+    "summary": "Dry-run float switches for surface pumps and lint/voltage stabilizer protection for automatic washers.",
+    "pageUrl": "https://delawengineering.netlify.app/shop.html?cat=water-pumps-motors"
+  }
+]

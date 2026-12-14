@@ -1,0 +1,26 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://delawengineering.netlify.app/#website",
+  "name": "DE LAW Electrical & Rewinding Engineering Services",
+  "alternateName": "DELAW Engineering Sango Ota",
+  "url": "https://delawengineering.netlify.app",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+      "@type": "EntryPoint",
+      "urlTemplate": "https://delawengineering.netlify.app/shop.html?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      { "@type": "SiteNavigationElement", "position": 1, "name": "Engineering Catalog", "url": "https://delawengineering.netlify.app/shop.html" },
+      { "@type": "SiteNavigationElement", "position": 2, "name": "Motor Rewinding Division", "url": "https://delawengineering.netlify.app/categories/motor-rewinding/" },
+      { "@type": "SiteNavigationElement", "position": 3, "name": "Solar & Hybrid Inverter Systems", "url": "https://delawengineering.netlify.app/categories/solar-inverter-systems/" },
+      { "@type": "SiteNavigationElement", "position": 4, "name": "AI Engineering Mentor", "url": "https://delawengineering.netlify.app/Ai-Ask.html" },
+      { "@type": "SiteNavigationElement", "position": 5, "name": "Contact & Workshop Map", "url": "https://delawengineering.netlify.app/contact.html" }
+    ]
+  }
+}

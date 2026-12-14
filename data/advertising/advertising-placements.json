@@ -1,0 +1,47 @@
+{
+  "placements": [
+    {
+      "id": "AD-001",
+      "name": "Storefront Below Navigation Leaderboard",
+      "unitId": "UNIT-LEADERBOARD-728",
+      "networkId": "custom",
+      "format": "Leaderboard",
+      "width": 728,
+      "height": 90,
+      "sizing": "responsive",
+      "pages": ["index.html", "shop.html"],
+      "sections": ["below-navigation"],
+      "devices": { "desktop": true, "tablet": true, "mobile": false },
+      "frequencyCap": 0,
+      "priority": 1,
+      "enabled": false,
+      "containerId": "hfh-ad-slot-001",
+      "customCss": ""
+    },
+    {
+      "id": "AD-002",
+      "name": "Catalog Between Product Cards Native",
+      "unitId": "UNIT-NATIVE-INFEED",
+      "networkId": "custom",
+      "format": "In-feed ads",
+      "width": "Auto",
+      "height": "Auto",
+      "sizing": "responsive",
+      "pages": ["shop.html", "shop-left-sidebar.html"],
+      "sections": ["between-products"],
+      "devices": { "desktop": true, "tablet": true, "mobile": true },
+      "frequencyCap": 0,
+      "priority": 2,
+      "enabled": false,
+      "containerId": "hfh-ad-slot-002",
+      "customCss": ""
+    }
+  ],
+  "codeIntegration": {
+    "head": "",
+    "bodyStart": "",
+    "bodyEnd": "",
+    "sectionOverrides": {},
+    "containerOverrides": {}
+  }
+}

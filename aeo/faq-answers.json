@@ -1,0 +1,93 @@
+{
+  "version": "1.0.0",
+  "brand": "DE LAW Electrical & Rewinding Engineering Services",
+  "domain": "https://delawengineering.netlify.app",
+  "updatedAt": "2026-12-13",
+  "globalFaqs": [
+    {
+      "question": "Where is DE LAW Electrical & Rewinding Engineering Services located?",
+      "answer": "Our main workshop is located at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, Nigeria. Our field engineers mobilize across Ekiti State, Lagos State, and Ogun State, and provide remote solar and electrical consultations worldwide.",
+      "pages": ["index.html", "home-2.html", "home-3.html", "home-4.html", "home-5.html", "contact.html", "about.html"]
+    },
+    {
+      "question": "How do I request a price quotation and pay for a service or equipment?",
+      "answer": "Because electrical component, copper wire, and solar equipment costs fluctuate with market prices, select any service or product and click Request Quote via WhatsApp (08167404788). A Pending Quotation Window remains open so once DE LAW issues your live quote, you can review and accept it to add to your cart and complete booking.",
+      "pages": ["index.html", "shop.html", "shop-single.html", "sales-funnel.html", "cart.html", "Ai-Ask.html"]
+    },
+    {
+      "question": "What electric motor rewinding services does DE LAW perform?",
+      "answer": "DE LAW performs full stripping, Class-F enamelled copper wire coil rewinding, insulating varnish curing, bearing replacement, capacitor testing, and Megger insulation testing for both single-phase and three-phase industrial motors, water pumps, and generator alternators.",
+      "pages": ["index.html", "shop.html", "categories/motor-rewinding/index.html"]
+    },
+    {
+      "question": "Does DE LAW handle solar PV, hybrid inverter, and industrial panel installations?",
+      "answer": "Yes. DELAW Solar Engineering sizes and installs rooftop solar arrays, hybrid inverters, LiFePO4 and Gel battery banks, fire suppression balls, ATS changeover switchgear, and 100A three-phase industrial motor control panels.",
+      "pages": ["index.html", "home-5.html", "shop.html", "categories/solar-inverter-systems/index.html", "categories/industrial-engineering/index.html"]
+    },
+    {
+      "question": "Can I book DE LAW for POP ceiling linear LED lighting and home appliance repairs?",
+      "answer": "Yes. We install concealed POP linear LED profiles, cove lighting, backlit TV walls, and chandeliers, and service washing machines, microwaves, baking ovens, electric/gas cookers, air fryers, fans, and voltage stabilizers.",
+      "pages": ["index.html", "home-2.html", "shop.html", "categories/architectural-pop-lighting/index.html", "categories/appliance-heating-repairs/index.html", "categories/washing-machine-service/index.html"]
+    }
+  ],
+  "divisionFaqs": {
+    "motor-rewinding": [
+      {
+        "question": "How long does 3-phase or single-phase electric motor rewinding take at DE LAW?",
+        "answer": "Single-phase motors typically complete within 24 to 48 hours after bench inspection, while 3-phase industrial motors are quoted with turnaround timelines based on horsepower (1HP to 20HP+), varnish curing, and Megger load testing."
+      },
+      {
+        "question": "What grade of copper wire and insulation does DE LAW use?",
+        "answer": "We use Class-F high-conductivity enamelled copper wire with Nomex slot insulation and oven-cured insulating varnish to handle demanding Nigerian grid and industrial heat conditions."
+      }
+    ],
+    "solar-inverter-systems": [
+      {
+        "question": "Does DE LAW offer load audits before installing solar and hybrid inverters?",
+        "answer": "Yes. Every DELAW Solar Engineering installation begins with an appliance wattage and surge load audit to size panels, MPPT charge controllers, hybrid inverters, DC breakers, surge arrestors, and LiFePO4/Gel battery banks properly."
+      }
+    ],
+    "electrical-installations": [
+      {
+        "question": "Can DE LAW rewire existing buildings and install safe ATS changeover panels?",
+        "answer": "Yes. We execute surface and concealed conduit wiring, earth pit testing, distribution boards, NEPA/generator/inverter bypass changeover panels, and fault isolation across Ogun, Lagos, and Ekiti States."
+      }
+    ],
+    "industrial-engineering": [
+      {
+        "question": "Do you service factory Motor Control Centers (MCCs) and 3-phase knife isolators?",
+        "answer": "Yes. Our industrial engineers troubleshoot and rebuild MCC panels, replace contactors, thermal overload relays, phase failure relays, and 100A 3-phase knife switches for factories, cold rooms, and mills."
+      }
+    ],
+    "architectural-pop-lighting": [
+      {
+        "question": "What lighting finishes are included in Architectural & POP LED Lighting?",
+        "answer": "We fabricate and wire aluminum LED linear channels in POP ceilings, RGB/warm/cool cove strips, backlit marble TV consoles, track lights, chandeliers, and mirror vanity backlighting."
+      }
+    ],
+    "water-pumps-motors": [
+      {
+        "question": "Why does my surface or borehole water pump hum without pumping water?",
+        "answer": "Common causes include a failed start/run capacitor, seized shaft bearings, jammed impeller, or burnt stator winding. DE LAW tests all four on our bench and repairs or rewinds the pump motor."
+      }
+    ],
+    "generator-servicing": [
+      {
+        "question": "Can DE LAW rewind generator alternators that produce no voltage?",
+        "answer": "Yes. We inspect carbon brushes, AVR modules, excitation diodes, rotor windings, and stator coils, rewinding burnt copper coils to restore stable 220V/380V output."
+      }
+    ],
+    "appliance-heating-repairs": [
+      {
+        "question": "Which domestic and commercial heating appliances do you repair?",
+        "answer": "We repair microwave ovens, baking ovens, electric & gas cookers, induction hobs, air fryers, commercial toasters, industrial & standing fans, and pressing irons."
+      }
+    ],
+    "washing-machine-service": [
+      {
+        "question": "Do you fix front-load and top-load washing machine drain and spin faults?",
+        "answer": "Yes. We replace failed drain pumps, drive belts, spin motors, door interlocks, shock dampers, and diagnose control PCB errors on site or at our Sango Ota workshop."
+      }
+    ]
+  }
+}

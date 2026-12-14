@@ -1,0 +1,525 @@
+# MASTER PROJECT PROMPT: COMPLETE WEBSITE REBRANDING – HEALTHCARE E-COMMERCE TO PREMIUM AFRICAN FASHION BOUTIQUE
+
+## PROJECT OBJECTIVE
+
+Completely transform my existing custom-built Healthcare Products Store into a modern, premium, fully responsive **Online Clothing Store and African Fashion Boutique**.
+
+This is a complete website rebranding and e-commerce transformation, not simply a homepage redesign.
+
+The new website should deliver the appearance, functionality, performance, and shopping experience of a professionally developed international fashion e-commerce brand, with a strong focus on African fashion, Nigerian clothing, traditional wear, and contemporary fashion trends.
+
+**IMPORTANT DEVELOPMENT RULES:**
+- Work directly with the existing project codebase.
+- Do not rebuild the application from scratch.
+- Preserve the existing architecture, framework, reusable components, database, authentication, APIs, integrations, and functional features wherever possible.
+- Reuse existing working components instead of creating unnecessary duplicates.
+- Inspect the complete project before making modifications.
+- Maintain backward compatibility with existing functionality.
+- Do not introduce unnecessary dependencies.
+- Test all modifications and fix errors before completion.
+
+---
+
+# 1. COMPLETE BRANDING AND UI/UX TRANSFORMATION
+
+Replace every healthcare-related visual and textual element with professional fashion boutique branding.
+
+Create a premium fashion retail experience featuring:
+
+- Elegant typography and sophisticated color combinations.
+- Professional fashion photography.
+- Premium product cards and image galleries.
+- Modern navigation and mega menus.
+- Smooth transitions and subtle animations.
+- Attractive promotional banners.
+- Consistent spacing and visual hierarchy.
+- Responsive layouts across all devices.
+- Modern shopping interactions.
+- Professional loading states, empty states, and error messages.
+
+Use a combination of contemporary international fashion retail aesthetics and modern African fashion boutique styling.
+
+Ensure that every page follows a consistent design system.
+
+# 2. CLOTHING CATEGORIES AND PRODUCT COLLECTIONS
+
+Create dedicated shopping categories for:
+
+1. T-Shirts
+2. Agbada Collections
+3. Joggers
+4. Baggy Jeans
+5. Ankara Clothing
+6. Native Clothes and Materials
+7. Senator Materials
+8. Jonkoso Materials
+9. Dansiki Clothes
+10. Vintage Clothes and Materials
+
+Each category must have:
+
+- Dedicated category landing page.
+- Professional banner and category imagery.
+- Product listings.
+- Product descriptions.
+- Pricing and discount information.
+- Available sizes.
+- Available colors.
+- Stock availability.
+- Filtering and sorting.
+- Related collections.
+- Shop Now buttons.
+
+Organize products into meaningful collections and avoid duplicate product records.
+
+# 3. MULTIPLE HOMEPAGE DESIGNS
+
+Develop and fully populate at least five distinct homepage experiences:
+
+- Home 1: Main premium fashion boutique homepage.
+- Home 2: Contemporary men's fashion.
+- Home 3: African traditional fashion and native collections.
+- Home 4: Urban streetwear and vintage fashion.
+- Home 5: Premium fashion sales and promotional homepage.
+
+Each homepage must have at least **10 meaningful, fully developed sections**.
+
+Do not simply duplicate the same homepage and change its title or banner.
+
+Each homepage should have its own:
+- Hero design.
+- Promotional messaging.
+- Featured categories.
+- Product showcases.
+- Collection highlights.
+- Customer testimonials.
+- Promotional campaigns.
+- Newsletter section.
+- Calls to action.
+- Footer integration.
+
+Suggested homepage sections include:
+
+1. Hero Banner.
+2. Welcome and Brand Introduction.
+3. Shop by Category.
+4. Featured Collections.
+5. New Arrivals.
+6. Trending Products.
+7. Best Sellers.
+8. Special Offers.
+9. African Fashion Showcase.
+10. Premium Native Wear.
+11. Customer Reviews.
+12. Brand Marquee.
+13. Why Shop With Us.
+14. Fashion Inspiration Gallery.
+15. Newsletter Subscription.
+16. Social Media Showcase.
+17. Recently Viewed Products.
+
+Use at least 10 sections on every homepage, with layouts appropriate to its particular theme.
+
+# 4. SALES FUNNEL AND CONVERSION OPTIMIZATION
+
+Create a dedicated fashion sales funnel to convert website visitors into paying customers.
+
+Include:
+
+- High-converting landing pages.
+- Promotional hero banners.
+- Limited-time offers where genuinely applicable.
+- Featured product recommendations.
+- Best-selling product showcases.
+- Discount campaigns.
+- Customer testimonials.
+- Trust indicators.
+- Clear shopping calls to action.
+- Newsletter and lead collection.
+- Abandoned-cart recovery where supported.
+- Checkout optimization.
+- Order confirmation pages.
+- Upselling and cross-selling opportunities.
+
+Create dedicated promotional landing pages for selected collections and campaigns.
+
+Ensure that all promotional claims, discounts, and countdown timers reflect genuine offers.
+
+# 5. CUSTOMER REVIEW AND TESTIMONIAL MANAGEMENT SYSTEM
+
+Build a reusable customer review system that can be integrated into all five homepages and relevant product pages.
+
+### Review functionality
+
+Each review should support:
+
+- Customer name.
+- Customer location (city/state/country, when voluntarily provided).
+- Star rating from 1 to 5.
+- Written review.
+- Product purchased, where applicable.
+- Review date.
+- Optional customer image.
+- Verified purchase indicator.
+- Review approval status.
+
+### Review display
+
+Implement:
+
+- Attractive testimonial cards.
+- Star rating displays.
+- Average customer rating.
+- Total review count.
+- Paginated customer reviews.
+- Next and Previous navigation.
+- Responsive mobile review layouts.
+- Review filtering by rating.
+- Review sorting by newest and highest rated.
+
+### Review submission
+
+Allow customers to:
+
+- Submit their names.
+- Select their ratings.
+- Write reviews.
+- Provide their location optionally.
+- Submit reviews for moderation.
+
+Implement appropriate backend/database integration using the existing project architecture.
+
+Include spam prevention, input validation, moderation, and verified-purchase checks where supported.
+
+**IMPORTANT:** Do not fabricate customer reviews, ratings, locations, or verified purchases. Any sample reviews used during development must be clearly identified as demonstration content and must not be presented as genuine testimonials.
+
+The review system must be reusable across Home 1 through Home 5 without duplicating review components or databases.
+
+# 6. RESPONSIVE SEARCH, FILTERING AND SORTING
+
+Implement a functional product search system supporting:
+
+- Product names.
+- Categories.
+- Product types.
+- Keywords.
+- Product descriptions.
+- Price ranges.
+
+Advanced filters:
+
+- Category.
+- Minimum and maximum price.
+- Size.
+- Color.
+- Availability.
+- Collection.
+
+Sorting:
+
+- Price: Low to High.
+- Price: High to Low.
+- New Arrivals.
+- Best Selling.
+- Featured.
+- Highest Rated.
+
+Ensure search results update correctly and work on desktop and mobile.
+
+# 7. PRODUCT DETAILS AND E-COMMERCE FUNCTIONALITY
+
+Every product should include:
+
+- Product name.
+- Multiple product images.
+- Detailed description.
+- Regular price.
+- Discounted price.
+- Available sizes.
+- Color variations.
+- Stock availability.
+- Quantity selector.
+- Add to Cart.
+- Buy Now.
+- Wishlist where supported.
+- Related Products.
+- Customer Reviews.
+
+Preserve and improve the existing:
+
+- Shopping cart.
+- Checkout.
+- Order management.
+- Customer accounts.
+- Payment integrations.
+- Shipping information.
+- Order confirmation.
+- Inventory management.
+
+Do not replace working payment integrations with dummy implementations.
+
+# 8. BRAND LOGO MARQUEE
+
+Add a continuously scrolling fashion brand wordmark section.
+
+Requirements:
+
+- Smooth horizontal animation.
+- Seamless looping.
+- Pause on hover.
+- Responsive sizing.
+- Attractive typography.
+
+Use legitimate brand assets and avoid implying official partnerships or affiliations that do not exist.
+
+# 9. NAVIGATION AND WEBSITE STRUCTURE
+
+Create a professional navigation system containing:
+
+- Home.
+- Shop.
+- Categories.
+- New Arrivals.
+- Collections.
+- Sales.
+- About Us.
+- Contact Us.
+
+Include:
+
+- Responsive mobile navigation.
+- Search.
+- Shopping cart.
+- Customer account.
+- Wishlist where supported.
+- Category mega menu.
+- Breadcrumb navigation.
+
+Ensure all navigation links work correctly.
+
+# 10. HORLAR SEO/GEO INFRASTRUCTURE – AUDIT, UPDATE AND EXPAND
+
+Perform a complete audit of the existing **Horlar SEO folders, scripts, files, configurations, and optimization infrastructure**.
+
+Do not replace the existing SEO system unnecessarily.
+
+First inspect and understand all existing SEO-related files, including:
+
+- SEO folders.
+- SEO scripts.
+- Metadata configurations.
+- Sitemap generators.
+- Robots.txt.
+- Structured data.
+- Schema markup.
+- Canonical URL configurations.
+- Open Graph metadata.
+- Social sharing metadata.
+- Keyword configurations.
+- Page indexing rules.
+- Search engine verification files.
+- GEO-related configurations.
+
+### Update existing SEO files
+
+Replace healthcare-related SEO content with fashion boutique keywords, descriptions, metadata, and structured data.
+
+Update all relevant pages with:
+
+- Unique SEO titles.
+- Unique meta descriptions.
+- Relevant keywords.
+- Canonical URLs.
+- Open Graph titles and descriptions.
+- Social sharing images.
+- Image alt text.
+- Proper heading structures.
+- Internal linking.
+- Breadcrumb schema.
+- Product schema.
+- Organization schema.
+- Website schema.
+- Collection/category schema where appropriate.
+- Review and rating schema only when supported by genuine visible review data.
+
+### Expand the SEO infrastructure
+
+Add additional SEO files or scripts only when necessary.
+
+Potential additions include:
+
+- Centralized SEO configuration.
+- Dynamic metadata generator.
+- Sitemap generation scripts.
+- Sitemap index where needed.
+- Robots.txt configuration.
+- Product structured-data generator.
+- Category structured-data generator.
+- Local business schema where applicable.
+- Image SEO optimization.
+- Internal linking utilities.
+- SEO audit scripts.
+- Broken-link detection.
+- Duplicate metadata detection.
+- Redirect management.
+- Search indexing validation.
+
+**CRITICAL:** Before creating any new SEO file, check whether an equivalent already exists in the Horlar SEO system.
+
+Extend or improve existing implementations instead of creating duplicate scripts, folders, configurations, or metadata generators.
+
+# 11. GEO – GENERATIVE ENGINE OPTIMIZATION
+
+Optimize the website to improve its discoverability and accurate representation across AI-powered search and answer engines.
+
+Implement appropriate:
+
+- Clear brand identity and business information.
+- Consistent business contact information.
+- Descriptive product and category content.
+- Well-structured headings and content.
+- Semantic HTML.
+- Crawlable internal links.
+- Product and organization structured data.
+- FAQ sections with useful answers.
+- About Us and Contact pages.
+- Consistent entity information.
+- Descriptive image metadata.
+- Accurate location information where provided.
+
+Ensure important website content is accessible to search engine crawlers.
+
+Do not create misleading location information, artificial authority signals, fake reviews, or unsupported business claims.
+
+# 12. SEO CONTENT AND KEYWORD TARGETING
+
+Develop keyword-focused content around relevant searches such as:
+
+- Online clothing store in Nigeria.
+- Affordable fashion boutique in Nigeria.
+- Men's clothing in Nigeria.
+- Premium Agbada collections.
+- Nigerian native wear.
+- Ankara fashion styles.
+- Senator materials.
+- African traditional clothing.
+- Vintage fashion in Nigeria.
+- Men's casual fashion.
+- Premium Nigerian fashion boutique.
+
+Create unique, useful content for category pages, product pages, collection pages, and homepage variations.
+
+Avoid keyword stuffing and duplicate descriptions.
+
+# 13. CONTACT INFORMATION
+
+Update all website contact information to display:
+
+- 09137925237
+- 08112967569
+
+Implement clickable telephone links using the appropriate tel: format.
+
+Include the contact information in:
+
+- Footer.
+- Contact Us page.
+- Relevant promotional sections.
+- Mobile contact interface.
+
+Do not invent email addresses, physical addresses, or social media accounts.
+
+# 14. PERFORMANCE AND RESPONSIVENESS
+
+Optimize the entire website for:
+
+- Desktop.
+- Laptops.
+- Tablets.
+- Android devices.
+- iPhones.
+
+Implement:
+
+- Responsive image sizing.
+- Lazy loading.
+- Appropriate image formats.
+- Image compression.
+- Efficient CSS and JavaScript.
+- Code splitting where appropriate.
+- Fast page rendering.
+- Optimized animations.
+- Accessible navigation.
+- Reduced layout shifts.
+- Mobile-first layouts.
+
+Avoid horizontal scrolling, overlapping elements, broken images, and unnecessary animations.
+
+# 15. ACCESSIBILITY AND TECHNICAL QUALITY
+
+Ensure:
+
+- Semantic HTML.
+- Accessible forms.
+- Keyboard navigation.
+- Proper image alt attributes.
+- Sufficient color contrast.
+- Accessible buttons.
+- Clear validation messages.
+- Proper loading and error states.
+- Consistent responsive behavior.
+
+Follow the conventions and coding standards of the existing project.
+
+# 16. FINAL PROJECT AUDIT AND TESTING
+
+Before declaring the project complete:
+
+1. Inspect the complete project structure.
+2. Identify all healthcare-related content and references.
+3. Audit the existing Horlar SEO infrastructure.
+4. Create a clear implementation plan.
+5. Rebrand all existing pages and components.
+6. Implement all five homepages.
+7. Ensure each homepage has at least 10 meaningful sections.
+8. Implement the reusable customer review system.
+9. Add pagination to homepage review displays.
+10. Implement the sales funnel.
+11. Improve product search and filtering.
+12. Update SEO metadata and GEO infrastructure.
+13. Check for duplicate SEO files and scripts.
+14. Verify all internal links and navigation.
+15. Test product interactions.
+16. Test cart and checkout.
+17. Verify existing integrations.
+18. Test mobile and desktop layouts.
+19. Run available build, lint, and test commands.
+20. Fix errors introduced by the modifications.
+21. Search the entire project for remaining healthcare references, including metadata, hidden text, old assets, and unused components.
+22. Verify that all newly added features are functional.
+
+Do not claim a feature is implemented unless it actually works.
+
+# FINAL DELIVERABLE
+
+Deliver a complete, professionally rebranded African fashion e-commerce platform with:
+
+- Five distinct, fully developed homepages.
+- At least 10 sections per homepage.
+- Ten dedicated clothing categories.
+- Complete product shopping experience.
+- Functional search and filtering.
+- Responsive navigation.
+- Sales funnel and conversion-focused landing pages.
+- Reusable paginated customer review system.
+- Customer review management.
+- Updated Horlar SEO infrastructure.
+- Expanded GEO optimization.
+- Structured data and sitemap management.
+- Responsive layouts.
+- Optimized performance.
+- Preserved existing working integrations.
+
+**MOST IMPORTANT:** Do not deliver a superficial redesign. Transform the entire existing application into a cohesive, production-quality fashion boutique while maintaining the integrity of the original codebase.
+
+Work systematically, inspect before modifying, reuse before rebuilding, avoid duplication, and test before completion.

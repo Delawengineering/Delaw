@@ -1,0 +1,43 @@
+# DE LAW ELECTRICAL & REWINDING ENGINEERING SERVICES
+
+> Certified electrical engineering, electric motor rewinding, architectural POP & linear LED lighting, industrial control panels, water pump servicing, generator repairs, home & commercial appliance repair, and DELAW Solar Engineering & Energy Service based in Sango Ota, Ogun State, serving Ekiti State, Lagos State, Ogun State, and remote consultations worldwide.
+
+## Contact & Location
+- Official Phone & WhatsApp: 08167404788 (+2348167404788)
+- Official Email: delawjoseph0@gmail.com
+- Workshop Address: Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, Nigeria
+- Service Coverage: Ekiti State, Lagos State, Ogun State (and remote solar/energy consultation worldwide)
+
+## Core Engineering & Service Divisions (9)
+1. Motor Rewinding & Coil Repairs — Precision copper coil rewinding, varnish baking, insulation testing, bearing replacement, and load balancing for industrial and domestic electric motors.
+2. Electrical Installations & Wiring — Safe residential, commercial, and factory surface/conduit electrical wiring, distribution board installation, earthing, NEPA bypass, and changeover switchgear.
+3. Architectural & POP LED Lighting — Custom POP ceiling linear strip lighting, concealed warm/cool cove illumination, backlit TV walls, crystal chandeliers, vanity mirrors, and under-cabinet LEDs.
+4. Industrial Electrical Engineering — Motor control center (MCC) troubleshooting, 100A 3-phase knife isolators, contactor/overload relay replacements, voltage stabilizers, and factory automation panels.
+5. Solar & Inverter Systems — Complete DELAW Solar Engineering sizing, rooftop solar panel mounting, hybrid inverter setup, LiFePO4/Gel battery banks, fire suppression balls, and energy audits.
+6. Water Pumps & Pressure Systems — Mechanical seal replacement, capacitor diagnostics, motor rewinding, and pressure switch calibration for surface pumps, borehole pumps, and compressors.
+7. Generator Repair & Servicing — Gas and petrol generator diagnostics, alternator copper rewinding, AVR voltage regulation, starter circuits, and preventive engine servicing.
+8. Appliance & Heating Repairs — Workshop and on-site repair for electric & gas cookers, microwave & baking ovens, air fryers, induction cookers, toasters, standing/ceiling fans, and electric irons.
+9. Washing Machine Maintenance — Complete troubleshooting of front-load and top-load washing machines: drain pumps, drive belts, spin motors, door locks, and control boards.
+
+## Key Pages
+- Home: /index.html
+- Alternate Layouts: /home-2.html, /home-3.html, /home-4.html, /home-5.html
+- Services & Equipment Catalog: /shop.html
+- Service Detail & Specs: /shop-single.html
+- Book Dispatch / Quote Cart: /cart.html
+- Service Booking & Checkout: /checkout.html
+- Job & Dispatch Tracking: /order-tracking.html
+- About DE LAW Engineering: /about.html
+- Contact & Workshop Map: /contact.html
+- Engineering Media & Video Showcase: /advertisements.html
+- Partner & Referral Program: /refer-and-earn.html
+
+## SEO, AEO, GEO, LLMO, AIO, E-E-A-T, SERP & CTR Endpoints
+- AEO Direct Q&A & HowTo: /aeo/faq-answers.json, /aeo/how-to-guides.json
+- GEO Service Areas & Local Entities: /geo/service-areas.json, /geo/local-entities.json
+- LLMO Profile & Entity Graph: /llmo/llm-profile.json, /llmo/entity-graph.json
+- AIO Snippets & Crawler Policy: /aio/ai-overview-snippets.json, /aio/ai-crawler-policy.json
+- E-E-A-T Credentials & Trust Policy: /eeat/credentials.json, /eeat/editorial-policy.json
+- SERP Titles & Rich Snippets: /serp/page-titles-meta.json, /serp/sitelinks-searchbox.json
+- CTR Division Meta Hooks: /ctr/meta-hooks.json
+

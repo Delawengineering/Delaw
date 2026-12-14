@@ -1,0 +1,15 @@
+{
+  "requireCookieConsentForPersonalizedAds": true,
+  "consentStorageKey": "delaw_cookie_consent_v1",
+  "gdprEnabled": true,
+  "ndpaNigeriaEnabled": true,
+  "childrensPrivacyMode": false,
+  "betterAdsStandardsEnforced": true,
+  "allowNonPersonalizedFallback": true,
+  "interstitialSettings": {
+    "minDelaySeconds": 5,
+    "requireCloseButton": true,
+    "maxPerSession": 1,
+    "allowExitInterstitial": false
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "faq-1",
+    "category": "Motor Rewinding",
+    "question": "What electric motors do DE LAW rewind and repair?",
+    "answer": "DE LAW rewinds single-phase and three-phase industrial motors, borehole and surface water pump motors, compressor motors, generator alternators, and fan coils using Class-F copper wire and varnish curing."
+  },
+  {
+    "id": "faq-2",
+    "category": "Solar & Inverters",
+    "question": "Do you install hybrid solar inverters and lithium batteries?",
+    "answer": "Yes. DELAW Solar Engineering supplies, wires, and commissions MPPT hybrid inverters, LiFePO4 lithium battery banks, DC surge protection, and rooftop solar arrays."
+  },
+  {
+    "id": "faq-3",
+    "category": "Service Area",
+    "question": "Which states do DE LAW engineers serve?",
+    "answer": "Our main workshop is at Owode Ijako, along Sango Ota Road, Kuburatu Alawa Street, Number 29A, Ogun State, with mobile engineering dispatch across Ogun State, Lagos State, Ekiti State, and remote worldwide consultation."
+  },
+  {
+    "id": "faq-4",
+    "category": "Appliances & Generators",
+    "question": "Do you repair washing machines, ovens, and generators?",
+    "answer": "Yes. We service front-load and top-load washing machines, microwave and baking ovens, electric & gas cookers, air fryers, voltage stabilizers, and gas/petrol generators."
+  },
+  {
+    "id": "faq-5",
+    "category": "Booking & Payment",
+    "question": "How can I book a service inspection or request a quotation?",
+    "answer": "Book online via shop.html, generate a PDF quotation in cart/checkout, or call/WhatsApp 08167404788. Payments are accepted via OPay/Bank Transfer (08167404788), Paystack, Pi Network, or on completion."
+  }
+]

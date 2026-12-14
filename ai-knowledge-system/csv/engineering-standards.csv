@@ -1,0 +1,5 @@
+id,name,spec,application
+mat-1,Class-F Enamelled Copper Winding Wire,"155C thermal rating, high-conductivity pure copper","Industrial 3-phase motors, pump motors & alternators"
+mat-2,Nomex & DMD Slot Insulation Paper,Dielectric thermal barrier liner,Stator core slot protection during coil rewinding
+mat-3,LiFePO4 Deep-Cycle Battery Storage,48V / 24V Lithium Iron Phosphate BMS bank,DELAW Solar hybrid inverter installations
+mat-4,"MCB, RCCB & Surge Protection Devices",DIN-rail DIN breakers + AC/DC SPD arrestors,"Residential, commercial & factory distribution boards"

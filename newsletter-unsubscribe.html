@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bulletin Preferences | DE LAW ELECTRICAL &amp; REWINDING ENGINEERING SERVICES</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" href="public/assets/aistudio/logo_4fbc1c26.jpg" type="image/jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Public+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/delaw-brand.css">
+    <link rel="sitemap" type="application/xml" title="Sitemap Index" href="/sitemap-index.xml">
+    <link rel="alternate" type="text/plain" title="LLMs.txt AI Knowledge Index" href="/llms.txt">
+</head>
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-4">
+    <div class="max-w-md w-full bg-white rounded-2xl border border-slate-200 p-8 text-center shadow-xl space-y-4">
+        <div class="delaw-logo-frame h-14 w-20 mx-auto">
+            <img src="public/assets/aistudio/logo_4fbc1c26.jpg" alt="DE LAW Engineering" class="delaw-logo-img">
+        </div>
+        <h1 class="font-display text-2xl font-extrabold text-[#10243A]">Email Bulletin Preferences</h1>
+        <p id="unsub-status" class="text-xs text-slate-600 leading-relaxed">Enter your email address to opt out of preventive maintenance reminders and engineering updates.</p>
+        <form id="unsub-form" class="space-y-3">
+            <input id="unsub-email" type="email" required placeholder="your@email.com" class="w-full px-4 py-2.5 rounded-xl border border-slate-200 text-xs">
+            <button type="submit" class="w-full py-2.5 rounded-xl bg-[#10243A] hover:bg-[#F28C28] text-white text-xs font-bold uppercase tracking-wider transition">Confirm Unsubscribe</button>
+        </form>
+        <a href="index.html" class="inline-block text-xs font-bold text-[#F28C28] hover:underline">&larr; Return to DE LAW Engineering</a>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const params = new URLSearchParams(window.location.search);
+            const statusEl = document.getElementById('unsub-status');
+            if (params.get('token')) statusEl.textContent = 'Unsubscribe token received. Confirm your email below to opt out.';
+            document.getElementById('unsub-form').addEventListener('submit', (e) => {
+                e.preventDefault();
+                statusEl.textContent = 'Unsubscribed from DE LAW maintenance bulletins. Active job tracking & invoices remain unaffected.';
+                statusEl.className = 'text-xs text-emerald-700 font-bold leading-relaxed';
+            });
+        });
+    </script>
+    <script defer src="/assets/js/delaw-ai-assistant.js"></script>
+    <script defer src="/assets/js/aeo-schema.js"></script>
+    <script defer src="/assets/js/geo-seo-engine.js"></script>
+</body>
+</html>
